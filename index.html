@@ -13,110 +13,22 @@
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
 body{margin:0;background:#fff;color:#000;font-family:'Open Sans',sans-serif;font-size:18.5px;line-height:1.65;overflow-x:clip}
 img,video{max-width:100%;height:auto}
-
-/* --- HEADER STYLES --- */
-.top-bar {
-    background-color: #e8e8e8; 
-    color: #777; 
-    text-align: center;
-    padding: 6px 15px; 
-    font-size: 12px; 
-    font-family: Arial, Helvetica, sans-serif;
-    border-bottom: 1px solid #d0d0d0;
-}
-.header {
-    background-color: #fff;
-    border-bottom: 2px solid #b3b3b3; /* VÝRAZNÁ SIVÁ ODDELOVACIA ČIARA */
-    padding: 4px 0; 
-}
-.header .in {
-    max-width: 840px;
-    margin: 0 auto;
-    padding: 0 15px;
-    display: flex;
-    align-items: center;
-}
-.logo {
-    color: #000;
-    font-size: 24px; 
-    font-weight: 300;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    font-family: 'Open Sans', sans-serif;
-}
-.logo b {
-    font-weight: 800;
-    font-style: italic;
-    letter-spacing: -1px;
-}
-.logo::before {
-    content: '';
-    display: inline-block;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    border: 2px solid #0056b3;
-    margin-right: 8px;
-}
-/* -------------------------- */
-
-.page{max-width:840px;margin:0 auto;padding:0 10px;} /* Jemne zúžený padding kontajnera, aby nadpis mohol byť širší */
-
-/* --- TYPOGRAPHY STYLES --- */
-.page h1{
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 46px;
-    line-height: 1.3; 
-    font-weight: 500; 
-    margin: 25px auto 20px;
-    text-align: center;
-    color: #222; 
-    letter-spacing: 0; 
-    width: 100%; /* Plná šírka pre nadpis */
-    max-width: 100%;
-}
-mark.hl{
-    background-color: #ffff45;
-    color: #222;
-    padding: 0 4px;
-}
-
-/* Oddeľovacia čiara */
-.separator{
-    width: 100%;
-    max-width: 300px;
-    height: 1px;
-    background-color: #ccc;
-    margin: 0 auto 20px;
-}
-
-/* --- AUTHOR & DATE (Mierne zmenšené) --- */
-.author-date {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px; 
-    text-align: center;
-    font-size: 15px; 
-    color: #555;
-    margin-bottom: 20px; 
-    font-family: Arial, Helvetica, sans-serif;
-}
-.author-date img {
-    width: 34px; 
-    height: 34px;
-    border-radius: 50%;
-    object-fit: cover;
-    background: #1a1a1a;
-}
+.top-bar{background:#e8e8e8;color:#777;text-align:center;padding:6px 15px;font-size:12px;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid #d0d0d0}
+.header{background:#fff;border-bottom:2px solid #b3b3b3;padding:4px 0}
+.header .in{max-width:840px;margin:0 auto;padding:0 15px;display:flex;align-items:center}
+.logo{color:#000;font-size:24px;font-weight:300;text-decoration:none;display:flex;align-items:center;font-family:'Open Sans',sans-serif}
+.logo b{font-weight:800;font-style:italic;letter-spacing:-1px}
+.logo::before{content:'';display:inline-block;width:18px;height:18px;border-radius:50%;border:2px solid #0056b3;margin-right:8px}
+.page{max-width:840px;margin:0 auto;padding:0 10px}
+.page h1{font-family:Arial,Helvetica,sans-serif;font-size:46px;line-height:1.3;font-weight:500;margin:25px auto 20px;text-align:center;color:#222;letter-spacing:0;width:100%;max-width:100%}
+mark.hl{background-color:#ffff45;color:#222;padding:0 4px}
+.separator{width:100%;max-width:300px;height:1px;background:#ccc;margin:0 auto 20px}
+.author-date{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;font-size:15px;color:#555;margin-bottom:20px;font-family:Arial,Helvetica,sans-serif}
+.author-date img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:#1a1a1a}
 .author-date span{color:#888}
-
 .hero-img{display:block;width:100%;margin:0 0 25px;border-radius:0}
-.page p{margin:0 0 20px;font-size: 18.5px; line-height: 1.65;}
+.page p{margin:0 0 20px;font-size:18.5px;line-height:1.65}
 .page h2{font-size:34px;font-weight:800;line-height:1.3;padding-bottom:20px;margin:30px 0 15px;text-transform:uppercase}
-/* ----------------------------- */
-
 .sec-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:0 0 20px}
 .sec-img.prod{aspect-ratio:auto;object-fit:contain}
 ul.list-new{list-style:disc;padding-left:50px;margin:0 0 20px}
@@ -131,7 +43,6 @@ ol.o-list li{margin-bottom:20px}
 .rv-c p{margin:0 0 8px}
 .rv-c b{font-size:14px;color:#4d5358}
 .rv-c img{border-radius:8px;margin-top:8px}
-/* ===== Order form ===== */
 .fm{border:1px solid #dadada;border-radius:10px;padding:24px 22px;background:#fff;margin:20px 0 0;font-size:16px;line-height:1.5;scroll-margin-top:16px}
 .fm .product-name{text-align:center;font-size:32px;font-weight:800;color:#000;line-height:1.1;letter-spacing:-.5px;margin:0 0 20px}
 .fm .product-img{width:100%;max-width:280px;display:block;margin:0 auto 16px;border-radius:8px;background:#fff}
@@ -146,7 +57,6 @@ ol.o-list li{margin-bottom:20px}
 .fm .note{font-size:12.5px;color:#666;text-align:center;margin:14px 0 0}
 .fm .note a{color:#000;text-decoration:underline}
 .err{display:none;margin:10px 0 0;padding:10px 12px;border-radius:6px;background:#fdecec;color:#9b1c1c;font-size:14px;line-height:1.45}
-/* ===== Dialogs ===== */
 dialog{border:0;border-radius:10px;padding:24px;max-width:560px;width:92%;max-height:88vh;color:#222;font-size:15px;line-height:1.6;overflow-y:auto}
 dialog::backdrop{background:rgba(10,20,40,.55)}
 dialog h2{font-size:21px;margin:0 0 12px}
@@ -169,218 +79,219 @@ dialog button{background:#1a3560;color:#fff;border:0;border-radius:6px;padding:1
 footer{margin-top:36px;padding:30px 15px 60px;text-align:center;background:#000;color:#a1a7b2}
 footer .dsc{font-size:13px;line-height:20px;color:#a1a7b2;margin:0 auto 14px;max-width:680px}
 footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
-
-@media (max-width:768px){
-    .page h1{
-        font-size: 36px; 
-        line-height: 1.3;
-        margin-top: 20px;
-        padding: 0; 
-    }
-    .page h2{font-size:24px}
-    .logo{font-size:26px}
-    .logo::before{width:20px;height:20px;margin-right:8px;border-width:2px;}
-}
-@media (max-width:600px){
-    .page h1{font-size: 34px; line-height:1.3; padding:0;}
-    #dlg-thanks h2{font-size:24px}
-    #dlg-thanks .call{font-size:16px;line-height:24px}
-}
-@media (max-width:480px){
-    .page h1{font-size: 32px; line-height:1.3;}
-    .page h2{font-size:22px;line-height:1.4}
-    .cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}
-    .fm .btn-cta{font-size:20px}
-}
+@media (max-width:768px){.page h1{font-size:36px;line-height:1.3;margin-top:20px;padding:0}.page h2{font-size:24px}.logo{font-size:26px}.logo::before{width:20px;height:20px;margin-right:8px}}
+@media (max-width:600px){.page h1{font-size:34px;line-height:1.3;padding:0}#dlg-thanks h2{font-size:24px}#dlg-thanks .call{font-size:16px;line-height:24px}}
+@media (max-width:480px){.page h1{font-size:32px;line-height:1.3}.page h2{font-size:22px;line-height:1.4}.cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}.fm .btn-cta{font-size:20px}}
 </style>
 </head>
 <body>
-
-<!-- HEADER -->
 <div class="top-bar">Advertorial</div>
-<header class="header">
-    <div class="in">
-        <a class="logo" href="#"><b>Vita</b>Daily</a>
-    </div>
-</header>
-
+<header class="header"><div class="in"><a class="logo" href="#"><b>Vita</b>Daily</a></div></header>
 <div class="page">
-    <!-- HLAVNÝ NADPIS (Doplnené slovo "Pain") -->
     <h1>The Real Reason Your Knee Pain <mark class="hl">Keeps Coming Back</mark> (And Why Nothing You’ve Tried Has Lasted)</h1>
-    
-    <!-- ODDELOVACIA ČIARA -->
     <div class="separator"></div>
-
-    <!-- AUTOR A DÁTUM S FOTKOU -->
     <div class="author-date">
         <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="Adriana B." onerror="this.style.visibility='hidden'">
         <span data-name>Adriana B.</span> | <span class="d dynamic-date" id="authorDate"></span>
     </div>
-
-    <!-- OBRÁZOK -->
     <img class="hero-img" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=450&fit=crop&q=80" alt="A quiet park path" loading="eager" fetchpriority="high" onerror="this.remove()">
+    <p>Knee pain has a funny way of sneaking into your life.</p>
+    <p>It doesn’t arrive all at once.</p>
+    <p>It starts small. A little stiffness in the morning. A pause at the top of the stairs. A longer look at the bench instead of the path.</p>
+    <p>You barely notice it. You tell yourself it’s the weather. Or your shoes. Or a bad night’s sleep.</p>
+    <p>I told myself that for two years.</p>
+    <p>Then one Sunday in the park, I saw something I couldn’t ignore.</p>
 
-    <!-- TEXT -->
-    <p>I lied to nine people in the park last Sunday.</p>
-    <p>I told them I just wanted to “enjoy the sun.”</p>
-    <p>The truth? After about ten minutes of walking, my knees ached so deeply that I had to sit down on the first bench I saw. A deep, heavy ache, as if someone had filled the joints with hot sand.</p>
-    <p>My friend Mihaela kept walking with the others, laughing and talking.</p>
-    <p>That surprised me. A year earlier, she was the one who always sat down first. She used to rub her knees and say, “I think this is just how it is now.”</p>
-    <p>Now she was walking ahead of everyone.</p>
-    <p>Then my son Matei, who is 8, came running back with the ball and asked me to kick it with him.</p>
-    <p>I said, “Mami is tired today. Maybe next time.”</p>
-    <p>He just nodded and ran back to the others.</p>
-    <p><b>That was the worst part. Not the ache. The nod.</b></p>
-    <p>He had stopped asking me why.</p>
-    <p>That evening, one question kept going round in my head: <b>what did Mihaela know that I didn’t?</b></p>
-    <p>The answer was so simple I almost laughed. But to understand it, you first need to see how I got there.</p>
+    <h2>The Sunday in the Park</h2>
+    <p>We were a group of six friends, out for a walk.</p>
+    <p>After about ten minutes, my knees started to ache. A deep, heavy ache, as if someone had filled the joints with hot sand.</p>
+    <p>So I did what I always did. I spotted the first bench and said, “You go ahead. I just want to enjoy the sun.”</p>
+    <p>Nobody argued. They kept walking.</p>
+    <p>Then I noticed Mihaela.</p>
+    <p>A year earlier, she was always the first to sit down. She used to rub her knees and say, “I think this is just how it is now.”</p>
+    <p>But now she was walking at the front of the group, laughing and talking, without slowing down once.</p>
+    <p>I sat on my bench and couldn’t stop watching her.</p>
+    <p>That evening, one question kept going around in my head.</p>
+    <p><b>What did Mihaela know that I didn’t?</b></p>
+    <p>The answer turned out to be so simple that I almost laughed. But to understand it, you first need to see how I got to that bench.</p>
 
-    <h2>It Never Starts With a Big Moment</h2>
-    <!-- IMG | search: "morning light window curtain bedroom" -->
+    <h2>How It Took Over My Days</h2>
     <img class="sec-img" src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=450&fit=crop&q=80" alt="Morning light in a quiet room" loading="lazy" onerror="this.remove()">
-    <p>At first it was just a little stiffness in the morning. I blamed the weather. A bad night’s sleep. Too much walking the day before.</p>
-    <p>Then it started to hurt on the stairs. Then when I got up from a chair. Then when I got out of the car.</p>
-    <p>I live on the third floor, and without wanting to, I started counting the steps.</p>
-    <p>Little by little, I started avoiding things. I stopped kneeling down to play with Matei. I said no to long walks. I took the car even for short distances.</p>
-    <p>“Next time” became my answer to everything.</p>
+    <p>It showed up on the stairs. Then when I got out of the car. Then at the stove while I cooked dinner. Then in the line at the shop.</p>
+    <p>Little by little, I started changing things without deciding to.</p>
+    <p>I took the elevator. I chose the shorter way. I said “maybe next time” when friends planned a long walk.</p>
+    <p>At night, I turned from side to side, looking for a position where my knees would leave me alone.</p>
     <p>When my mother called and asked how I was, I said, “Fine, just a bit tired.”</p>
-    <p>I wasn’t tired. I was scared.</p>
-    <p>Because one thought kept coming back at night, the one I never said out loud: <b>if my knees feel like this now, what will they feel like in ten years?</b></p>
+    <p>I wasn’t tired. I was worried.</p>
+    <p>Because one thought kept coming back, the one I never said out loud.</p>
+    <p><b>If my knees feel like this now, what will they feel like in ten years?</b></p>
 
     <h2>Everything I Tried (and Why Nothing Lasted)</h2>
-    <!-- IMG | search: "skincare tubes bottles white background" -->
     <img class="sec-img" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&h=450&fit=crop&q=80" alt="Tubes and bottles, none of them enough" loading="lazy" onerror="this.remove()">
-    <p>I did what most people do.</p>
-    <p>I started with pills from the pharmacy. They helped for a few hours, but I didn’t want to take them every day. I always felt I was only hiding the problem.</p>
-    <p>Then I bought gels, at least four different ones. Each one felt good for about an hour. Then the ache came back as if nothing had happened.</p>
-    <p>Then supplements, because everyone says you have to work on it “from the inside.” I took them for months and noticed nothing.</p>
-    <p>After that came a knee support, special insoles and hot water bottles.</p>
-    <p>By then I had started to believe what people kept telling me: <i>“It’s your age. It’s normal. You’ll get used to it.”</i></p>
+    <p>I’m an accountant. I don’t wait for things to fix themselves. I check, I compare, I read the details.</p>
+    <p>So I tried everything.</p>
+    <p>I went to my doctor. She looked at my file, told me to buy something at the pharmacy, and said to come back in two weeks. I came back. She said the same thing.</p>
+    <p>I took pills. They helped for a few hours, but I didn’t want to take them every day. And my stomach didn’t like them.</p>
+    <p>I tried gels. At least four different ones. Each one felt good for about an hour, then the ache came back as if nothing had happened.</p>
+    <p>I tried the famous horse balm everyone’s aunt swears by. That one I felt. It was so hot that my skin turned red.</p>
+    <p>I took supplements for months. I noticed nothing.</p>
+    <p>After that came a knee brace, exercises from YouTube, ice and a heating pad.</p>
+    <p>By then, I had started to believe what people kept telling me.</p>
+    <p><i>“It’s your age. It’s normal. You’ll get used to it.”</i></p>
     <p>I almost did.</p>
     <p>Then I saw Mihaela in that park.</p>
 
     <h2>“It’s Not Your Age. You’re Only Using Half of the Answer.”</h2>
-    <!-- IMG | search: "two coffee cups wooden table morning" -->
     <img class="sec-img" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&h=450&fit=crop&q=80" alt="Coffee and a long phone call" loading="lazy" onerror="this.remove()">
-    <p>The next day I called her.</p>
+    <p>The next day, I called her.</p>
     <p>“Mihaela, what are you doing for your knees? Tell me everything.”</p>
-    <p>She laughed. “I was exactly where you are. Then I noticed something almost embarrassingly simple about every cream I had ever bought.”</p>
+    <p>She laughed. “I was exactly where you are. Then I noticed something almost embarrassingly simple.”</p>
     <p>“What?”</p>
-    <p>“They only ever do half of the job.”</p>
+    <p>“Everything I had tried only did half of the job.”</p>
     <p>I didn’t understand. Not yet.</p>
     <p>So she explained it to me, the way she had worked it out herself.</p>
 
-    <h2>The Half-Problem Nobody Mentions</h2>
-    <!-- IMG | search: "white kitchen counter sunlight empty" -->
+    <h2>What Your Knee Is Really Asking For</h2>
     <img class="sec-img" src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&h=450&fit=crop&q=80" alt="A quiet kitchen" loading="lazy" onerror="this.remove()">
-    <p>“Think about how your knee feels,” she said. “Some days it’s hot and achy, and all you want is something cool and fresh. Other days it’s tight and stiff, like a rusty hinge, and all you want is warmth.”</p>
-    <p>She was right. Both were me.</p>
-    <p>“Now think about what’s in your cabinet.”</p>
-    <p>A cooling gel gives you the fresh feeling. For a little while. And no warmth at all.</p>
-    <p>A warming gel gives you warmth. And not a trace of freshness.</p>
-    <p><b>Every cream I had ever bought picked ONE side.</b></p>
-    <p>I had been choosing. Switching. Stacking one on top of the other. And I had never once had both sides at the same time, on the same spot.</p>
-    <p>“And doing it by hand,” she added, “a cold compress, then a warm towel, takes a bowl of ice, a heating pad and a sofa. That’s not a life that happens in a park.”</p>
-    <p>That was the half of the problem I had never noticed.</p>
-    <p>Then she opened her bag.</p>
+    <p>“Think about what’s around your knee,” she said. “It isn’t just a joint. It’s surrounded by muscles and tendons, and they work every time you take a step.”</p>
+    <p>“After a long day, or a long walk, that area gets sore and irritated. It feels hot and heavy. That’s when all you want is something cool and fresh.”</p>
+    <p>“And after sitting, or in the morning, or when the weather turns, the same area gets tight. It feels stiff, like a rusty door hinge. That’s when all you want is warmth.”</p>
+    <p>“Sometimes it’s one, sometimes the other. Very often, it’s both at the same time.”</p>
+    <p>She was right. I knew both feelings very well.</p>
+    <p>“Now think about what you’ve been using,” she said.</p>
+    <p>“Ice gives you the cool. For a short while. And nothing for the stiffness.”</p>
+    <p>“A heating pad gives you warmth. And it does nothing for the hot, sore feeling. If anything, it makes it worse.”</p>
+    <p><b>“Everything you’ve tried picked ONE side.”</b></p>
+    <p>I thought about my sister saying “only ice.” And my colleague saying “only heat.” And the women on the forums, writing the exact opposite of each other at midnight.</p>
+    <p>They weren’t wrong.</p>
+    <p>They were each answering one half.</p>
+
+    <h2>The One-Sided Trap</h2>
+    <p>I started calling it <b>The One-Sided Trap.</b></p>
+    <p>Imagine a day that starts cold and gets warm. You wouldn’t wear only a winter coat. And you wouldn’t wear only a T-shirt. You’d wear layers, in the right order.</p>
+    <p>Your knees are the same.</p>
+    <p>They need cool for the hot, sore feeling. They need warmth for the tight, stiff feeling.</p>
+    <p>But everything you can try gives you only one of them.</p>
+    <p>So you try one, and it fades. You try the other, and it doesn’t help. And you start to think something is wrong with you.</p>
+    <p><b>Nothing is wrong with you.</b></p>
+    <p>You’ve just been given half the answer.</p>
+    <p><b>Try this.</b> Next time you use something on your knees, pay attention. Is it only cool, or only warm? Does it fade after an hour?</p>
+    <p>That’s the trap. And now you can see it too.</p>
+    <p>Then Mihaela opened her bag.</p>
 
     <h2>The Small Tube in Her Bag</h2>
-    <!-- IMG PRODUCT (yours) -->
     <img class="sec-img prod" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795813721/LIO_Strong_balzam_v_ruke_na_pohovke.png" alt="LioStrong balm" loading="lazy">
     <p>She took out a small tube, white and orange with a dark blue top.</p>
     <p><b>LioStrong. A 2-in-1 balm.</b></p>
-    <p>My first thought was, <i>“Another cream.”</i> I said it out loud, too.</p>
+    <p>I’ll be honest. My first thought was, <i>“Another cream.”</i></p>
+    <p>I said it out loud, too.</p>
     <p>She wasn’t offended. She just pointed at the tube.</p>
-    <p>“Read it. Double enhancing effect. I thought exactly what you’re thinking. But this one has two sides.”</p>
+    <p>“I thought exactly the same. But read it. This one has two sides. Cool first, then warm. In the right order. That’s the whole point.”</p>
 
-    <h2>Cool on One Side. Warm on the Other.</h2>
-    <!-- IMG | search: "eucalyptus leaves green closeup" -->
+    <h2>How the Two Phases Work</h2>
     <img class="sec-img" src="https://images.unsplash.com/photo-1470058869958-2a77ade41c02?w=800&h=450&fit=crop&q=80" alt="Eucalyptus and plant extracts" loading="lazy" onerror="this.remove()">
     <p>Here is what she showed me, and what I later checked on the label myself.</p>
-    <p><b>The cool side.</b> Menthol, camphor and eucalyptus oil give a fresh, cool feeling the moment you put it on.</p>
-    <p><b>The warm side.</b> Capsicum, an extract of hot pepper, brings a gentle, spreading warmth a few minutes later.</p>
-    <p>So you get <b>fresh and warm together</b>, on the same spot, from one tube.</p>
-    <p>The balm also contains plants Romanians have known for a long time:</p>
-    <ul class="list-new"><li><strong>Comfrey (tătăneasă)</strong>, a classic plant extract in massage balms</li><li><strong>Horse chestnut</strong> seed extract</li><li><strong>Siberian fir, maritime pine and lemon oils</strong>, which give it a fresh, forest-like smell</li></ul>
-    <p>And because you <b>massage</b> it in, the area around the knee also gets something it may not have had in a long time: slow, gentle attention.</p>
-    <p>That was the piece I had been missing. Gels did one thing. This was made to do both.</p>
+    <p><b>Phase 1: the cool.</b></p>
+    <p>Menthol, camphor and eucalyptus oil give a fresh, cool feeling the moment you put it on.</p>
+    <p>That cool takes the edge off the hot, heavy feeling around the knee. The area feels calmer, fresher, lighter.</p>
+    <p><b>Phase 2: the warmth.</b></p>
+    <p>A few minutes later, capsicum (an extract of hot pepper) and methyl salicylate bring a gentle, spreading warmth.</p>
+    <p>That warmth goes to the other side of the problem: the tight, stiff feeling in the muscles and tendons around the knee. The area starts to feel looser, softer, ready to move.</p>
+    <p><b>And the order matters.</b></p>
+    <p>Mihaela explained it like this: when the area is hot and sore, strong warmth straight away feels harsh. That’s why the horse balm made my skin red. When you start with cool, the warmth that follows is gentle instead of aggressive.</p>
+    <p>Cool first. Warmth after.</p>
+    <p>And because you <b>massage</b> it in, your knee gets something it may not have had in a long time: slow, deliberate attention. Two minutes, in slow circles, every time.</p>
+    <p>That was the piece I had been missing.</p>
+    <p>Everything else did one thing.</p>
+    <p>This one was made to do both.</p>
+
+    <h2>What’s Inside</h2>
+    <p>I read the label. I always do.</p>
+    <ul class="list-new"><li><strong>The cooling part:</strong> menthol, camphor and eucalyptus</li><li><strong>The warming part:</strong> capsicum and methyl salicylate</li><li><strong>The plant extracts:</strong> comfrey (tătăneasă) and horse chestnut, both well known in massage balms</li></ul>
+    <p>Seven main ingredients. Two phases. One tube.</p>
+    <p>It took me a while to understand how much goes into that. Putting together something that cools and then warms, in the right order, on the same spot, is not like making a simple gel. It takes more ingredients, more testing and more cost.</p>
+    <p>I’ll tell you what that means for the price in a moment.</p>
 
     <h2>I Needed Proof, So I Asked Around</h2>
-    <!-- IMG | search: "forest trail walking path sunlight" -->
     <img class="sec-img" src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=800&h=450&fit=crop&q=80" alt="A walking trail" loading="lazy" onerror="this.remove()">
     <p>I’m a person who needs proof. So I started asking.</p>
-    <p>Mihaela had been using it for about two months. The first thing she noticed wasn’t a big change. It was that her knees felt less “locked” in the morning.</p>
+    <p>Mihaela had been using it for about two months. The first thing she noticed wasn’t a big change. It was that she felt less stiff when she started moving in the morning.</p>
     <p>Then I noticed something in my own building.</p>
-    <p>Doamna Elena lives below me. For years I had heard her stop on every landing, one breath at a time. The week I started asking questions, I heard her go up the stairs in one go. The next day I met her at the mailboxes, and a small white tube was sticking out of her coat pocket. The same tube. She whispered, “Don’t tell my daughter. She thinks I’m too stubborn to try anything new.”</p>
-    <p>Then my mother. At 71 she tells me “it’s age” every single time. When I mentioned the tube on the phone, she went quiet. Then she said, “Write me the name. I’ll ask your brother to order it.”</p>
+    <p>Doamna Elena lives below me. For years, I had heard her stop on every landing, one breath at a time. The week I started asking questions, I heard her take the stairs with fewer stops. The next day, I met her at the mailboxes, and a small white tube was sticking out of her coat pocket. The same tube.</p>
+    <p>She whispered, “Don’t tell my daughter. She thinks I’m too stubborn to try anything new.”</p>
+    <p>Then my mother. She’s 71, and she tells me “it’s age” every single time. When I mentioned the tube on the phone, she went quiet. Then she said, “Write me the name. I’ll ask your brother to order it.”</p>
     <p>My mother never asks for anything.</p>
     <p>Mihaela. Doamna Elena. My own mother, asking for a name. Three different lives, one small tube.</p>
-    <p>I stopped thinking I was alone. I was just the last one to find out.</p>
+    <p>I stopped feeling alone with this. I was just the last one to find out.</p>
     <section class="rv" id="rv" hidden><h2>Messages From Readers</h2><div id="rvl"></div></section>
 
     <h2>The First Two Weeks</h2>
-    <!-- IMG | search: "bathroom shelf towel soft light" -->
     <img class="sec-img" src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=450&fit=crop&q=80" alt="Evenings at home" loading="lazy" onerror="this.remove()">
-    <p>I ordered it that night. I’ll tell you why I stopped hesitating in a minute, because first I want you to see how it went.</p>
-    <p>On the first evening I put a little on each knee and rubbed it in quickly, the way you rub in hand cream. I felt the coolness first, then a gentle warmth. The smell was strong, like herbs and eucalyptus, and it took me a day or two to get used to it.</p>
-    <p>On the fourth day I thought, <i>“Maybe it’s the same as the rest.”</i></p>
+    <p>I ordered it that night.</p>
+    <p>On the first evening, I put a little on each knee and rubbed it in quickly, the way you rub in hand cream. I felt the coolness first. Then, a few minutes later, a gentle warmth that spread slowly.</p>
+    <p>By the fourth day, I thought, <i>“Maybe it’s the same as everything else.”</i></p>
     <p>When I told Mihaela, she shook her head.</p>
-    <p>“You’re not massaging it, you’re just spreading it. Take two minutes. Slow circles around the whole knee, until it’s absorbed. The massage is half of it.”</p>
+    <p>“You’re not massaging it. You’re just spreading it. Take two minutes. Slow circles around the whole knee, until it’s absorbed. The massage is half of it.”</p>
     <p>So I did it properly, every morning and every evening.</p>
-    <p>By the end of the first week, something small happened, and I almost missed it.</p>
-    <p><b>I stood up from the kitchen chair, and I didn’t hold on to the table.</b></p>
+    <p>And slowly, my days started to change.</p>
+    <p>I walked to the shop instead of taking the car. I stood at the stove and cooked a whole dinner without thinking about my knees. At night, I stopped turning from side to side.</p>
+    <p>Then one Sunday, I said yes to the park again.</p>
 
-    <h2>“Mami, You Didn’t Say You Were Tired Today”</h2>
-    <!-- IMG | search: "ball on grass park" -->
+    <h2>Back in the Park</h2>
     <img class="sec-img" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&h=450&fit=crop&q=80" alt="An open green field" loading="lazy" onerror="this.remove()">
-    <p>It was around the third week. I came home, and Matei was standing in the hallway with the ball under his arm. He didn’t even ask. He just looked at me.</p>
-    <p>I put my bag down and said, “Give me five minutes, and we’ll go to the park.”</p>
-    <p>He didn’t believe me at first.</p>
-    <p>We kicked the ball for half an hour. I walked, I turned, I even ran a little. And that heavy, burning ache I used to have wasn’t there.</p>
-    <p>On the way back, Matei took my hand and said:</p>
-    <p><i>“Mami, you didn’t say you were tired today.”</i></p>
-    <p>I had to look away so he wouldn’t see my face.</p>
+    <p>It was the same park. The same group of friends.</p>
+    <p>I walked with them. I didn’t look for a bench. I didn’t say “I’m enjoying the sun.”</p>
+    <p>At one point, I realised I was walking next to Mihaela, and we were both laughing about something I can’t even remember now.</p>
+    <p>That’s the part I do remember.</p>
+    <p>I wasn’t thinking about my knees.</p>
+    <p>I’m not going to tell you they became twenty years old again. They didn’t.</p>
+    <p>What changed was smaller. But for me, it mattered more.</p>
+    <p><b>I felt like myself again.</b></p>
 
-    <h2>“119 Lei for a Tube? Really?”</h2>
-    <!-- IMG | search: "smartphone on table soft light" -->
+    <h2>“119 Lei for One Tube? Really?”</h2>
     <img class="sec-img" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&h=450&fit=crop&q=80" alt="Looking it up on the phone" loading="lazy" onerror="this.remove()">
     <p>I know that’s what you’re thinking, because I thought it too.</p>
-    <p>The price is <b>119 lei.</b> Yes, it costs more than a simple gel from the pharmacy. When you have a family and bills to pay, 119 lei is not a small amount.</p>
+    <p>The price is <b>119 lei.</b> Yes, it costs more than a simple product from the pharmacy. When you have a family and bills to pay, 119 lei is not a small amount.</p>
     <p>So I looked at it differently.</p>
-    <p>A cheap gel works on one side only. That is exactly why I had bought so many of them. LioStrong has a <b>double enhancing effect</b>: a cool side and a warm side. I wasn’t paying for a tube. I was paying for the other half I had never had.</p>
-    <p>And I thought about everything I had already bought: pills, gels, supplements, insoles, the knee support. I had never added it up, but I knew it was far more than 119 lei. Not one of them had gotten me off that bench.</p>
-    <p>So the question wasn’t “is it expensive?” It was “what is it worth to finally try both sides?” For me, it was worth it.</p>
+    <p>A simple gel does one thing. It has one or two main ingredients, and that’s why it can be cheap.</p>
+    <p>LioStrong does two things, in the right order. It has seven main ingredients: the cooling ones, the warming ones and the plant extracts. Getting them to work together in one tube is more demanding to make. And it costs more.</p>
+    <p>That’s the reason. You’re paying for the second half.</p>
+    <p>Then I thought about everything I had already bought:</p>
+    <ul class="list-new"><li>Pills</li><li>Gels</li><li>Supplements</li><li>A knee brace</li><li>Ice packs and a heating pad</li></ul>
+    <p>I had never added it up. But I knew it was more than 119 lei. And not one of those things had gotten me off that bench.</p>
+    <p>So the question wasn’t “is it expensive?”</p>
+    <p>It was “what is it worth to finally have both sides?”</p>
+    <p>For me, it was worth it.</p>
+    <p><b>119 lei. One tube. Both sides.</b></p>
     <p>And there was one more thing that helped me decide. <b>I didn’t have to pay anything in advance.</b></p>
 
     <h2>How Ordering Works (and Why I Wasn’t Afraid)</h2>
-    <!-- IMG | search: "cardboard parcel doorstep" -->
     <img class="sec-img" src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=800&h=450&fit=crop&q=80" alt="A parcel at the door" loading="lazy" onerror="this.remove()">
-    <p>I was a little nervous about ordering online. I’ve heard the stories, and I’m sure you have too. So here is exactly how it works.</p>
-    <ol class="o-list"><li><b>You fill in a short form.</b> Only your name and phone number. No card number, no bank details.</li><li><b>The call center calls you.</b> A person confirms your order and your delivery details. It is a short, normal conversation, and you can ask about delivery and returns during the call.</li><li><b>The courier brings the package to your door.</b></li><li><b>You pay 119 lei when it arrives.</b> Not before.</li></ol>
-    <p>That is what convinced me. I wasn’t sending money to a stranger and hoping for the best. I was giving my name and number, and paying when the package was in my hands.</p>
+    <p>I was nervous about ordering online. I’ve heard the stories, and I’m sure you have too. So here is exactly how it works.</p>
+    <ol class="o-list"><li><b>You fill in a short form.</b> Only your name and phone number. No card number, no bank details.</li><li><b>An operator calls you.</b> A person confirms your order and your delivery details. It’s a short, normal conversation, and you can ask about delivery during the call.</li><li><b>The courier brings the package to your door.</b></li><li><b>You pay 119 lei when it arrives.</b> Not before.</li></ol>
+    <p>That’s what convinced me. I wasn’t sending money to a stranger and hoping for the best. I was giving my name and number, and paying when the package was in my hands.</p>
     <p>One small thing: keep your phone nearby after you send the form. If you don’t answer the call, the order can’t be confirmed.</p>
     <a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
 
     <h2>How I Use It</h2>
-    <ol class="o-list"><li>Wash and dry the skin around the knee.</li><li>Put a small amount of balm on the knee.</li><li>Massage it in slowly until it is absorbed.</li><li>Repeat 2 to 3 times a day.</li><li>Wash your hands afterwards and keep it away from your eyes.</li></ol>
-    <p>The instructions say the best results come with a <b>course of 2 to 3 months</b>, and that the course can be repeated twice a year. I keep the tube in my bag, just like Mihaela does.</p>
-    <p>The capsicum can feel stronger on sensitive skin, so start with a thin layer.</p>
+    <ol class="o-list"><li>Wash and dry the skin around the knee.</li><li>Put a small amount of balm on the knee.</li><li>Massage it in slowly, in circles, for about two minutes, until it’s absorbed.</li><li>Repeat 2 to 3 times a day.</li><li>Wash your hands afterwards and keep it away from your eyes.</li></ol>
+    <p>The first time, I tried a little on my forearm to see how my skin felt. The capsicum can feel stronger on sensitive skin, so start with a thin layer.</p>
+    <p>I keep the tube in my bag, just like Mihaela does.</p>
 
     <h2>Two Choices, One Bus Stop</h2>
-    <!-- IMG | search: "autumn path forks two ways" -->
     <img class="sec-img" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&h=450&fit=crop&q=80" alt="Two paths" loading="lazy" onerror="this.remove()">
     <p>When I think about it now, there were only ever two choices.</p>
-    <p><b>Choice one:</b> keep doing what I had been doing. Another pill, another gel, another “maybe next time,” another year of watching everyone else walk ahead.</p>
-    <p><b>Choice two:</b> try something different for 119 lei, pay only when it arrives, and finally find out.</p>
+    <p><b>Choice one:</b> keep doing what I had been doing. Another gel, another pill, another bench, another year of watching everyone else walk ahead.</p>
+    <p><b>Choice two:</b> try something that finally does both sides, pay only when it arrives, and find out.</p>
     <p>I waited almost two years to make the second choice. I’m still a little angry at myself for that.</p>
-    <p>Last month I was waiting at the bus stop, and a woman next to me was holding on to the pole with one hand and rubbing her knee with the other.</p>
-    <p>I recognized that look.</p>
+    <p>Last month, I was waiting at the bus stop, and a woman next to me was holding on to the pole with one hand and rubbing her knee with the other.</p>
+    <p>I recognised that look.</p>
     <p>I smiled at her and said, “Don’t laugh. Let me tell you about a small white tube.”</p>
     <p>If my story sounds familiar, you don’t have to wait as long as I did.</p>
     <a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
     <p>With love,</p>
     <p><span data-name>Adriana B.</span></p>
-    <p>P.S. Last Sunday we went back to the same park. I didn’t sit down on the bench once. Matei used it to hang his jacket.</p>
+    <p>P.S. Last Sunday, we went back to the same park. I didn’t look at the benches once. One of my friends used one to hang her jacket.</p>
     <p>P.P.S. Please don’t close this page thinking “I’ll do it later.” Later is just another year of “maybe next time.”</p>
     <a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
 
@@ -402,7 +313,7 @@ footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:p
           <p><strong>Cash on delivery</strong> — you pay when it arrives.</p>
         </div>
         <p class="note">By submitting, you agree to our <a href="#" data-dialog="terms">Terms &amp; Conditions</a> and <a href="#" data-dialog="privacy">Privacy Policy</a>.</p>
-      </form>
+    </form>
     <section class="rec">
       <h2>Read more from VitaDaily</h2>
       <a class="rec-a" href="#">5 Simple Morning Stretches to Start Your Day Feeling Fresh<span>Everyday Comfort &middot; 5 min read</span></a>
@@ -445,21 +356,15 @@ footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:p
 </dialog>
 <dialog id="dlg-privacy">
   <h2>Privacy Policy</h2>
-  <p>This page explains how your data is handled when you submit the form.</p>
-  <h3>1. Who is responsible</h3>
-  <p>This website is an affiliate advertorial page operated by an independent affiliate partner. The <strong>seller / affiliate network acts as the data controller</strong> for the order data you submit.</p>
-  <h3>2. What data is collected</h3>
-  <ul>
-    <li>Full name</li>
-    <li>Phone number</li>
-    <li>Technical and campaign data sent together with the form: browser user agent, website domain, advertising campaign parameters (UTM) and a generated order reference ID</li>
-  </ul>
-  <h3>3. How it is used</h3>
-  <p>Your details are used solely so the seller's representative can call you to confirm your order and arrange delivery. The form data is passed on to the seller / affiliate network through a technical relay service (Cloudflare Workers), which only forwards it. We do not keep a copy of your name or phone number.</p>
-  <h3>4. Meta Pixel</h3>
-  <p>This page uses the <strong>Meta Pixel</strong> (Meta Platforms, Inc.) to measure how our advertising performs. The Pixel records page visits and form submission events. This measurement data is processed by Meta under its own privacy policy. The Pixel <strong>does not</strong> receive the name or phone number you enter.</p>
-  <h3>5. Sharing</h3>
-  <p>Your form data is shared only with the seller / affiliate network, their delivery partner and the technical relay service mentioned above. We never sell your data.</p>
+  <p>This page explains in simple terms how your data is used.</p>
+  <h3>1. Form data</h3>
+  <p>When you submit the form, we collect your <strong>name and phone number</strong>. They are passed on to the seller / affiliate network, whose representative will call you to confirm your order and arrange delivery. The data is forwarded through a technical relay service (Cloudflare Workers).</p>
+  <h3>2. Technical data</h3>
+  <p>Together with the form, we send technical and campaign information: browser type, website domain, advertising campaign parameters (UTM) and an order reference ID.</p>
+  <h3>3. Meta Pixel</h3>
+  <p>This page uses the Meta Pixel (Meta Platforms) to measure our advertising on Facebook and Instagram, for example page visits and form submissions. The Pixel uses cookies. Meta handles this data under its own privacy policy.</p>
+  <h3>4. Sharing</h3>
+  <p>Your data is shared only with the seller / affiliate network, their delivery partner and the services mentioned above. We do not sell your data.</p>
   <button data-close>Close</button>
 </dialog>
 <script>
