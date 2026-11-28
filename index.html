@@ -17,17 +17,17 @@ img,video{max-width:100%;height:auto}
 /* --- HEADER STYLES --- */
 .top-bar {
     background-color: #e8e8e8; 
-    color: #a0a0a0; /* Znížený kontrast, aby sa to horšie čítalo */
+    color: #c2c2c2; /* Znížený kontrast - ešte horšie čitateľné */
     text-align: center;
-    padding: 2px 15px; /* Tenšia lišta */
-    font-size: 11px; /* Menšie písmo */
+    padding: 3px 15px; 
+    font-size: 11px; 
     font-family: Arial, Helvetica, sans-serif;
     border-bottom: 1px solid #d0d0d0;
 }
 .header {
     background-color: #fff;
     border-bottom: 1px solid #e0e0e0;
-    padding: 12px 0;
+    padding: 15px 0;
 }
 .header .in {
     max-width: 840px;
@@ -38,7 +38,7 @@ img,video{max-width:100%;height:auto}
 }
 .logo {
     color: #000;
-    font-size: 28px; /* Menšie logo na mobile */
+    font-size: 32px;
     font-weight: 300;
     text-decoration: none;
     display: flex;
@@ -53,11 +53,11 @@ img,video{max-width:100%;height:auto}
 .logo::before {
     content: '';
     display: inline-block;
-    width: 22px;
-    height: 22px;
+    width: 24px;
+    height: 24px;
     border-radius: 50%;
     border: 3px solid #0056b3;
-    margin-right: 8px;
+    margin-right: 10px;
 }
 /* -------------------------- */
 
@@ -66,16 +66,17 @@ img,video{max-width:100%;height:auto}
 /* --- TYPOGRAPHY STYLES --- */
 .page h1{
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 42px;
-    line-height: 1.45;
-    font-weight: 700;
-    margin: 25px 0 15px;
+    font-size: 46px;
+    line-height: 1.25;
+    font-weight: 600; /* Jemnejší font (menej agresívny) */
+    margin: 25px 0 20px;
     text-align: center;
-    color: #222;
+    color: #333; /* Sivá farba namiesto čiernej */
+    letter-spacing: -0.5px;
 }
 mark.hl{
     background-color: #ffff45;
-    color: #222;
+    color: #333;
     padding: 0 4px;
 }
 
@@ -85,24 +86,24 @@ mark.hl{
     max-width: 300px;
     height: 1px;
     background-color: #ccc;
-    margin: 0 auto 15px;
+    margin: 0 auto 20px;
 }
 
-/* --- AUTHOR & DATE (Kompaktnejšie) --- */
+/* --- AUTHOR & DATE (Mierne zväčšené podľa zadania) --- */
 .author-date {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+    gap: 10px;
     text-align: center;
-    font-size: 14px; /* Menšie písmo */
-    color: #666;
-    margin-bottom: 20px; /* Zmenšená medzera zdola */
+    font-size: 16px; 
+    color: #555;
+    margin-bottom: 25px; 
     font-family: Arial, Helvetica, sans-serif;
 }
 .author-date img {
-    width: 30px; /* Menšia fotka */
-    height: 30px;
+    width: 42px; /* Zväčšené z 36px */
+    height: 42px;
     border-radius: 50%;
     object-fit: cover;
     background: #1a1a1a;
@@ -168,16 +169,25 @@ footer .dsc{font-size:13px;line-height:20px;color:#a1a7b2;margin:0 auto 14px;max
 footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
 
 @media (max-width:768px){
-    .page h1{font-size:26px;margin-top:20px;line-height:1.5;} /* Menší nadpis na mobile, väčšie riadkovanie */
+    .page h1{
+        font-size: 40px; /* VÝRAZNÉ ZVÄČŠENIE NA MOBILE */
+        line-height: 1.25; /* Vzdušnejšie riadkovanie */
+        margin-top: 20px;
+    }
     .page h2{font-size:24px}
-    .logo{font-size:24px}
-    .logo::before{width:20px;height:20px;margin-right:6px;}
+    .logo{font-size:32px}
+    .logo::before{width:24px;height:24px;margin-right:8px;}
 }
 @media (max-width:600px){
-    .page h1{font-size:26px;line-height:1.5;padding:0 5px;}#dlg-thanks h2{font-size:24px}#dlg-thanks .call{font-size:16px;line-height:24px}
+    .page h1{font-size: 38px; line-height:1.25; padding:0 5px;}
+    #dlg-thanks h2{font-size:24px}
+    #dlg-thanks .call{font-size:16px;line-height:24px}
 }
 @media (max-width:480px){
-    .page h2{font-size:22px;line-height:1.4}.cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}.fm .btn-cta{font-size:20px}
+    .page h1{font-size: 36px; line-height:1.25;} /* Pre menšie telefóny */
+    .page h2{font-size:22px;line-height:1.4}
+    .cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}
+    .fm .btn-cta{font-size:20px}
 }
 </style>
 </head>
