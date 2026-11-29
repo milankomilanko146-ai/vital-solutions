@@ -8,35 +8,40 @@
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:#222;font:21px/1.9 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+
+/* Pôvodné písmo a riadkovanie pre bežný text */
+body{margin:0;background:#fff;color:#222;font:18px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 img{max-width:100%;height:auto}
 .w{max-width:640px;margin:0 auto;padding:0 16px}
 .hd{border-bottom:1px solid #b3b3b3;padding:14px 0}
 .hd .w{display:flex;justify-content:space-between;align-items:center}
 
-/* NOVÉ LOGO S MODRÝM KRUHOM */
-.logo{display:flex;align-items:center;gap:10px;font:400 26px Arial,Helvetica,sans-serif;color:#111;text-decoration:none}
+/* NOVÉ LOGO - MODRÝ KRUH BEZ BIELEHO STREDU */
+.logo{display:flex;align-items:center;gap:8px;font:400 24px Arial,Helvetica,sans-serif;color:#111;text-decoration:none}
 .logo-icon{width:30px;height:30px;border-radius:50%;background:#0b65c2;display:inline-block}
 .logo b{font-weight:800}
 
 .ad{font:12px Arial,Helvetica,sans-serif;color:#777;text-transform:uppercase;letter-spacing:.5px}
-h1{font:700 42px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:-.3px;margin:12px 0 24px;color:#111;text-align:left}
+
+/* NOVÝ HLAVNÝ NADPIS - VÄČŠÍ A S VÄČŠÍM RIADKOVANÍM */
+h1{font:700 44px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:-.3px;margin:12px 0 24px;color:#111;text-align:left}
+
 mark.hl{background:#ffe500;color:#111;padding:0 5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.by{display:flex;align-items:center;gap:12px;font:15px/1.5 Arial,Helvetica,sans-serif;color:#555;margin:0 0 24px}
+.by{display:flex;align-items:center;gap:12px;font:14px/1.4 Arial,Helvetica,sans-serif;color:#555;margin:0 0 22px}
 .by img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#ccc}
 .by b{color:#111}
-.crumb{font:14px/1.5 Arial,Helvetica,sans-serif;color:#8a8a8a;margin:16px 0 0}
-.hero{display:block;width:100%;margin:0 0 26px}
-p{margin:0 0 28px}
-h2{font:700 32px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:48px 0 20px}
-.sec-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 24px}
+.crumb{font:13px/1.4 Arial,Helvetica,sans-serif;color:#8a8a8a;margin:16px 0 0}
+.hero{display:block;width:100%;margin:0 0 24px}
+p{margin:0 0 22px}
+h2{font:700 26px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:40px 0 16px}
+.sec-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 20px}
 .sec-img.prod{aspect-ratio:auto;object-fit:contain}
-ul.list-new,ol.o-list{padding-left:28px;margin:0 0 24px}
-ul.list-new li,ol.o-list li{margin-bottom:14px}
+ul.list-new,ol.o-list{padding-left:28px;margin:0 0 18px}
+ul.list-new li,ol.o-list li{margin-bottom:10px}
 .cta,.btn-cta{display:block;background:#FFE400;color:#000!important;font-family:Helvetica,Arial,sans-serif;font-size:30px;font-weight:700;line-height:32px;padding:15px 10px;width:100%;text-align:center;border:0;border-radius:5px;box-shadow:0 0 1px 1px #dadada;text-decoration:none;cursor:pointer}
-.cta{margin:24px 0}
+.cta{margin:20px 0}
 .btn-cta[disabled]{opacity:.6;cursor:wait}
-.rv{margin:0 0 24px}
+.rv{margin:0 0 20px}
 .rv-c{border:1px solid #e2e2e2;border-radius:10px;padding:16px;margin:0 0 14px;background:#fafafa}
 .rv-c p{margin:0 0 8px}
 .rv-c b{font-size:14px;color:#4d5358}
@@ -88,18 +93,16 @@ footer{background:#f2f2f2;border-top:1px solid #ddd;margin-top:40px;padding:26px
 footer p{font-size:14px;margin:0 0 14px}
 footer a{color:#0056b3;cursor:pointer;text-decoration:underline;margin-right:10px}
 
-/* ÚPRAVA PRE MOBILY - VÄČŠIE PÍSMO A RIADKOVANIE */
+/* Pôvodné nastavenia pre mobily, zmenený je IBA nadpis */
+@media (min-width:700px){body{font-size:19px}}
 @media (max-width:600px){
-    body{font-size:21px;line-height:1.9}
-    h1{font-size:38px;line-height:1.3}
-    h2{font-size:28px;line-height:1.4}
-    p{margin:0 0 26px}
-    .cta,.btn-cta{font-size:22px;line-height:26px}
+    h1{font-size:36px;line-height:1.35}
+    h2{font-size:22px}
+    .cta,.btn-cta{font-size:20px;line-height:25px}
     .fm .btn-cta{font-size:20px}
     #dlg-thanks h2{font-size:24px}
     #dlg-thanks .call{font-size:16px;line-height:24px}
 }
-@media (min-width:700px){body{font-size:22px}}
 </style>
 </head>
 <body>
