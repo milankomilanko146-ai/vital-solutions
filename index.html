@@ -23,11 +23,13 @@ img{max-width:100%;height:auto}
 
 .ad{font:12px Arial,Helvetica,sans-serif;color:#777;text-transform:uppercase;letter-spacing:.5px}
 
-/* HLAVNÝ NADPIS - ZLATÁ STREDNÁ CESTA (40px) */
-h1{font:700 40px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:-.3px;margin:12px 0 24px;color:#111;text-align:left}
+/* HLAVNÝ NADPIS - ZAROVNANÝ DOĽAVA, ALE S VYVÁŽENÝM ZALOMENÍM RIADKOV */
+h1{font:700 38px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:-.3px;margin:12px 0 24px;color:#111;text-align:left;text-wrap:balance;}
 
 mark.hl{background:#ffe500;color:#111;padding:0 5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.by{display:flex;align-items:center;gap:12px;font:14px/1.4 Arial,Helvetica,sans-serif;color:#555;margin:0 0 22px}
+
+/* AUTOR - ZAROVNANÝ DOĽAVA */
+.by{display:flex;align-items:center;justify-content:flex-start;gap:12px;font:14px/1.4 Arial,Helvetica,sans-serif;color:#555;margin:0 0 22px;text-align:left}
 .by img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#ccc}
 .by b{color:#111}
 .crumb{font:13px/1.4 Arial,Helvetica,sans-serif;color:#8a8a8a;margin:16px 0 0}
@@ -93,10 +95,10 @@ footer{background:#f2f2f2;border-top:1px solid #ddd;margin-top:40px;padding:26px
 footer p{font-size:14px;margin:0 0 14px}
 footer a{color:#0056b3;cursor:pointer;text-decoration:underline;margin-right:10px}
 
-/* Pôvodné nastavenia pre mobily, upravený je IBA nadpis (33px) */
+/* Pôvodné nastavenia pre mobily, upravený je IBA nadpis (32px) */
 @media (min-width:700px){body{font-size:19px}}
 @media (max-width:600px){
-    h1{font-size:33px;line-height:1.35}
+    h1{font-size:32px;line-height:1.35}
     h2{font-size:22px}
     .cta,.btn-cta{font-size:20px;line-height:25px}
     .fm .btn-cta{font-size:20px}
