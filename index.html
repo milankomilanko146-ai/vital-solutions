@@ -15,7 +15,7 @@ body{margin:0;background:#fff;color:#000;font-family:'Open Sans',sans-serif;font
 img,video{max-width:100%;height:auto}
 .top{background:#fff;border-bottom:2px solid #dadada}
 .top .in{max-width:620px;margin:0 auto;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.logo{color:#000;font-size:24px;line-height:1;font-weight:600;text-decoration:none;display:flex;align-items:center}
+.logo{color:#000;font-size:24px;line-height:1;font-weight:600;text-decoration:none;display:flex;align-items:center;pointer-events:none;cursor:default}
 .logo .v{font-weight:800;color:#000}
 .adv .tr{font-size:13px;font-weight:700;letter-spacing:0;color:#000}
 .adv .ad2{font-size:11px;font-weight:400;letter-spacing:.3px;color:#8c8c8c}
@@ -93,11 +93,11 @@ dialog h2,.src h2,.rv h2{border:0;padding:0}
 .err{display:none;margin:10px 0 0;padding:10px 12px;border-radius:6px;background:#fdecec;color:#9b1c1c;font-size:14px;line-height:1.45}
 dialog{border:0;border-radius:10px;padding:24px;max-width:560px;width:92%;max-height:88vh;color:#222;font-size:15px;line-height:1.6;overflow-y:auto}
 dialog::backdrop{background:rgba(10,20,40,.55)}
-dialog h2{font-size:21px;margin:0 0 12px}
-dialog h3{font-size:15px;margin:16px 0 6px;color:#1a3560}
-dialog p{font-size:14.5px;margin-bottom:10px}
-dialog ul{margin:8px 0 12px 20px;font-size:14.5px}
-dialog li{margin-bottom:4px}
+.page dialog h2{font-size:21px;line-height:1.3;margin:0 0 12px;padding:0}
+.page dialog h3{font-size:15px;margin:16px 0 6px;color:#1a3560;padding:0}
+.page dialog p{font-size:14.5px;margin:0 0 10px}
+.page dialog ul{margin:8px 0 12px 20px;font-size:14.5px}
+.page dialog li{margin-bottom:4px}
 dialog button{background:#1a3560;color:#fff;border:0;border-radius:6px;padding:10px 20px;font:700 14px Arial,Helvetica,sans-serif;cursor:pointer;margin-top:8px}
 #dlg-thanks{max-width:480px;text-align:center;padding:32px 26px}
 #dlg-thanks h2{font-size:28px;line-height:1.15;font-weight:800;margin:0 0 12px;color:#000}
@@ -443,7 +443,7 @@ fbq('track','PageView');
 <section class="fm" id="orderWrap">
 <form id="order" method="post" action="#" novalidate>
   <p class="product-name">LioStrong &mdash; 2-in-1 Balm</p>
-  <img class="product-img" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795786209/Screenshot_2026-11-25_212603.png" alt="LioStrong Balm">
+  <img class="product-img" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795786209/Screenshot_2026-11-25_212603.png" alt="LioStrong Balm" onerror="this.style.display='none'">
   <p class="product-price">119 lei</p>
   <label class="f">Full name
     <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Your full name">
