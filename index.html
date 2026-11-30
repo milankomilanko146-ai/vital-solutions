@@ -13,13 +13,14 @@
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
 body{margin:0;background:#fff;color:#000;font-family:'Open Sans',sans-serif;font-size:17px;line-height:26px;overflow-x:clip}
 img,video{max-width:100%;height:auto}
-.top{background:#1a1a1a}
+.top{background:#fff;border-bottom:2px solid #dadada}
 .top .in{max-width:620px;margin:0 auto;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.logo{color:#fff;font-size:24px;line-height:1;font-weight:600;text-decoration:none;display:flex;align-items:center}
-.adv .tr{font-size:13px;font-weight:700;letter-spacing:0;color:#fff}
+.logo{color:#000;font-size:24px;line-height:1;font-weight:600;text-decoration:none;display:flex;align-items:center}
+.logo .v{font-weight:800;color:#000}
+.adv .tr{font-size:13px;font-weight:700;letter-spacing:0;color:#000}
 .adv .ad2{font-size:11px;font-weight:400;letter-spacing:.3px;color:#8c8c8c}
 .logo::before{content:"";display:inline-block;width:20px;height:20px;border-radius:50%;border:3px solid #2f80ed;margin-right:9px}
-.adv{text-align:right;line-height:1.5;color:#b0b0b0;font-size:12px;font-weight:600;letter-spacing:.6px;white-space:nowrap}
+.adv{text-align:right;line-height:1.5;color:#666;font-size:12px;font-weight:600;letter-spacing:.6px;white-space:nowrap}
 .page{max-width:620px;margin:0 auto;padding:0 15px}
 
 /* H1 + .sub – presne ako v pôvodnom template */
@@ -116,9 +117,9 @@ dialog button{background:#1a3560;color:#fff;border:0;border-radius:6px;padding:1
 .src ol{padding-left:22px;margin:0 0 12px;font-size:15px;line-height:22px;color:#333}
 .src li{margin-bottom:8px}
 .src .n{font-size:13px;line-height:20px;color:#666;margin:0}
-footer{margin-top:36px;padding:30px 15px 60px;text-align:center;background:#000;color:#a1a7b2}
-footer .dsc{font-size:13px;line-height:20px;color:#a1a7b2;margin:0 auto 14px;max-width:620px}
-footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
+footer{margin-top:36px;padding:30px 15px 60px;text-align:center;background:#fff;color:#555}
+footer .dsc{font-size:13px;line-height:20px;color:#555;margin:0 auto 14px;max-width:620px}
+footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
 
 /* Mobile – H1 a .sub presne ako originál */
 @media (max-width:768px){
@@ -138,11 +139,12 @@ footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:p
   .logo{font-size:24px}
 }
 </style>
+<base target="_blank">
 </head>
 <body>
 <header class="top">
   <div class="in">
-    <a class="logo" href="#">VitaDaily</a>
+    <a class="logo" href="#"><span class="v">Vita</span>Daily</a>
     <span class="adv">
       <span class="tr">Trending in 'Health'</span><br>
       <span class="ad2">Advertorial</span>
