@@ -22,17 +22,16 @@ img,video{max-width:100%;height:auto}
 .adv{text-align:right;line-height:1.5;color:#b0b0b0;font-size:12px;font-weight:600;letter-spacing:.6px;white-space:nowrap}
 .page{max-width:620px;margin:0 auto;padding:0 15px}
 
-/* H1 – medzi pôvodným 34px a predchádzajúcim 30px */
+/* H1 + .sub – presne ako v pôvodnom template */
 .page h1{
   font-family:Arial,Helvetica,sans-serif;
-  font-size:32px;
-  line-height:1.28;
+  font-size:34px;
+  line-height:1.35;
   font-weight:700;
-  letter-spacing:-0.15px;
-  margin:24px 0 14px;
+  letter-spacing:normal;
+  margin:24px 0 16px;
   color:#111;
 }
-
 .sub{
   font-family:Arial,Helvetica,sans-serif;
   font-size:18px;
@@ -46,16 +45,14 @@ img,video{max-width:100%;height:auto}
 mark.hl{background:#ff0;color:#000;padding:2px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .page p{margin:0 0 20px}
 
-/* H2 – jasne odlíšené od bežného tučného textu */
+/* H2 – veľkosť 32px + bez uppercase */
 .page h2{
-  font-size:26px;
+  font-size:32px;
   font-weight:800;
-  line-height:1.28;
-  padding-bottom:0;
-  margin:44px 0 18px;
+  line-height:40px;
+  padding-bottom:20px;
+  margin:10px 0 0;
   text-transform:none;
-  letter-spacing:-0.3px;
-  color:#0a0a0a;
 }
 
 .sec-img{display:block;width:100%;border-radius:10px;margin:0 0 20px}
@@ -123,19 +120,19 @@ footer{margin-top:36px;padding:30px 15px 60px;text-align:center;background:#000;
 footer .dsc{font-size:13px;line-height:20px;color:#a1a7b2;margin:0 auto 14px;max-width:620px}
 footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
 
-/* Mobile adjustments */
+/* Mobile – H1 a .sub presne ako originál */
 @media (max-width:768px){
-  .page h2{font-size:24px}
+  .page h2{font-size:28px}
 }
 @media (max-width:600px){
-  .page h1{font-size:28px;line-height:1.28;font-weight:700;letter-spacing:-0.2px;}
-  .sub{font-size:18px;line-height:1.5}
-  .page h2{font-size:23px;margin:38px 0 16px}
+  .page h1{font-size:28px;line-height:1.35;font-weight:700;}
+  .sub{font-size:18px;line-height:36px}
+  .page h2{font-size:26px}
   #dlg-thanks h2{font-size:24px}
   #dlg-thanks .call{font-size:16px;line-height:24px}
 }
 @media (max-width:480px){
-  .page h2{font-size:22px;line-height:1.28}
+  .page h2{font-size:24px;line-height:30px}
   .cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}
   .fm .btn-cta{font-size:20px}
   .logo{font-size:24px}
