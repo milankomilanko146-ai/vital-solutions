@@ -77,6 +77,7 @@ dialog h2,.src h2,.rv h2{border:0;padding:0}
 .rv-c b{font-size:14px;color:#4d5358}
 .rv-c img{border-radius:8px;margin-top:8px}
 .fm{border:1px solid #dadada;border-radius:10px;padding:24px 22px;background:#fff;margin:20px 0 0;font-size:16px;line-height:1.5;scroll-margin-top:16px}
+#order{scroll-margin-top:16px}
 .fm .product-name{text-align:center;font-size:32px;font-weight:800;color:#000;line-height:1.1;letter-spacing:-.5px;margin:0 0 20px}
 .fm .product-img{width:100%;max-width:280px;display:block;margin:0 auto 16px;border-radius:8px;background:#fff}
 .fm .product-price{text-align:center;font-size:40px;font-weight:800;color:#000;margin:4px 0 26px;line-height:1;letter-spacing:-.5px}
@@ -140,7 +141,17 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   .logo{font-size:24px}
 }
 </style>
-<base target="_blank">
+<!-- META PIXEL START - replace 000000000000000 with your Pixel ID -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','000000000000000');
+fbq('track','PageView');
+</script>
+<!-- META PIXEL END -->
 <base target="_blank">
 </head>
 <body>
@@ -163,7 +174,7 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   <!-- NAHRADENÝ OBRÁZOK VIDOM -->
   <video class="sec-img" autoplay loop muted playsinline preload="auto" aria-label="Ukážka pohybu kolena" style="background:#000; min-height:200px;">
     <source src="media/Knee_joint_bending_and_flashing_d1608fcd.mp4" type="video/mp4">
-    Váš prehliadač nepodporuje prehrávanie videa.
+    Your browser does not support video playback.
   </video>
   
   <div class="by">
@@ -428,6 +439,29 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
 
 <a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
 
+<!-- FORMULÁR – teraz úplne na konci, za všetkými CTA tlačidlami -->
+<section class="fm" id="orderWrap">
+<form id="order" method="post" action="#" novalidate>
+  <p class="product-name">LioStrong &mdash; 2-in-1 Balm</p>
+  <img class="product-img" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795786209/Screenshot_2026-11-25_212603.png" alt="LioStrong Balm">
+  <p class="product-price">119 lei</p>
+  <label class="f">Full name
+    <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Your full name">
+  </label>
+  <label class="f">Phone number
+    <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="0722 123 456">
+  </label>
+  <div class="err" id="err" role="alert">Please enter your name and a valid phone number, for example 0722 123 456.</div>
+  <button type="submit" class="btn-cta" id="submitBtn">ORDER NOW &mdash; PAY ON DELIVERY</button>
+  <div class="callback-box">
+    <p><strong>A representative will call you</strong> shortly to confirm your order.</p>
+    <p><strong>Cash on delivery</strong> &mdash; you pay 119 lei when it arrives.</p>
+  </div>
+  <p class="note">By submitting, you agree to our <a href="#" data-dialog="terms">Terms &amp; Conditions</a> and <a href="#" data-dialog="privacy">Privacy Policy</a>.</p>
+</form>
+</section>
+
+<!-- Za formulárom už len citácie / sources -->
 <section class="src" id="sources">
     <h2>Sources and further reading</h2>
     <ol>
@@ -595,6 +629,7 @@ var REVIEWS=[];
   var form = document.getElementById('order');
   var err = document.getElementById('err');
   var btn = document.getElementById('submitBtn');
+  if (!form || !err || !btn) { console.error('Order form missing'); return; }
   var DEFAULT_ERR = err.textContent;
   var MSG = {
     duplicate: 'This order was already registered. A representative will contact you.',
@@ -618,8 +653,8 @@ var REVIEWS=[];
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
     err.style.display = 'none';
-    var name = form.name.value.trim();
-    var phone = form.phone.value.trim();
+    var name = form.elements.name.value.trim();
+    var phone = form.elements.phone.value.trim();
     if (name.length < 2 || !okPhone(phone)) {
       showErr(DEFAULT_ERR);
       return;
@@ -651,7 +686,9 @@ var REVIEWS=[];
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
       });
-      var r = await res.json();
+      var r = null;
+      try { r = await res.json(); } catch (je) {}
+      if (!r) throw new Error('Unexpected server response (HTTP ' + res.status + ')');
       if (r.status === 'ok' || (r.error === 'duplicate' && r.pin)) {
         if (r.status === 'ok' && window.fbq) {
           try { fbq('track', 'Lead'); } catch (x) {}
