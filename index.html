@@ -22,15 +22,17 @@ img,video{max-width:100%;height:auto}
 .adv{text-align:right;line-height:1.5;color:#b0b0b0;font-size:12px;font-weight:600;letter-spacing:.6px;white-space:nowrap}
 .page{max-width:620px;margin:0 auto;padding:0 15px}
 
+/* H1 – trochu menší a čitateľnejší */
 .page h1{
   font-family:Arial,Helvetica,sans-serif;
-  font-size:34px;
-  line-height:1.35;
+  font-size:30px;
+  line-height:1.32;
   font-weight:700;
-  letter-spacing:normal;
-  margin:24px 0 16px;
+  letter-spacing:-0.2px;
+  margin:22px 0 14px;
   color:#111;
 }
+
 .sub{
   font-family:Arial,Helvetica,sans-serif;
   font-size:18px;
@@ -41,15 +43,25 @@ img,video{max-width:100%;height:auto}
   margin:0 0 20px;
   color:#222;
 }
-
 mark.hl{background:#ff0;color:#000;padding:2px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .page p{margin:0 0 20px}
-.page h2{font-size:33px;font-weight:800;line-height:40px;padding-bottom:20px;margin:10px 0 0;text-transform:uppercase}
+
+/* H2 – jasne odlíšené od bežného tučného textu */
+.page h2{
+  font-size:26px;
+  font-weight:800;
+  line-height:1.28;
+  padding-bottom:0;
+  margin:44px 0 18px;
+  text-transform:none;
+  letter-spacing:-0.3px;
+  color:#0a0a0a;
+}
+
 .sec-img{display:block;width:100%;border-radius:10px;margin:0 0 20px}
 .sec-img.prod{object-fit:contain}
 .by{display:flex;align-items:center;margin:0 0 20px}
 .by img{width:50px;height:50px;border-radius:50%;object-fit:cover;background:#1a1a1a;flex:none}
-/* ZMENA: podpis má 2 riadky (meno + dátum), jemne upravené riadkovanie */
 .by p{margin:0 0 0 10px;font-style:italic;line-height:1.45}
 .by .d{color:#4d5358}
 ul.list-new{list-style:disc;padding-left:50px;margin:0 0 20px}
@@ -110,263 +122,309 @@ dialog button{background:#1a3560;color:#fff;border:0;border-radius:6px;padding:1
 footer{margin-top:36px;padding:30px 15px 60px;text-align:center;background:#000;color:#a1a7b2}
 footer .dsc{font-size:13px;line-height:20px;color:#a1a7b2;margin:0 auto 14px;max-width:620px}
 footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
-@media (max-width:768px){.page h2{font-size:26px}}
+
+/* Mobile adjustments */
+@media (max-width:768px){
+  .page h2{font-size:24px}
+}
 @media (max-width:600px){
-  .page h1{font-size:28px;line-height:1.35;font-weight:700;}
+  .page h1{font-size:26px;line-height:1.3;font-weight:700;}
   .sub{font-size:18px;line-height:36px}
+  .page h2{font-size:23px;margin:38px 0 16px}
   #dlg-thanks h2{font-size:24px}
   #dlg-thanks .call{font-size:16px;line-height:24px}
 }
-@media (max-width:480px){.page h2{font-size:24px;line-height:30px}.cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}.fm .btn-cta{font-size:20px}.logo{font-size:24px}}
+@media (max-width:480px){
+  .page h2{font-size:22px;line-height:1.28}
+  .cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}
+  .fm .btn-cta{font-size:20px}
+  .logo{font-size:24px}
+}
 </style>
 </head>
 <body>
-<header class="top"><div class="in"><a class="logo" href="#">VitaDaily</a><span class="adv"><span class="tr">Trending in 'Health'</span><br><span class="ad2">Advertorial</span></span></div></header>
+<header class="top">
+  <div class="in">
+    <a class="logo" href="#">VitaDaily</a>
+    <span class="adv">
+      <span class="tr">Trending in 'Health'</span><br>
+      <span class="ad2">Advertorial</span>
+    </span>
+  </div>
+</header>
+
 <div class="page">
-<h1>Women With Knee Pain: Why Every Fix Works Only Halfway (And the Part Nobody Talks About)</h1>
-<p class="sub">I spent two years trying gels, pills and supplements. Then a friend told me <mark class="hl">the one thing every single one of them was missing</mark>.</p>
-<img class="sec-img" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=450&fit=crop&q=80" alt="A quiet park path" loading="eager" fetchpriority="high" onerror="this.remove()">
-<!-- ZMENA: dátum je teraz na samostatnom riadku pod menom -->
-<div class="by"><img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.style.visibility='hidden'"><p>Written by <span data-name>Adriana B.</span><br><span class="d dynamic-date" id="authorDate"></span></p></div>
-<p>For two years, I thought my knees were simply getting old.</p>
-<p>I was wrong.</p>
-<p>Here is what changed my mind.</p>
-<p>One Sunday, I went for a walk with a group of friends.</p>
-<p>About ten minutes in, my knees started to ache, so I sat down on the first bench I saw.</p>
-<p>Then I noticed Mihaela.</p>
-<p>She didn’t sit down. She kept walking with the group, laughing, not slowing down once.</p>
-<p>That shocked me.</p>
-<p>A year earlier, she was on a bench too, rubbing her knees and saying, “I think this is just how it is now.”</p>
-<p>Now she was at the front, and I was the one left behind.</p>
-<p>I called her the next day and asked what had changed.</p>
-<p>She said, “Come over for coffee. I’ll tell you everything.”</p>
-<p>I’ll tell you what she said in a moment.</p>
-<p>But first, a quick check, so you know whether this is for you.</p>
-<h2>Does This Sound Familiar?</h2>
-<ul class="list-new">
-<li>Your knees ache when you climb stairs or walk further than usual.</li>
-<li>They ache after standing for a long time, or after a long day.</li>
-<li>They feel stiff when you first get up, in the morning or after sitting.</li>
-<li>Sometimes they crack or creak.</li>
-<li>You’ve tried gels, pills and supplements. Some helped for a while. None solved it.</li>
-</ul>
-<p>You don’t need all five. One is enough.</p>
-<p>If even one is true for you, keep reading.</p>
-<p>What Mihaela told me applies to you too.</p>
-<h2>Coffee at Mihaela’s</h2>
-<p>A few days later, I sat in Mihaela’s kitchen. She poured two coffees and asked:</p>
-<p>“Tell me about your knees. When do they bother you, and how do they feel?”</p>
-<p>“On the stairs. On longer walks. After standing for a long time. The mornings are stiff. It’s a deep, heavy ache. Sometimes they crack.”</p>
-<p>“And what are you afraid of?”</p>
-<p>I hesitated. Then I said it out loud for the first time.</p>
-<p>“That it’s heading toward surgery. That something will snap when I least expect it. That it will only get worse. And that nobody can really tell me why this is happening.”</p>
-<p>Mihaela nodded. “I had every one of those fears.”</p>
-<p>“Honestly, maybe it’s just my age,” I said. “Or my weight. Or I’ve used my knees too much over the years.”</p>
-<p>“Maybe,” she said. “I thought the same. Those things may play a part. But whatever the reason, the area around your knee still gets irritated and tight. You feel that every day. And that part, you can look after.”</p>
-<p>I liked that.</p>
-<p>It was the first time anyone had given me something I could actually do.</p>
-<p>“And what have you tried? Name me specifically which ones.”</p>
-<p>[IMG2]</p>
-<p>So I named everything:</p>
-<ul class="list-new">
-<li>Voltaren gel</li>
-<li>Fastum gel</li>
-<li>A comfrey gel my doctor recommended</li>
-<li>A strong horse balm</li>
-<li>Pills from the pharmacy</li>
-<li>Two different joint supplements, for months</li>
-<li>A knee support</li>
-<li>Exercises from YouTube</li>
-<li>Ice</li>
-<li>A heating pad</li>
-</ul>
-<p>“Did any of them work?”</p>
-<p>“For a while. The gels helped for about an hour, then the ache came back. The pills helped for a few hours, but my stomach didn’t like them. The horse balm was so hot that my skin turned red. The supplements, I noticed nothing.”</p>
-<p>Mihaela smiled. “Let me guess. Everything helped a little, and then it stopped.”</p>
-<p>“Yes. How do you know?”</p>
-<p>“Because I tried almost the same list. And I finally understood why none of it worked.”</p>
-<h2>Why Your Knee Needs Both (In This Order)</h2>
-<p>“Think of your knee as a hinge,” she said. “Around it are muscles and tendons. They work every time you take a step.”</p>
-<p>“Two things happen to that area, again and again.”</p>
-<p>“First, it gets irritated. After a long day, or too much walking or standing, it feels hot and heavy. That calls for something cool.”</p>
-<p>“Second, it gets tight. After rest, in the morning, in cold weather, it feels stiff. That calls for warmth.”</p>
-<p>“Here’s what nobody explains. These aren’t two different kinds of days. They’re two sides of the same area, and most of the time, both are there.”</p>
-<p>“So what happens when you give it only one?”</p>
-<p>“Only cool? The irritation calms down, but the stiffness stays.”</p>
-<p>“Only warm? The stiffness eases, but the irritation gets stronger. That’s why the horse balm turned your skin red.”</p>
-<p>“And if you do ice now and a heating pad later? Then one side is always untreated while you look after the other. It helps for a while, and then the other side takes over again.”</p>
-<p>“The order matters too. Cool first, to calm the irritated area. Then warmth, to loosen it. Warmth first is too harsh on an area that’s already irritated.”</p>
-<p>“So your knee doesn’t need cold or heat. It needs both, in order, every time.”</p>
-<h2>The One-Sided Trap</h2>
-<p>Every product on my list took care of one side.</p>
-<p>Then the other side took over again.</p>
-<p>So it always felt like it worked for a while, and then it stopped.</p>
-<p>And I kept thinking something was wrong with me.</p>
-<p><b>Nothing was wrong with me. I had only been given half the solution.</b></p>
-<p>I started calling it <b>The One-Sided Trap.</b></p>
-<h2>So Is There Anything That Does Both?</h2>
-<p>“So what am I supposed to do?” I asked. “Ice first, then a heating pad, every day?”</p>
-<p>Mihaela laughed. “That’s what I did at first. Ice, a timer, a warm towel, on the sofa. Who has time for that? And you can’t do it at work, or on a walk.”</p>
-<p>“What about the products that say 2-in-1?”</p>
-<p>“I checked those too. Most mix cool and warm together, or get the order wrong. A product that does it right is very rare.”</p>
-<p>“So what did you find?”</p>
-<p>She smiled and opened her bag.</p>
-<h2>The Small Tube in Her Bag</h2>
-<p>[IMG3]</p>
-<p>A small tube. White and orange, with a dark blue top.</p>
-<p><b>LioStrong. A 2-in-1 balm.</b></p>
-<p>My first thought: <i>“Another cream.”</i></p>
-<p>I said it out loud.</p>
-<p>She wasn’t offended. “I thought the same. But it does exactly what we just talked about.”</p>
-<p>“How?”</p>
-<p>“Two parts. The first is menthol, camphor and eucalyptus oil. You feel the cool within seconds. That’s the calming part.”</p>
-<p>“A few minutes later, the second part starts: capsicum, an extract of hot pepper, and methyl salicylate. A gentle warmth spreads slowly. That’s the loosening part.”</p>
-<p>“Same two steps, same order, in one tube.”</p>
-<p>I read the label myself. Everything she said was there.</p>
-<p>It wasn’t an injection.</p>
-<p>It wasn’t another pill for my stomach.</p>
-<p>It was a small tube you massage in.</p>
-<h2>My First Two Weeks</h2>
-<p>I ordered it that night. A few days later, it arrived, and I paid the courier.</p>
-<p><b>Days 1 to 4.</b> I used it like any other cream. A little on each knee, rubbed in quickly, done. I felt the cool first, then a gentle warmth. It was pleasant. But honestly, it felt like everything else I had tried: nice, and nothing special.</p>
-<p><b>Day 5.</b> I told Mihaela.</p>
-<p>“Are you massaging it?” she asked.</p>
-<p>“No. I just put it on.”</p>
-<p>“That’s the problem. The massage is half of it. Take two minutes. Slow circles around the whole knee, until it’s absorbed.”</p>
-<p>Two minutes sounded long.</p>
-<p>It isn’t. I did it while the kettle boiled.</p>
-<p><b>And that’s when it started to make a difference.</b></p>
-<p>The cool felt clearer. The warmth lasted longer and spread further. I finally understood what Mihaela meant by two steps.</p>
-<p><b>Week 1.</b> The first steps out of bed felt a little looser. One evening, I realised I had been standing at the stove for a long time without noticing.</p>
-<p><b>Week 2.</b> I went up the stairs without thinking about them. I walked home from work instead of taking the bus. I stopped looking around for places to sit.</p>
-<p>It wasn’t perfect every day. After a long day on my feet, my knees still let me know they were tired. But the heavy ache I knew so well showed up less often, and it didn’t stay as long.</p>
-<p>Then Mihaela called.</p>
-<p>“Walk on Sunday?”</p>
-<p>“Yes,” I said. “Let’s go.”</p>
-<h2>Back in the Park</h2>
-<p>[IMG4]</p>
-<p>It was the same park. The same group of friends.</p>
-<p>I walked with them. I didn’t look for a bench. I didn’t say “I’m just enjoying the sun.”</p>
-<p>Around the ten-minute mark, I waited for the ache.</p>
-<p>It didn’t come the way it used to.</p>
-<p>I waited another ten minutes. Still nothing like before.</p>
-<p>A little later, I realised I was walking next to Mihaela, and we were both laughing. I had no idea what about. I only knew I hadn’t thought about my knees for a long time.</p>
-<p>When we stopped for coffee, it wasn’t because I needed to. It was because it was a beautiful day.</p>
-<p>That evening, my knees felt tired. A normal kind of tired, the kind you get after a good walk, not the heavy ache I knew.</p>
-<p>They didn’t become twenty again. I won’t tell you that.</p>
-<p>But something changed, and it mattered more to me than anything.</p>
-<p><b>I felt like myself again.</b></p>
-<h2>What’s Inside</h2>
-<p>[IMG5]</p>
-<p>By then, I wanted to know exactly what I was putting on my knees.</p>
-<ul class="list-new">
-<li><b>The cooling part:</b> menthol, camphor and eucalyptus</li>
-<li><b>The warming part:</b> capsicum and methyl salicylate</li>
-<li><b>The plant extracts:</b> comfrey (tătăneasă) and horse chestnut, both well known in massage balms</li>
-</ul>
-<p>Seven main ingredients. Two phases. One tube.</p>
-<h2>How to Use It</h2>
-<ol class="o-list">
-<li>Wash and dry the skin around the knee.</li>
-<li>Put a small amount of balm on the knee.</li>
-<li>Massage it in slowly, in circles, for about two minutes, until it’s absorbed.</li>
-<li>Repeat 2 to 3 times a day.</li>
-<li>Wash your hands afterwards and keep it away from your eyes.</li>
-</ol>
-<p>The first time, try a little on your forearm.</p>
-<p>If your skin is sensitive, start with a thin layer.</p>
-<h2>It Wasn’t Only Mihaela</h2>
-<p>Two other women noticed the tube.</p>
-<p><b>My sister Daniela, 56,</b> didn’t believe it. “I’ve tried everything. Nothing works.”</p>
-<p>She used it for two weeks without telling me. Then she said quietly, “I can actually feel the warmth building. None of the others ever did that.”</p>
-<p><b>My colleague Raluca, 38,</b> said no. “My knees don’t really hurt. If they get worse, I’ll buy something then.”</p>
-<p>I told her what I had learned. It starts quietly. A little stiffness. Then a gel, then another gel, then pills. And who knows what it will be in ten years.</p>
-<p>“And I should pay 119 lei for knees that don’t hurt much?”</p>
-<p>“You pay once for something that really works,” I said, “instead of buying five things that don’t.”</p>
-<p>She thought about it. She ordered that week.</p>
-<p>A month later, she told me, “I use it after long days. I wish I had started sooner.”</p>
-<p>Mihaela. My sister. My colleague.</p>
-<p>Three women, three ages, three different reasons to doubt it.</p>
-<p>The same small tube.</p>
-<section class="rv" id="rv" hidden><h2>Messages From Readers</h2><div id="rvl"></div></section>
-<h2>“119 Lei? That’s Crazy.”</h2>
-<p>That was my first reaction. When Mihaela told me the price, I was horrified.</p>
-<p>119 lei is not a small amount of money. I had gels at home that cost a fraction of that. All this, for one small tube?</p>
-<p>Mihaela said something that made me stop.</p>
-<p>“Don’t compare it with a gel. Compare it with what you’ve already spent.”</p>
-<p>So I did. Voltaren, Fastum, the comfrey gel, the horse balm, two supplements I took for months, the knee support, ice packs and a heating pad. I had never added it up. When I finally did, it was far more than 119 lei. And not one of those things did both steps.</p>
-<p>Then I asked why this one costs more.</p>
-<p>A normal gel does one thing, so it needs one or two main ingredients. That’s why it can be cheap.</p>
-<p>This balm does two things in order. It needs the cooling ingredients, the warming ones and the plant extracts: seven main ingredients, and every one costs money. They also have to work together, cool first and warm after, and that is much harder to make than a simple gel.</p>
-<p>So the price isn’t random.</p>
-<p>You’re paying for the ingredients, and for something most gels don’t have.</p>
-<p>For me, it did more than all the gels I’d used before, put together.</p>
-<p>That’s why I decided it was worth it.</p>
-<h2>How Ordering Works</h2>
-<p>[IMG6]</p>
-<p>I was nervous about ordering online. You probably are too.</p>
-<p>So here’s exactly how it works.</p>
-<ol class="o-list">
-<li><b>You fill in a short form.</b> Only your name and phone number. You don’t enter a card number.</li>
-<li><b>An operator calls you.</b></li>
-<li><b>If you go ahead, the courier brings the package to your door.</b></li>
-<li><b>You pay 119 lei when it arrives.</b></li>
-</ol>
-<p>About that call.</p>
-<p>It’s your chance to ask anything: how to use it, what’s inside, how delivery works.</p>
-<p>You’re not buying anything yet. You’re getting informed.</p>
-<p>If you’re not convinced after the call, you simply don’t go ahead.</p>
-<p>Keep your phone nearby after you send the form, and answer unknown numbers. That’s how the operator reaches you.</p>
-<a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
-<h2>Two Choices</h2>
-<p>Looking back, I had only two choices.</p>
-<p><b>Choice one:</b> keep doing what I’d been doing. Another gel, another pill, another bench, another year of watching everyone else walk ahead.</p>
-<p><b>Choice two:</b> try something that finally gives both steps, ask the operator whatever I wanted to know, and see for myself.</p>
-<p>I waited almost two years to choose the second one.</p>
-<p>I’m still a little angry at myself for that.</p>
-<p>If my story sounds familiar, you don’t have to wait as long as I did.</p>
-<a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
-<p>With love,</p>
-<p><b data-name>Adriana B.</b></p>
-<p><b>P.S.</b> Cold weather and the holidays are coming. For many women, that’s when the knees complain most, and when you most want to be on your feet, in the kitchen, at the table, out with everyone. If you order this week, you can start before it begins.</p>
-<p><b>P.P.S.</b> Ordering costs you one short form and one phone call. You pay nothing today, and you can ask the operator anything. Waiting costs you another month of the same.</p>
-<a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
-<form class="fm" id="order" method="post" action="#" novalidate>
-        <div class="product-name">LioStrong Balm</div>
-        <img class="product-img" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795786209/Screenshot_2026-11-25_212603.png" alt="LioStrong Balm">
-        <div class="product-price">119 lei</div>
-        <label class="f">Full name
-          <input type="text" name="name" autocomplete="name" placeholder="Your full name" required>
-        </label>
-        <label class="f">Phone number
-          <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="0722 123 456" required>
-          <span style="display:block;font-weight:400;font-size:12.5px;color:#666;margin-top:5px;">Write it your usual way: 0722 123 456 or +40 722 123 456</span>
-        </label>
-        <div class="err" id="err" role="alert">Please enter your name and a valid phone number, for example 0722 123 456.</div>
-        <button type="submit" class="btn-cta" id="submitBtn">ORDER NOW — PAY ON DELIVERY</button>
-        <div class="callback-box">
-          <p><strong>A representative will call you</strong> shortly to confirm your order. Please answer calls from unknown numbers.</p>
-          <p><strong>Cash on delivery</strong> — no card needed. You pay when it arrives.</p>
-        </div>
-        <p class="note">By submitting, you agree to our <a href="#" data-dialog="terms">Terms &amp; Conditions</a> and <a href="#" data-dialog="privacy">Privacy Policy</a>.</p>
-    </form>
-<section class="src" id="sources">
-      <h2>Sources and further reading</h2>
-      <ol>
-        <li>Cleveland Clinic. “What’s Better for Soothing Arthritis Pain: Ice or Heat?” health.clevelandclinic.org</li>
-        <li>Cleveland Clinic. “Ice vs. Heat: Which Is Better for Your Pain?” health.clevelandclinic.org</li>
-        <li>Harvard Health Publishing. “Cold versus heat for pain relief: How to use them safely and effectively.” health.harvard.edu</li>
-        <li>Hospital for Special Surgery (HSS). “Ice or Heat?” hss.edu</li>
-        <li>Houston Methodist. “Ice Vs. Heat: When to Use Which for Aches &amp; Pain.” April 2023. houstonmethodist.org</li>
-        <li>Baptist Health. “When to Use Ice vs. Heat for Muscle Soreness or Joint Pain.” baptisthealth.net</li>
-        <li>Lehigh Valley Health Network. “Hot vs. Cold: When to Use Ice or Heat for Pain Relief.” lvhn.org</li>
-        <li>The Nobel Assembly at Karolinska Institutet. “Press release: The Nobel Prize in Physiology or Medicine 2021.” 4 October 2021. nobelprize.org</li>
-        <li>“How do you feel? A warm and touching 2021 Nobel tribute.” Journal of Clinical Investigation. 2021;131(24):e156587.</li>
-        <li>Science News. “Discovering how we sense temperature and touch wins the 2021 medicine Nobel Prize.” sciencenews.org</li>
-      </ol>
-      <p class="n">General background on cold, heat and how they are sensed. These sources are not about LioStrong.</p>
-    </section>
+  <h1>Women With Knee Pain: Why Every Fix Works Only Halfway (And the Part Nobody Talks About)</h1>
+  
+  <p class="sub">I spent two years trying gels, pills and supplements. Then a friend told me <mark class="hl">the one thing every single one of them was missing</mark>.</p>
+  
+  <img class="sec-img" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=450&fit=crop&q=80" alt="A quiet park path" loading="eager" fetchpriority="high" onerror="this.remove()">
+  
+  <div class="by">
+    <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.style.visibility='hidden'">
+    <p>Written by <span data-name>Adriana B.</span><br>
+    <span class="d dynamic-date" id="authorDate"></span></p>
+  </div>
+
+  <p>For two years, I thought my knees were simply getting old.</p>
+  <p>I was wrong.</p>
+  <p>Here is what changed my mind.</p>
+  <p>One Sunday, I went for a walk with a group of friends.</p>
+  <p>About ten minutes in, my knees started to ache, so I sat down on the first bench I saw.</p>
+  <p>Then I noticed Mihaela.</p>
+  <p>She didn’t sit down. She kept walking with the group, laughing, not slowing down once.</p>
+  <p>That shocked me.</p>
+  <p>A year earlier, she was on a bench too, rubbing her knees and saying, “I think this is just how it is now.”</p>
+  <p>Now she was at the front, and I was the one left behind.</p>
+  <p>I called her the next day and asked what had changed.</p>
+  <p>She said, “Come over for coffee. I’ll tell you everything.”</p>
+  <p>I’ll tell you what she said in a moment.</p>
+  <p>But first, a quick check, so you know whether this is for you.</p>
+
+  <h2>Does This Sound Familiar?</h2>
+  <ul class="list-new">
+    <li>Your knees ache when you climb stairs or walk further than usual.</li>
+    <li>They ache after standing for a long time, or after a long day.</li>
+    <li>They feel stiff when you first get up, in the morning or after sitting.</li>
+    <li>Sometimes they crack or creak.</li>
+    <li>You’ve tried gels, pills and supplements. Some helped for a while. None solved it.</li>
+  </ul>
+  <p>You don’t need all five. One is enough.</p>
+  <p>If even one is true for you, keep reading.</p>
+  <p>What Mihaela told me applies to you too.</p>
+
+  <h2>Coffee at Mihaela’s</h2>
+  <p>A few days later, I sat in Mihaela’s kitchen. She poured two coffees and asked:</p>
+  <p>“Tell me about your knees. When do they bother you, and how do they feel?”</p>
+  <p>“On the stairs. On longer walks. After standing for a long time. The mornings are stiff. It’s a deep, heavy ache. Sometimes they crack.”</p>
+  <p>“And what are you afraid of?”</p>
+  <p>I hesitated. Then I said it out loud for the first time.</p>
+  <p>“That it’s heading toward surgery. That something will snap when I least expect it. That it will only get worse. And that nobody can really tell me why this is happening.”</p>
+  <p>Mihaela nodded. “I had every one of those fears.”</p>
+  <p>“Honestly, maybe it’s just my age,” I said. “Or my weight. Or I’ve used my knees too much over the years.”</p>
+  <p>“Maybe,” she said. “I thought the same. Those things may play a part. But whatever the reason, the area around your knee still gets irritated and tight. You feel that every day. And that part, you can look after.”</p>
+  <p>I liked that.</p>
+  <p>It was the first time anyone had given me something I could actually do.</p>
+  <p>“And what have you tried? Name me specifically which ones.”</p>
+  <p>So I named everything:</p>
+  <ul class="list-new">
+    <li>Voltaren gel</li>
+    <li>Fastum gel</li>
+    <li>A comfrey gel my doctor recommended</li>
+    <li>A strong horse balm</li>
+    <li>Pills from the pharmacy</li>
+    <li>Two different joint supplements, for months</li>
+    <li>A knee support</li>
+    <li>Exercises from YouTube</li>
+    <li>Ice</li>
+    <li>A heating pad</li>
+  </ul>
+  <p>“Did any of them work?”</p>
+  <p>“For a while. The gels helped for about an hour, then the ache came back. The pills helped for a few hours, but my stomach didn’t like them. The horse balm was so hot that my skin turned red. The supplements, I noticed nothing.”</p>
+  <p>Mihaela smiled. “Let me guess. Everything helped a little, and then it stopped.”</p>
+  <p>“Yes. How do you know?”</p>
+  <p>“Because I tried almost the same list. And I finally understood why none of it worked.”</p>
+
+  <h2>Why Your Knee Needs Both (In This Order)</h2>
+  <p>“Think of your knee as a hinge,” she said. “Around it are muscles and tendons. They work every time you take a step.”</p>
+  <p>“Two things happen to that area, again and again.”</p>
+  <p>“First, it gets irritated. After a long day, or too much walking or standing, it feels hot and heavy. That calls for something cool.”</p>
+  <p>“Second, it gets tight. After rest, in the morning, in cold weather, it feels stiff. That calls for warmth.”</p>
+  <p>“Here’s what nobody explains. These aren’t two different kinds of days. They’re two sides of the same area, and most of the time, both are there.”</p>
+  <p>“So what happens when you give it only one?”</p>
+  <p>“Only cool? The irritation calms down, but the stiffness stays.”</p>
+  <p>“Only warm? The stiffness eases, but the irritation gets stronger. That’s why the horse balm turned your skin red.”</p>
+  <p>“And if you do ice now and a heating pad later? Then one side is always untreated while you look after the other. It helps for a while, and then the other side takes over again.”</p>
+  <p>“The order matters too. Cool first, to calm the irritated area. Then warmth, to loosen it. Warmth first is too harsh on an area that’s already irritated.”</p>
+  <p>“So your knee doesn’t need cold or heat. It needs both, in order, every time.”</p>
+
+  <h2>The One-Sided Trap</h2>
+  <p>Every product on my list took care of one side.</p>
+  <p>Then the other side took over again.</p>
+  <p>So it always felt like it worked for a while, and then it stopped.</p>
+  <p>And I kept thinking something was wrong with me.</p>
+  <p><b>Nothing was wrong with me. I had only been given half the solution.</b></p>
+  <p>I started calling it <b>The One-Sided Trap.</b></p>
+
+  <h2>So Is There Anything That Does Both?</h2>
+  <p>“So what am I supposed to do?” I asked. “Ice first, then a heating pad, every day?”</p>
+  <p>Mihaela laughed. “That’s what I did at first. Ice, a timer, a warm towel, on the sofa. Who has time for that? And you can’t do it at work, or on a walk.”</p>
+  <p>“What about the products that say 2-in-1?”</p>
+  <p>“I checked those too. Most mix cool and warm together, or get the order wrong. A product that does it right is very rare.”</p>
+  <p>“So what did you find?”</p>
+  <p>She smiled and opened her bag.</p>
+
+  <h2>The Small Tube in Her Bag</h2>
+  <p>A small tube. White and orange, with a dark blue top.</p>
+  <p><b>LioStrong. A 2-in-1 balm.</b></p>
+  <p>My first thought: <i>“Another cream.”</i></p>
+  <p>I said it out loud.</p>
+  <p>She wasn’t offended. “I thought the same. But it does exactly what we just talked about.”</p>
+  <p>“How?”</p>
+  <p>“Two parts. The first is menthol, camphor and eucalyptus oil. You feel the cool within seconds. That’s the calming part.”</p>
+  <p>“A few minutes later, the second part starts: capsicum, an extract of hot pepper, and methyl salicylate. A gentle warmth spreads slowly. That’s the loosening part.”</p>
+  <p>“Same two steps, same order, in one tube.”</p>
+  <p>I read the label myself. Everything she said was there.</p>
+  <p>It wasn’t an injection.</p>
+  <p>It wasn’t another pill for my stomach.</p>
+  <p>It was a small tube you massage in.</p>
+
+  <h2>My First Two Weeks</h2>
+  <p>I ordered it that night. A few days later, it arrived, and I paid the courier.</p>
+  <p><b>Days 1 to 4.</b> I used it like any other cream. A little on each knee, rubbed in quickly, done. I felt the cool first, then a gentle warmth. It was pleasant. But honestly, it felt like everything else I had tried: nice, and nothing special.</p>
+  <p><b>Day 5.</b> I told Mihaela.</p>
+  <p>“Are you massaging it?” she asked.</p>
+  <p>“No. I just put it on.”</p>
+  <p>“That’s the problem. The massage is half of it. Take two minutes. Slow circles around the whole knee, until it’s absorbed.”</p>
+  <p>Two minutes sounded long.</p>
+  <p>It isn’t. I did it while the kettle boiled.</p>
+  <p><b>And that’s when it started to make a difference.</b></p>
+  <p>The cool felt clearer. The warmth lasted longer and spread further. I finally understood what Mihaela meant by two steps.</p>
+  <p><b>Week 1.</b> The first steps out of bed felt a little looser. One evening, I realised I had been standing at the stove for a long time without noticing.</p>
+  <p><b>Week 2.</b> I went up the stairs without thinking about them. I walked home from work instead of taking the bus. I stopped looking around for places to sit.</p>
+  <p>It wasn’t perfect every day. After a long day on my feet, my knees still let me know they were tired. But the heavy ache I knew so well showed up less often, and it didn’t stay as long.</p>
+  <p>Then Mihaela called.</p>
+  <p>“Walk on Sunday?”</p>
+  <p>“Yes,” I said. “Let’s go.”</p>
+
+  <h2>Back in the Park</h2>
+  <p>It was the same park. The same group of friends.</p>
+  <p>I walked with them. I didn’t look for a bench. I didn’t say “I’m just enjoying the sun.”</p>
+  <p>Around the ten-minute mark, I waited for the ache.</p>
+  <p>It didn’t come the way it used to.</p>
+  <p>I waited another ten minutes. Still nothing like before.</p>
+  <p>A little later, I realised I was walking next to Mihaela, and we were both laughing. I had no idea what about. I only knew I hadn’t thought about my knees for a long time.</p>
+  <p>When we stopped for coffee, it wasn’t because I needed to. It was because it was a beautiful day.</p>
+  <p>That evening, my knees felt tired. A normal kind of tired, the kind you get after a good walk, not the heavy ache I knew.</p>
+  <p>They didn’t become twenty again. I won’t tell you that.</p>
+  <p>But something changed, and it mattered more to me than anything.</p>
+  <p><b>I felt like myself again.</b></p>
+
+  <h2>What’s Inside</h2>
+  <p>By then, I wanted to know exactly what I was putting on my knees.</p>
+  <ul class="list-new">
+    <li><b>The cooling part:</b> menthol, camphor and eucalyptus</li>
+    <li><b>The warming part:</b> capsicum and methyl salicylate</li>
+    <li><b>The plant extracts:</b> comfrey (tătăneasă) and horse chestnut, both well known in massage balms</li>
+  </ul>
+  <p>Seven main ingredients. Two phases. One tube.</p>
+
+  <h2>How to Use It</h2>
+  <ol class="o-list">
+    <li>Wash and dry the skin around the knee.</li>
+    <li>Put a small amount of balm on the knee.</li>
+    <li>Massage it in slowly, in circles, for about two minutes, until it’s absorbed.</li>
+    <li>Repeat 2 to 3 times a day.</li>
+    <li>Wash your hands afterwards and keep it away from your eyes.</li>
+  </ol>
+  <p>The first time, try a little on your forearm.</p>
+  <p>If your skin is sensitive, start with a thin layer.</p>
+
+  <h2>It Wasn’t Only Mihaela</h2>
+  <p>Two other women noticed the tube.</p>
+  <p><b>My sister Daniela, 56,</b> didn’t believe it. “I’ve tried everything. Nothing works.”</p>
+  <p>She used it for two weeks without telling me. Then she said quietly, “I can actually feel the warmth building. None of the others ever did that.”</p>
+  <p><b>My colleague Raluca, 38,</b> said no. “My knees don’t really hurt. If they get worse, I’ll buy something then.”</p>
+  <p>I told her what I had learned. It starts quietly. A little stiffness. Then a gel, then another gel, then pills. And who knows what it will be in ten years.</p>
+  <p>“And I should pay 119 lei for knees that don’t hurt much?”</p>
+  <p>“You pay once for something that really works,” I said, “instead of buying five things that don’t.”</p>
+  <p>She thought about it. She ordered that week.</p>
+  <p>A month later, she told me, “I use it after long days. I wish I had started sooner.”</p>
+  <p>Mihaela. My sister. My colleague.</p>
+  <p>Three women, three ages, three different reasons to doubt it.</p>
+  <p>The same small tube.</p>
+
+  <section class="rv" id="rv" hidden>
+    <h2>Messages From Readers</h2>
+    <div id="rvl"></div>
+  </section>
+
+  <h2>“119 Lei? That’s Crazy.”</h2>
+  <p>That was my first reaction. When Mihaela told me the price, I was horrified.</p>
+  <p>119 lei is not a small amount of money. I had gels at home that cost a fraction of that. All this, for one small tube?</p>
+  <p>Mihaela said something that made me stop.</p>
+  <p>“Don’t compare it with a gel. Compare it with what you’ve already spent.”</p>
+  <p>So I did. Voltaren, Fastum, the comfrey gel, the horse balm, two supplements I took for months, the knee support, ice packs and a heating pad. I had never added it up. When I finally did, it was far more than 119 lei. And not one of those things did both steps.</p>
+  <p>Then I asked why this one costs more.</p>
+  <p>A normal gel does one thing, so it needs one or two main ingredients. That’s why it can be cheap.</p>
+  <p>This balm does two things in order. It needs the cooling ingredients, the warming ones and the plant extracts: seven main ingredients, and every one costs money. They also have to work together, cool first and warm after, and that is much harder to make than a simple gel.</p>
+  <p>So the price isn’t random.</p>
+  <p>You’re paying for the ingredients, and for something most gels don’t have.</p>
+  <p>For me, it did more than all the gels I’d used before, put together.</p>
+  <p>That’s why I decided it was worth it.</p>
+
+  <h2>How Ordering Works</h2>
+  <p>I was nervous about ordering online. You probably are too.</p>
+  <p>So here’s exactly how it works.</p>
+  <ol class="o-list">
+    <li><b>You fill in a short form.</b> Only your name and phone number. You don’t enter a card number.</li>
+    <li><b>An operator calls you.</b></li>
+    <li><b>If you go ahead, the courier brings the package to your door.</b></li>
+    <li><b>You pay 119 lei when it arrives.</b></li>
+  </ol>
+  <p>About that call.</p>
+  <p>It’s your chance to ask anything: how to use it, what’s inside, how delivery works.</p>
+  <p>You’re not buying anything yet. You’re getting informed.</p>
+  <p>If you’re not convinced after the call, you simply don’t go ahead.</p>
+  <p>Keep your phone nearby after you send the form, and answer unknown numbers. That’s how the operator reaches you.</p>
+
+  <a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
+
+  <h2>Two Choices</h2>
+  <p>Looking back, I had only two choices.</p>
+  <p><b>Choice one:</b> keep doing what I’d been doing. Another gel, another pill, another bench, another year of watching everyone else walk ahead.</p>
+  <p><b>Choice two:</b> try something that finally gives both steps, ask the operator whatever I wanted to know, and see for myself.</p>
+  <p>I waited almost two years to choose the second one.</p>
+  <p>I’m still a little angry at myself for that.</p>
+  <p>If my story sounds familiar, you don’t have to wait as long as I did.</p>
+
+  <a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
+
+  <p>With love,</p>
+  <p><b data-name>Adriana B.</b></p>
+  <p><b>P.S.</b> Cold weather and the holidays are coming. For many women, that’s when the knees complain most, and when you most want to be on your feet, in the kitchen, at the table, out with everyone. If you order this week, you can start before it begins.</p>
+  <p><b>P.P.S.</b> Ordering costs you one short form and one phone call. You pay nothing today, and you can ask the operator anything. Waiting costs you another month of the same.</p>
+
+  <a class="cta" href="#order">Get LioStrong — Pay on Delivery →</a>
+
+  <form class="fm" id="order" method="post" action="#" novalidate>
+    <div class="product-name">LioStrong Balm</div>
+    <img class="product-img" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795786209/Screenshot_2026-11-25_212603.png" alt="LioStrong Balm">
+    <div class="product-price">119 lei</div>
+    <label class="f">Full name
+      <input type="text" name="name" autocomplete="name" placeholder="Your full name" required>
+    </label>
+    <label class="f">Phone number
+      <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="0722 123 456" required>
+      <span style="display:block;font-weight:400;font-size:12.5px;color:#666;margin-top:5px;">Write it your usual way: 0722 123 456 or +40 722 123 456</span>
+    </label>
+    <div class="err" id="err" role="alert">Please enter your name and a valid phone number, for example 0722 123 456.</div>
+    <button type="submit" class="btn-cta" id="submitBtn">ORDER NOW — PAY ON DELIVERY</button>
+    <div class="callback-box">
+      <p><strong>A representative will call you</strong> shortly to confirm your order. Please answer calls from unknown numbers.</p>
+      <p><strong>Cash on delivery</strong> — no card needed. You pay when it arrives.</p>
+    </div>
+    <p class="note">By submitting, you agree to our <a href="#" data-dialog="terms">Terms &amp; Conditions</a> and <a href="#" data-dialog="privacy">Privacy Policy</a>.</p>
+  </form>
+
+  <section class="src" id="sources">
+    <h2>Sources and further reading</h2>
+    <ol>
+      <li>Cleveland Clinic. “What’s Better for Soothing Arthritis Pain: Ice or Heat?” health.clevelandclinic.org</li>
+      <li>Cleveland Clinic. “Ice vs. Heat: Which Is Better for Your Pain?” health.clevelandclinic.org</li>
+      <li>Harvard Health Publishing. “Cold versus heat for pain relief: How to use them safely and effectively.” health.harvard.edu</li>
+      <li>Hospital for Special Surgery (HSS). “Ice or Heat?” hss.edu</li>
+      <li>Houston Methodist. “Ice Vs. Heat: When to Use Which for Aches &amp; Pain.” April 2023. houstonmethodist.org</li>
+      <li>Baptist Health. “When to Use Ice vs. Heat for Muscle Soreness or Joint Pain.” baptisthealth.net</li>
+      <li>Lehigh Valley Health Network. “Hot vs. Cold: When to Use Ice or Heat for Pain Relief.” lvhn.org</li>
+      <li>The Nobel Assembly at Karolinska Institutet. “Press release: The Nobel Prize in Physiology or Medicine 2021.” 4 October 2021. nobelprize.org</li>
+      <li>“How do you feel? A warm and touching 2021 Nobel tribute.” Journal of Clinical Investigation. 2021;131(24):e156587.</li>
+      <li>Science News. “Discovering how we sense temperature and touch wins the 2021 medicine Nobel Prize.” sciencenews.org</li>
+    </ol>
+    <p class="n">General background on cold, heat and how they are sensed. These sources are not about LioStrong.</p>
+  </section>
 </div>
+
 <dialog id="dlg-thanks">
   <h2>Thank you!</h2>
   <p>Your request has been received.</p>
@@ -374,6 +432,7 @@ footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:p
   <p>Payment is cash on delivery — you pay when your parcel arrives.</p>
   <button data-close>Back to page</button>
 </dialog>
+
 <dialog id="dlg-terms">
   <h2>Terms &amp; Conditions</h2>
   <p>This website is an <strong>affiliate advertorial page</strong>. We are an independent affiliate partner of the product seller. We do not sell the product ourselves and we do not process payments.</p>
@@ -393,6 +452,7 @@ footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:p
   <p>The seller is responsible for the product, its delivery, returns and the fulfilment of your order. The operator of this page is not responsible for the product, the delivery or the seller's actions. For any questions about your order, please use the contact details provided by the representative during the confirmation call or on the delivery documents.</p>
   <button data-close>Close</button>
 </dialog>
+
 <dialog id="dlg-privacy">
   <h2>Privacy Policy</h2>
   <p>This page explains in simple terms how your data is used.</p>
@@ -406,24 +466,50 @@ footer a{color:#a1a7b2;font-size:13px;margin:0 6px;text-decoration:none;cursor:p
   <p>Your data is shared only with the seller / affiliate network, their delivery partner and the services mentioned above. We do not sell your data.</p>
   <button data-close>Close</button>
 </dialog>
+
 <footer>
-<p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product LioStrong. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. VitaDaily is an advertising brand and is not a health authority or a medical publisher. The narrator, the people in the story and the images are fictional and were created for advertising purposes; they are not real customers. Please read the product information and the ingredient list carefully before ordering (more information will be provided by our call center). LioStrong is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains methyl salicylate; do not use if allergic to any ingredient. Ingredients: Aqua, Alcohol, Glycerin, Paraffinum Liquidum, Menthol, Symphytum Officinale Leaf Extract, PEG-40 Hydrogenated Castor Oil, Phenoxyethanol, Ethylhexylglycerin, Capsicum Frutescens Resin, Camphor, Eucalyptus Globulus Leaf Oil, Abies Sibirica Oil, Pinus Pinaster Oil, Citrus Limon Peel Oil, Methyl Salicylate, Propylene Glycol, Aesculus Hippocastanum Seed Extract, Carbomer, Xanthan Gum, Niacinamide, Triethanolamine.</p>
-<div><a data-dialog="terms">Terms &amp; Conditions</a> | <a data-dialog="privacy">Privacy Policy</a></div>
-<p class="dsc" style="margin-top:10px">&copy; <span id="yr"></span> VitaDaily · Advertorial</p>
+  <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product LioStrong. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. VitaDaily is an advertising brand and is not a health authority or a medical publisher. The narrator, the people in the story and the images are fictional and were created for advertising purposes; they are not real customers. Please read the product information and the ingredient list carefully before ordering (more information will be provided by our call center). LioStrong is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains methyl salicylate; do not use if allergic to any ingredient. Ingredients: Aqua, Alcohol, Glycerin, Paraffinum Liquidum, Menthol, Symphytum Officinale Leaf Extract, PEG-40 Hydrogenated Castor Oil, Phenoxyethanol, Ethylhexylglycerin, Capsicum Frutescens Resin, Camphor, Eucalyptus Globulus Leaf Oil, Abies Sibirica Oil, Pinus Pinaster Oil, Citrus Limon Peel Oil, Methyl Salicylate, Propylene Glycol, Aesculus Hippocastanum Seed Extract, Carbomer, Xanthan Gum, Niacinamide, Triethanolamine.</p>
+  <div>
+    <a data-dialog="terms">Terms &amp; Conditions</a> |
+    <a data-dialog="privacy">Privacy Policy</a>
+  </div>
+  <p class="dsc" style="margin-top:10px">&copy; <span id="yr"></span> VitaDaily · Advertorial</p>
 </footer>
+
 <script>
 var ADV={name:'Adriana B.'};
 var REVIEWS=[];
 (function(){
- document.querySelectorAll('[data-name]').forEach(function(e){e.textContent=ADV.name});
- if(REVIEWS.length){var box=document.getElementById('rvl');REVIEWS.forEach(function(r){var c=document.createElement('div');c.className='rv-c';var p=document.createElement('p');p.textContent='“'+r.t+'”';var b=document.createElement('b');b.textContent=r.n;c.appendChild(p);c.appendChild(b);if(r.img){var i=document.createElement('img');i.src=r.img;i.alt='';c.appendChild(i)}box.appendChild(c)});document.getElementById('rv').hidden=false}
+  document.querySelectorAll('[data-name]').forEach(function(e){e.textContent=ADV.name});
+  if(REVIEWS.length){
+    var box=document.getElementById('rvl');
+    REVIEWS.forEach(function(r){
+      var c=document.createElement('div');
+      c.className='rv-c';
+      var p=document.createElement('p');
+      p.textContent='“'+r.t+'”';
+      var b=document.createElement('b');
+      b.textContent=r.n;
+      c.appendChild(p);
+      c.appendChild(b);
+      if(r.img){
+        var i=document.createElement('img');
+        i.src=r.img;
+        i.alt='';
+        c.appendChild(i)
+      }
+      box.appendChild(c)
+    });
+    document.getElementById('rv').hidden=false
+  }
 })();
 </script>
+
 <script>
 (function () {
   var WORKER_URL = 'https://arknet-proxy.jannnkovadomai.workers.dev/';
   var OFFER = 1738;
-  var FLOW  = null;
+  var FLOW = null;
   var DEBUG = /[?&]debug=1/.test(location.search);
   var d = new Date();
   d.setDate(d.getDate() - 3);
@@ -432,6 +518,7 @@ var REVIEWS=[];
   if (authorDate) authorDate.textContent = dateStr;
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
+
   function scrollToOrder(e) {
     e.preventDefault();
     var f = document.getElementById('order');
@@ -443,6 +530,7 @@ var REVIEWS=[];
   document.querySelectorAll('.cta, a[href="#order"]').forEach(function (el) {
     el.addEventListener('click', scrollToOrder);
   });
+
   document.querySelectorAll('[data-dialog]').forEach(function (el) {
     el.addEventListener('click', function (e) {
       e.preventDefault();
@@ -461,6 +549,7 @@ var REVIEWS=[];
       if (e.target === dlg) dlg.close();
     });
   });
+
   function okPhone(v) {
     var p = v.replace(/[^\d+]/g, ''), n = p.replace(/\D/g, '');
     if (/^(\+40|0040)/.test(p)) return n.replace(/^(00)?40/, '').replace(/^0/, '').length === 9;
@@ -469,6 +558,7 @@ var REVIEWS=[];
     if (/^7/.test(n)) return n.length === 9;
     return n.length >= 8 && n.length <= 15;
   }
+
   function toIntlPhone(v) {
     var p = v.replace(/[^\d+]/g, ''), n = p.replace(/\D/g, '');
     if (/^(\+40|0040)/.test(p)) return '40' + n.replace(/^(00)?40/, '').replace(/^0/, '');
@@ -476,9 +566,11 @@ var REVIEWS=[];
     if (/^7/.test(n) && n.length === 9) return '40' + n;
     return n.replace(/^00/, '');
   }
+
   function makeSubid() {
     return 'LS-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8);
   }
+
   var form = document.getElementById('order');
   var err = document.getElementById('err');
   var btn = document.getElementById('submitBtn');
@@ -488,10 +580,12 @@ var REVIEWS=[];
     data: 'Please check your name and phone number.',
     generic: 'The order could not be sent. Please try again.'
   };
+
   function showErr(msg, detail) {
     err.textContent = msg + (DEBUG && detail ? ' [DEBUG: ' + detail + ']' : '');
     err.style.display = 'block';
   }
+
   function showDone() {
     var dlg = document.getElementById('dlg-thanks');
     if (dlg) dlg.showModal();
@@ -499,6 +593,7 @@ var REVIEWS=[];
     btn.disabled = false;
     btn.textContent = 'ORDER NOW — PAY ON DELIVERY';
   }
+
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
     err.style.display = 'none';
@@ -510,6 +605,7 @@ var REVIEWS=[];
     }
     btn.disabled = true;
     btn.textContent = 'Sending…';
+
     var q = new URLSearchParams(window.location.search);
     var payload = {
       offer: OFFER,
@@ -527,6 +623,7 @@ var REVIEWS=[];
       utm_term: q.get('utm_term') || ''
     };
     if (FLOW) payload.flow = FLOW;
+
     try {
       var res = await fetch(WORKER_URL, {
         method: 'POST',
@@ -535,7 +632,9 @@ var REVIEWS=[];
       });
       var r = await res.json();
       if (r.status === 'ok' || (r.error === 'duplicate' && r.pin)) {
-        if (r.status === 'ok' && window.fbq) { try { fbq('track', 'Lead'); } catch (x) {} }
+        if (r.status === 'ok' && window.fbq) {
+          try { fbq('track', 'Lead'); } catch (x) {}
+        }
         showDone();
         return;
       }
