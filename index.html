@@ -36,28 +36,74 @@ img,video{max-width:100%;height:auto}
 .screen.active{display:block;min-height:100vh;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
 mark.hl{background:#ff0;color:#000;padding:2px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
-/* ============ FIXED HEADER (always visible, VitaDaily only) ============ */
+/* ============ FIXED HEADER ============ */
 #siteHeader{position:fixed;top:0;left:0;right:0;z-index:500;background:#fff;border-bottom:1px solid #ececec;height:var(--header-h);display:flex;align-items:center}
 #siteHeader .in{max-width:620px;margin:0 auto;padding:0 20px;width:100%;display:flex;align-items:center;justify-content:space-between}
 #siteHeader .logo{color:#000;font-size:22px;line-height:1;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;pointer-events:none}
 #siteHeader .logo b{font-weight:800}
 #siteHeader .logo::before{content:"";display:inline-block;width:18px;height:18px;border-radius:50%;border:3px solid #2f80ed;margin-right:8px}
-#siteHeader .hdr-step{font-family:var(--font-quiz);font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--g400);transition:color .3s}
-#siteHeader .hdr-step.on{color:var(--teal)}
 
 /* ============ LANDING ============ */
-.land-wrap{max-width:var(--max-w);margin:0 auto;padding:32px 24px 64px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.land-title{font-family:var(--font-quiz);font-size:clamp(24px,5.5vw,32px);line-height:1.25;font-weight:800;color:var(--g900);margin-bottom:14px;letter-spacing:-0.01em}
-.land-sub{font-size:15px;font-weight:400;color:var(--g700);line-height:1.65;margin-bottom:22px}
-.land-video{display:block;width:min(100%,440px);border-radius:12px;margin:0 auto 18px;background:#000;min-height:200px;object-fit:cover}
-.land-credit{display:inline-flex;align-items:center;gap:8px;margin:0 auto 28px;padding:8px 16px;background:var(--g100);border:1px solid var(--g200);border-radius:30px;font-size:13px;color:var(--g700)}
-.land-credit img{width:26px;height:26px;border-radius:50%;object-fit:cover;background:#1a1a1a}
+.land-wrap{
+  max-width:var(--max-w);margin:0 auto;
+  padding:clamp(10px,2.6vh,26px) 20px clamp(12px,2.6vh,26px);
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  min-height:calc(100vh - var(--header-h));
+  min-height:calc(100dvh - var(--header-h));
+}
+.land-title{
+  font-family:var(--font-quiz);
+  font-size:clamp(26px,7.2vw,36px);
+  line-height:1.18;font-weight:800;color:var(--g900);
+  letter-spacing:-0.022em;
+  margin-bottom:clamp(8px,1.7vh,16px);
+}
+.land-sub{
+  font-size:clamp(15px,4.1vw,17px);
+  font-weight:400;color:var(--g700);
+  line-height:1.5;
+  margin-bottom:clamp(10px,2vh,20px);
+}
+.land-video{
+  display:block;width:min(100%,420px);
+  height:clamp(120px,21vh,230px);
+  object-fit:cover;border-radius:14px;background:#000;
+  margin:0 auto clamp(10px,2vh,20px);
+}
+.land-credit{
+  display:inline-flex;align-items:center;gap:11px;
+  margin:0 auto clamp(12px,2.4vh,24px);
+  padding:7px 18px 7px 7px;
+  background:var(--g100);border:1px solid var(--g200);
+  border-radius:40px;font-size:13.5px;color:var(--g700);
+  text-align:left;line-height:1.35;
+}
+.land-credit img{
+  width:42px;height:42px;border-radius:50%;object-fit:cover;flex:none;
+  background:#1a1a1a;box-shadow:0 0 0 2px #fff,0 1px 5px rgba(0,0,0,.16);
+}
 .land-credit strong{color:var(--g900)}
-.btn-start{width:100%;max-width:440px;padding:18px 24px;background:var(--teal);color:#fff;border:none;border-radius:10px;font-family:var(--font-quiz);font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 6px 24px rgba(37,99,235,0.35);transition:background .15s,transform .1s;-webkit-tap-highlight-color:transparent;margin-bottom:14px}
+.btn-start{
+  width:100%;max-width:420px;
+  padding:17px 24px;background:var(--teal);color:#fff;
+  border:none;border-radius:10px;
+  font-family:var(--font-quiz);font-size:17px;font-weight:700;
+  cursor:pointer;box-shadow:0 6px 24px rgba(37,99,235,0.32);
+  transition:background .15s,transform .1s;
+  -webkit-tap-highlight-color:transparent;margin-bottom:11px;
+}
 .btn-start:hover{background:var(--teal-dark)}
 .btn-start:active{transform:scale(0.97)}
-.land-time{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;color:var(--g400)}
-.land-time svg{width:15px;height:15px;flex:none}
+.land-time{display:flex;align-items:center;justify-content:center;gap:7px;font-size:12.5px;color:var(--g400)}
+.land-time svg{width:14px;height:14px;flex:none}
+@media (max-height:680px) and (max-width:879px){
+  .land-title{font-size:clamp(21px,6vw,27px);margin-bottom:7px}
+  .land-sub{font-size:13.5px;line-height:1.45;margin-bottom:9px}
+  .land-video{height:clamp(96px,16vh,150px);margin-bottom:9px}
+  .land-credit{padding:5px 14px 5px 5px;margin-bottom:10px;font-size:12.5px}
+  .land-credit img{width:32px;height:32px}
+  .btn-start{padding:14px 20px;font-size:16px;margin-bottom:8px}
+}
 
 /* ============ QUIZ ============ */
 #quiz{overflow-y:auto}
@@ -71,7 +117,6 @@ mark.hl{background:#ff0;color:#000;padding:2px 0;-webkit-box-decoration-break:cl
 .btn-back svg{width:24px;height:24px}
 .q-counter{font-size:17px;font-weight:600;color:var(--g700);white-space:nowrap;font-variant-numeric:tabular-nums}
 .q-counter .denom{color:var(--g400);font-weight:400}
-.q-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--teal-dark);background:var(--teal-light);padding:4px 12px;border-radius:20px;margin:0 auto 14px}
 #quiz-body{flex:1;overflow-y:auto;overflow-x:hidden;padding:22px 24px 150px;width:100%;display:flex;flex-direction:column}
 #quiz-card{display:flex;flex-direction:column;will-change:transform,opacity}
 .q-hint{font-size:15px;color:var(--g400);margin-bottom:14px;text-align:center}
@@ -92,15 +137,11 @@ mark.hl{background:#ff0;color:#000;padding:2px 0;-webkit-box-decoration-break:cl
 .slide-img{width:100%;height:210px;object-fit:cover;border-radius:12px;background:var(--g100);display:block}
 .slide-text{font-size:16px;font-weight:400;color:var(--g700);line-height:1.75}
 .slide-text strong{color:var(--g900)}
-/* floating "noted" tick feedback */
-#floatTick{position:fixed;left:50%;bottom:130px;transform:translateX(-50%) translateY(10px);background:var(--g900);color:#fff;font-family:var(--font-quiz);font-size:13.5px;font-weight:700;padding:8px 18px;border-radius:30px;opacity:0;pointer-events:none;z-index:400;transition:opacity .18s,transform .18s;box-shadow:0 6px 20px rgba(0,0,0,.25)}
-#floatTick.show{opacity:1;transform:translateX(-50%) translateY(0)}
 .fixed-bottom{position:fixed;bottom:0;left:0;width:100%;max-width:100vw;padding:10px 24px 24px;background:#fff;border-top:1px solid #F0F0F0;display:none;z-index:100}
 .fixed-bottom-inner{max-width:var(--max-w);margin:0 auto}
 .btn-continue{background:var(--teal);color:#fff;border:none;border-radius:10px;font-family:var(--font-quiz);font-size:16px;font-weight:700;padding:15px 32px;cursor:pointer;width:100%;transition:opacity .15s,transform .12s;box-shadow:0 4px 16px rgba(37,99,235,0.28);-webkit-tap-highlight-color:transparent}
 .btn-continue:active:not(:disabled){transform:scale(.98)}
 .btn-continue:disabled{opacity:.3;cursor:not-allowed;box-shadow:none}
-@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 
 /* ============ LOADING ============ */
 .loading-inner{max-width:var(--max-w);margin:0 auto;padding:30px 20px 60px}
@@ -132,54 +173,77 @@ mark.hl{background:#ff0;color:#000;padding:2px 0;-webkit-box-decoration-break:cl
 .mq-opt.sel{border-color:var(--teal);background:var(--teal);color:#fff}
 .mq-note{margin-top:12px;font-size:12.5px;color:var(--g400);text-align:center}
 
-/* ============ RESULT / CUSTOM SALES PAGE ============ */
-.page{max-width:620px;margin:0 auto;padding:0 15px}
-.page h1{font-family:var(--font-quiz);font-size:clamp(26px,6vw,34px);line-height:1.25;font-weight:800;margin:26px 0 14px;color:#111;letter-spacing:-0.01em}
-.page h2{font-family:var(--font-quiz);font-size:clamp(22px,5vw,28px);font-weight:800;line-height:1.3;margin:38px 0 14px;color:#111;letter-spacing:-0.01em}
-.page h3{font-size:18px;font-weight:700;margin:22px 0 8px;color:#111}
-.sub{font-size:17px;line-height:1.6;font-style:italic;font-weight:400;margin:0 0 20px;color:#444}
-.page p{margin:0 0 18px;font-size:16.5px;line-height:1.65;color:#222}
-.sec-img{display:block;width:100%;border-radius:10px;margin:0 0 20px}
-.by{display:flex;align-items:center;margin:0 0 20px}
-.by img{width:50px;height:50px;border-radius:50%;object-fit:cover;background:#1a1a1a;flex:none}
-.by p{margin:0 0 0 10px;font-style:italic;line-height:1.45;font-size:15px;color:#333}
-.by .d{color:#4d5358}
-.page ul.list-new{list-style:disc;padding-left:0;margin:0 0 18px;list-style-position:inside}
-.page ul.list-new li{margin-bottom:12px}
-.page ol.o-list{padding:0;margin:0 0 18px;list-style-position:inside}
-.page ol.o-list li{margin-bottom:12px}
+/* ============ RESULT PAGE ============ */
+.page{max-width:600px;margin:0 auto;padding:0 16px 30px}
+.page p{margin:0 0 14px;font-size:16px;line-height:1.62;color:#262626}
+.page h1{font-family:var(--font-quiz);font-size:clamp(25px,6.4vw,32px);line-height:1.2;font-weight:800;letter-spacing:-0.022em;margin:0 0 10px;color:#0d0d0d}
+.page h2{font-family:var(--font-quiz);font-size:clamp(20px,5vw,25px);line-height:1.26;font-weight:800;letter-spacing:-0.018em;margin:0 0 12px;color:#0d0d0d}
+.page h3{font-size:17px;font-weight:700;margin:22px 0 8px;color:#111}
 
-/* result hero */
-.result-hero{background:linear-gradient(160deg,#F4F8FD,#E9F1FA);border:2px solid var(--teal);border-radius:16px;padding:26px 22px;margin:22px 0 10px;position:relative;overflow:hidden}
-.result-hero h2{font-size:clamp(22px,5vw,26px);line-height:1.3;color:#111;padding:0;margin:0 0 8px}
-.result-hero .res-badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:#fff;background:var(--teal);padding:4px 12px;border-radius:20px;margin-bottom:14px}
-.res-summary{list-style:none;padding:0;margin:0}
-.res-summary li{padding:10px 0;border-bottom:1px solid rgba(74,127,193,.18);font-size:15.5px;color:#333;display:flex;gap:8px;line-height:1.5}
-.res-summary li:last-child{border-bottom:none}
-.res-summary li::before{content:"\2713";color:var(--teal);font-weight:800;flex:none}
-.res-note{background:#fff8d6;border:1px solid #e3d27a;border-radius:10px;padding:14px 16px;font-size:14.5px;line-height:1.6;color:#5a4d12;margin:14px 0 10px}
-/* custom insight blocks */
-.insight{background:#fff;border:1px solid var(--g200);border-left:5px solid var(--teal);border-radius:12px;padding:18px 18px 14px;margin:0 0 14px;box-shadow:0 2px 10px rgba(20,40,80,.05)}
-.insight .ins-tag{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--teal-dark);margin-bottom:6px}
-.insight p{margin:0;font-size:15.5px;line-height:1.6;color:#333}
-.insight p+p{margin-top:8px}
-.why-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #eee}
-.why-item:last-child{border-bottom:none}
-.why-x{flex:none;width:26px;height:26px;border-radius:50%;background:#fdecec;color:#c0392b;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:2px}
-.why-item .why-t{font-weight:700;font-size:15.5px;color:#111;margin-bottom:3px}
-.why-item .why-d{font-size:14.5px;color:#555;line-height:1.55}
-.plan-step{display:flex;gap:14px;margin:0 0 14px;align-items:flex-start}
-.plan-num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-family:var(--font-quiz);display:flex;align-items:center;justify-content:center;font-size:16px}
-.plan-step .plan-t{font-weight:700;font-size:16px;color:#111;margin-bottom:3px}
-.plan-step .plan-d{font-size:14.5px;color:#555;line-height:1.55}
-.math-box{background:#0f2438;color:#eaf2fb;border-radius:14px;padding:22px 20px;margin:8px 0 6px}
-.math-box .math-row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:14.5px}
+.res-head{padding:26px 0 0}
+.res-eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--teal-dark);background:var(--teal-light);padding:5px 12px;border-radius:20px;margin-bottom:12px}
+.res-lead{font-size:16.5px;line-height:1.55;color:var(--g600);margin:0 0 16px}
+.res-author{display:flex;align-items:center;gap:11px;background:#fff;border:1px solid var(--g200);border-radius:14px;padding:10px 14px 10px 10px;margin:0 0 22px}
+.res-author img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#111;flex:none}
+.res-author b{display:block;font-size:14px;color:var(--g900);line-height:1.3}
+.res-author span{font-size:12.5px;color:var(--g400)}
+
+.card{background:#fff;border:1px solid var(--g200);border-radius:16px;padding:20px;margin:0 0 16px}
+.card-hero{background:linear-gradient(165deg,#F5F9FE,#E8F1FB);border:2px solid var(--teal);padding:22px 18px}
+.res-badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--teal);padding:5px 12px;border-radius:20px;margin-bottom:12px}
+.page .card-title{font-family:var(--font-quiz);font-size:clamp(19px,4.6vw,23px);line-height:1.3;font-weight:800;color:#0F2438;margin:0 0 16px}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat{background:rgba(255,255,255,.82);border:1px solid rgba(74,127,193,.22);border-radius:10px;padding:9px 11px}
+.stat .k{display:block;font-size:10px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;color:var(--teal-dark);opacity:.85;margin-bottom:3px}
+.stat .v{font-size:13.5px;font-weight:600;color:#12283d;line-height:1.35}
+.stat.wide{grid-column:1 / -1}
+
+.block{margin:0 0 30px}
+.block > p:last-child{margin-bottom:0}
+
+.callout{border-radius:14px;padding:16px 18px;margin:0 0 16px}
+.callout p{margin:0;font-size:15.5px;line-height:1.6}
+.callout p + p{margin-top:9px}
+.callout-info{background:var(--teal-light);border:1px solid rgba(74,127,193,.3);color:#1B3F68}
+.callout-warn{background:#FFF9E4;border:1px solid #E8D98E;color:#5B4B0F}
+.callout-label{font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--teal-dark);margin-bottom:6px}
+
+.why-list{display:flex;flex-direction:column;gap:10px}
+.why-item{display:flex;gap:12px;background:#FAFBFD;border:1px solid var(--g200);border-radius:12px;padding:14px 15px}
+.why-x{flex:none;width:22px;height:22px;border-radius:50%;background:#FDECEC;color:#C0392B;font-weight:800;font-size:13px;line-height:1;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.why-t{font-weight:700;font-size:15px;color:#111;margin-bottom:3px;line-height:1.35}
+.why-d{font-size:14px;color:#555;line-height:1.55}
+
+.plan{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.plan-step{display:flex;gap:12px;background:#fff;border:1px solid var(--g200);border-radius:12px;padding:14px 15px}
+.plan-num{flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-family:var(--font-quiz);font-weight:800;font-size:13.5px;display:flex;align-items:center;justify-content:center}
+.plan-t{font-weight:700;font-size:15px;color:#111;margin-bottom:3px;line-height:1.35}
+.plan-d{font-size:14px;color:#555;line-height:1.55}
+
+.math-box{background:#0F2438;color:#EAF2FB;border-radius:14px;padding:18px;margin:0 0 14px}
+.math-box .math-row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.13);font-size:14px}
 .math-box .math-row:last-of-type{border-bottom:none}
 .math-box .math-row span:last-child{font-weight:700;white-space:nowrap}
-.math-box .math-total{display:flex;justify-content:space-between;margin-top:12px;padding-top:12px;border-top:2px solid #FFE400;font-size:17px;font-weight:800}
-.math-box .math-hint{margin:12px 0 0;font-size:13px;color:#9fb8d4;line-height:1.5}
+.math-box .math-total{display:flex;justify-content:space-between;gap:14px;margin-top:10px;padding-top:12px;border-top:2px solid #FFE400;font-size:16px;font-weight:800}
+.math-box .math-hint{margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#9FB8D4}
+
+.bullets{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:10px}
+.bullets li{position:relative;padding-left:26px;font-size:15.5px;line-height:1.6;color:#262626}
+.bullets li::before{content:"\2713";position:absolute;left:0;top:-1px;color:var(--teal);font-weight:800;font-size:16px}
+
+.steps{list-style:none;counter-reset:s;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:10px}
+.steps li{position:relative;padding:14px 15px 14px 50px;background:#fff;border:1px solid var(--g200);border-radius:12px;font-size:15px;line-height:1.55;color:#262626;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:24px;height:24px;border-radius:50%;background:var(--teal-light);color:var(--teal-dark);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;font-family:var(--font-quiz)}
+
+.quote{background:#FAFBFD;border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:14px 16px;margin:0 0 12px;font-size:15px;line-height:1.6;color:#333;font-style:italic}
+.quote .who{display:block;margin-top:8px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--g600)}
+
+.sec-img{display:block;width:100%;border-radius:12px;margin:0 0 18px}
+.signoff{font-size:16px;line-height:1.65;color:#262626}
+.ps{background:#FAFBFD;border:1px dashed var(--g300);border-radius:12px;padding:14px 16px;font-size:14.5px;line-height:1.6;color:#444;margin-top:16px}
+
 /* CTA + form */
-.cta,.btn-cta{display:block;background:#FFE400;color:#000!important;font-family:Helvetica,Arial,sans-serif;font-size:26px;font-weight:700;line-height:30px;padding:16px 10px;width:100%;text-align:center;border:0;border-radius:8px;box-shadow:0 0 1px 1px #dadada;text-decoration:none;cursor:pointer;transition:transform .1s}
+.cta,.btn-cta{display:block;background:#FFE400;color:#000!important;font-family:Helvetica,Arial,sans-serif;font-size:clamp(19px,5vw,24px);font-weight:700;line-height:1.25;padding:16px 10px;width:100%;text-align:center;border:0;border-radius:8px;box-shadow:0 0 1px 1px #dadada;text-decoration:none;cursor:pointer;transition:transform .1s}
 .cta:active,.btn-cta:active{transform:scale(.98)}
 .cta{margin:22px 0}
 .btn-cta[disabled]{opacity:.6;cursor:wait}
@@ -200,6 +264,18 @@ mark.hl{background:#ff0;color:#000;padding:2px 0;-webkit-box-decoration-break:cl
 .fm .note{font-size:13.5px;color:#555;text-align:center;margin:14px 0 0}
 .fm .note a{color:#000;text-decoration:underline;cursor:pointer}
 .err{display:none;margin:10px 0 0;padding:10px 12px;border-radius:6px;background:#fdecec;color:#9b1c1c;font-size:15px;line-height:1.45}
+
+/* sticky desktop sidebar */
+.page-side{display:none}
+.side-card{background:#fff;border:1px solid var(--g200);border-radius:16px;padding:20px;box-shadow:0 8px 30px rgba(20,40,80,.09);margin-bottom:14px}
+.side-price{font-family:var(--font-quiz);font-size:34px;font-weight:800;color:#0d0d0d;text-align:center;line-height:1;margin:0 0 4px}
+.side-price-sub{text-align:center;font-size:13px;color:var(--g400);margin:0 0 14px}
+.side-cta{font-size:19px!important;line-height:1.3!important;padding:14px 10px!important;margin-bottom:14px}
+.side-trust{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.side-trust li{position:relative;padding-left:22px;font-size:13.5px;color:#444;line-height:1.4}
+.side-trust li::before{content:"\2713";position:absolute;left:0;top:0;color:var(--teal);font-weight:800}
+.side-note{font-size:12px;color:var(--g400);line-height:1.5;margin:12px 0 0;text-align:center}
+
 /* dialogs */
 dialog{border:0;border-radius:10px;padding:24px;max-width:560px;width:92%;max-height:88vh;color:#222;font-size:15px;line-height:1.6;overflow-y:auto}
 dialog::backdrop{background:rgba(10,20,40,.55)}
@@ -225,9 +301,52 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   #dlg-thanks .call{font-size:16px;line-height:24px}
 }
 @media (max-width:480px){
-  .cta{font-size:20px;line-height:25px;padding:14px 10px}
   .fm .btn-cta{font-size:19px}
-  .page h2{font-size:22px}
+}
+
+/* ============ DESKTOP ============ */
+@media (min-width:880px){
+  #siteHeader .in{max-width:1100px}
+  .land-wrap{
+    max-width:1100px;padding:48px 24px;text-align:left;
+    display:grid;grid-template-columns:1.05fr 1fr;
+    grid-template-areas:"t v" "s v" "c v" "b v" "m v";
+    column-gap:56px;align-content:center;
+  }
+  .land-title{grid-area:t;font-size:clamp(32px,3.4vw,44px);margin-bottom:16px}
+  .land-sub{grid-area:s;font-size:17.5px;line-height:1.6;margin-bottom:22px}
+  .land-video{grid-area:v;width:100%;height:420px;margin:0;align-self:center}
+  .land-credit{grid-area:c;justify-self:start;margin:0 0 24px;padding:8px 20px 8px 8px}
+  .land-credit img{width:48px;height:48px}
+  .btn-start{grid-area:b;max-width:none;padding:18px 28px;font-size:18px;margin-bottom:12px}
+  .land-time{grid-area:m;justify-content:flex-start;font-size:13px}
+  .quiz-wrap{max-width:560px}
+  .fixed-bottom-inner{max-width:560px}
+  .loading-inner{max-width:520px}
+
+  /* result: two-column with sticky sidebar */
+  .page{max-width:1100px;padding:0 24px 50px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:44px;align-items:start}
+  .page-main{grid-column:1;grid-row:1;min-width:0}
+  .page-side{display:block;grid-column:2;grid-row:1;align-self:stretch}
+  .side-sticky{position:sticky;top:calc(var(--header-h) + 20px)}
+  .page p{font-size:17px}
+  .page h1{font-size:38px;line-height:1.18}
+  .page h2{font-size:27px}
+  .page .card-title{font-size:24px}
+  .res-lead{font-size:17.5px}
+  .stat .v{font-size:14.5px}
+  .stat .k{font-size:10.5px}
+  .callout p{font-size:16px}
+  .why-t{font-size:15.5px}
+  .why-d{font-size:14.5px}
+  .plan-t{font-size:15.5px}
+  .plan-d{font-size:14.5px}
+  .bullets li,.steps li,.quote{font-size:16px}
+  .sec-img{max-height:400px;object-fit:cover}
+  .fm{max-width:560px;margin-left:auto;margin-right:auto}
+  .cta{max-width:560px;margin-left:auto;margin-right:auto}
+  .cta-sub{margin-top:-12px}
+  .res-head{padding-top:34px}
 }
 </style>
 <base target="_blank">
@@ -238,7 +357,6 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
 <header id="siteHeader">
   <div class="in">
     <span class="logo"><b>Vita</b>Daily</span>
-    <span class="hdr-step" id="hdrStep">Health Quiz</span>
   </div>
 </header>
 
@@ -254,7 +372,7 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
 
     <div class="land-credit">
       <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.style.display='none'">
-      <span>Created by <strong>Adriana B.</strong> &middot; <span class="dynamic-date" id="authorDate"></span></span>
+      <span>Created by <strong>Adriana B.</strong><br><span class="dynamic-date" id="authorDate" style="font-size:12px;color:#7a8290"></span></span>
     </div>
 
     <button class="btn-start" onclick="startQuiz()">START THE QUIZ &rarr;</button>
@@ -287,7 +405,6 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
     </div>
   </div>
 </div>
-<div id="floatTick">&check; Noted</div>
 
 <!-- ============ LOADING ============ -->
 <div class="screen" id="loading">
@@ -330,135 +447,173 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   </div>
 </div>
 
-<!-- ============ RESULT / CUSTOM PAGE ============ -->
+<!-- ============ RESULT PAGE ============ -->
 <div class="screen" id="result">
   <div class="page" id="result-page">
-    <h1 id="res-h1">Your knee profile &mdash; analysed from your answers</h1>
-    <p class="sub" id="res-sub">No generic advice. Everything below is built from the 13 answers you just gave me.</p>
 
-    <div class="by">
-      <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.style.visibility='hidden'">
-      <p>Your personal result &middot; reviewed by <span data-name>Adriana B.</span><br>
-      <span class="d" id="resDate"></span></p>
-    </div>
+    <div class="page-main">
 
-    <div class="result-hero">
-      <span class="res-badge">Your result</span>
-      <h2 id="res-title">Your knee needs <u>both</u> cool and warm &mdash; in the right order.</h2>
-      <ul class="res-summary" id="res-summary"></ul>
-    </div>
-
-    <div class="res-note" id="res-note"></div>
-
-    <h2 id="res-h2-why">Why nothing you tried lasted</h2>
-    <p id="res-why-intro"></p>
-    <div id="res-why-list"></div>
-
-    <div class="insight">
-      <div class="ins-tag">The pattern behind it</div>
-      <p id="res-trap"></p>
-    </div>
-
-    <h2 id="res-h2-plan">What actually helps a knee like yours</h2>
-    <p>Based on your answers, here is the routine your knee is asking for. This part is free &mdash; write it down.</p>
-    <div id="res-plan"></div>
-
-    <div class="insight">
-      <div class="ins-tag">One honest warning</div>
-      <p>None of this is a cure. A knee that has been complaining for <span id="res-dur-inline"></span> will not be fixed by one trick. But comfort &mdash; real, daily comfort &mdash; changes everything about how you live while you sort the rest out with your doctor.</p>
-    </div>
-
-    <h2>Now let&rsquo;s talk about the money you already spent</h2>
-    <p>You told me exactly what you tried. So let&rsquo;s do the math together &mdash; roughly, pharmacy prices, and I&rsquo;ll stay fair:</p>
-    <div class="math-box" id="res-math"></div>
-    <p id="res-math-after"></p>
-
-    <h2>So what finally worked for me &mdash; and why it&rsquo;s 119 lei</h2>
-    <p>I&rsquo;m not going to pretend 119 lei for a small tube is &ldquo;cheap&rdquo;. A normal gel is 50. Here is why the price is what it is &mdash; and why, after your math above, it may be the smallest number on this page.</p>
-    <ul class="list-new">
-      <li><strong>It does two jobs, not one.</strong> A gel needs one active ingredient. This needs the cooling set (menthol, camphor, eucalyptus) <em>and</em> the warming set (capsicum, methyl salicylate) <em>and</em> the plant extracts (comfrey, horse chestnut). That&rsquo;s a different league of formulation.</li>
-      <li><strong>The order is engineered, not mixed.</strong> Cool first, then warmth &mdash; built into one tube, so you can&rsquo;t get it wrong. Making a balm that switches phases instead of just &ldquo;tingling&rdquo; is genuinely harder to manufacture.</li>
-      <li><strong>It replaces a drawer of half-solutions.</strong> Look at your number above. One tube that does both steps vs. five products that each did half.</li>
-    </ul>
-    <p>It&rsquo;s called <strong>LioStrong</strong>. And before you roll your eyes &mdash; here is exactly how it maps onto <em>your</em> answers:</p>
-    <div class="insight" id="res-match">
-      <div class="ins-tag">How it matches your profile</div>
-      <p id="res-match-text"></p>
-    </div>
-
-    <img class="sec-img" src="https://picsum.photos/seed/product-reveal-tube/1200/800" alt="">
-
-    <h3>How to use it (the half everyone skips)</h3>
-    <p>The massage is half of the effect. Two minutes, slow circles around the whole knee &mdash; while the kettle boils.</p>
-    <ol class="o-list">
-      <li>Wash and dry the skin around your knee.</li>
-      <li>A small amount on each knee.</li>
-      <li>Massage in slowly, in circles, ~2 minutes, until absorbed.</li>
-      <li>2&ndash;3 times a day &mdash; and always once before bed.</li>
-      <li>Wash your hands.</li>
-    </ol>
-    <p>Be honest with yourself for two weeks. That&rsquo;s the deal I made with myself, and it&rsquo;s the only reason I&rsquo;m writing this.</p>
-
-    <img class="sec-img" src="https://picsum.photos/seed/park-walking-friends/1200/800" alt="">
-
-    <h2>It wasn&rsquo;t only me</h2>
-    <p>My sister Daniela, 56, didn&rsquo;t believe me. Two weeks later, quietly: <em>&ldquo;I can actually feel the warmth building. None of the others ever did that.&rdquo;</em></p>
-    <p>My mother, 71, had heard <em>&ldquo;at your age, what do you expect?&rdquo;</em> for years. A few weeks after trying it she called me from the garden: <em>&ldquo;I&rsquo;ve been out here a while. I haven&rsquo;t even thought about sitting down.&rdquo;</em></p>
-
-    <h2>How ordering works (no card, no risk)</h2>
-    <ol class="o-list">
-      <li>Fill in the short form below &mdash; name and phone only.</li>
-      <li>An operator calls you &mdash; ask anything: ingredients, usage, delivery.</li>
-      <li>Courier brings it to your door.</li>
-      <li>You pay <strong>119 lei, cash on delivery</strong>. If the call doesn&rsquo;t convince you, you simply don&rsquo;t order.</li>
-    </ol>
-    <p>One tip: after sending the form, keep your phone nearby and answer unknown numbers.</p>
-
-    <a class="cta" href="#order" data-scroll-order>GET LIOSTRONG &mdash; PAY ON DELIVERY &rarr;</a>
-    <p class="cta-sub">Cash on delivery &middot; No card needed &middot; You decide after the confirmation call</p>
-
-    <h2>Two choices</h2>
-    <p>One: another gel, another pill, another bench, another year of watching everyone walk ahead. Two: try the only thing that finally did <em>both</em> steps &mdash; and judge it yourself, at your door, for 119 lei.</p>
-    <p>I waited almost two years to make that choice. You don&rsquo;t have to.</p>
-    <p>With love,<br>Adriana B.</p>
-    <p>P.S. Last year I told myself &ldquo;I&rsquo;ll deal with it later.&rdquo; Later lasted two years &mdash; about 100 Sundays, most of them on a bench. I can&rsquo;t get those back. You still have yours.</p>
-
-    <section class="fm" id="orderWrap">
-      <form id="order" method="post" action="#" novalidate>
-        <p class="product-name">LioStrong Balm</p>
-        <img class="product-img" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795786209/Screenshot_2026-11-25_212603.png" alt="LioStrong Balm" onerror="this.style.display='none'">
-        <p class="product-price">119 lei</p>
-        <p class="product-price-sub">Cash on delivery &mdash; pay when the parcel arrives</p>
-        <label class="f">Full name
-          <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Your full name">
-        </label>
-        <label class="f">Phone number
-          <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="0722 123 456">
-          <span style="display:block;font-weight:400;font-size:12.5px;color:#666;margin-top:5px;">Write it your usual way: 0722 123 456 or +40 722 123 456</span>
-        </label>
-        <div class="err" id="err" role="alert">Please enter your name and a valid phone number, for example 0722 123 456.</div>
-        <button type="submit" class="btn-cta" id="submitBtn">ORDER NOW &mdash; PAY ON DELIVERY</button>
-        <div class="callback-box">
-          <p><strong>A representative will call you</strong> shortly to confirm your order. Please answer calls from unknown numbers.</p>
-          <p><strong>Cash on delivery</strong> &mdash; no card needed. You pay when it arrives.</p>
+      <div class="res-head">
+        <span class="res-eyebrow">Your personal result</span>
+        <h1 id="res-h1">Your knee profile</h1>
+        <p class="res-lead" id="res-sub">No generic advice. Everything below is built from the answers you just gave.</p>
+        <div class="res-author">
+          <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.style.visibility='hidden'">
+          <div><b>Reviewed by Adriana B.</b><span class="res-date"></span></div>
         </div>
-        <p class="note">By submitting, you agree to our <a href="#" data-dialog="terms">Terms &amp; Conditions</a> and <a href="#" data-dialog="privacy">Privacy Policy</a>.</p>
-      </form>
-    </section>
+      </div>
 
-    <section class="src" id="sources">
-      <h2>Sources and further reading</h2>
-      <ol>
-        <li>Cleveland Clinic. &ldquo;What&rsquo;s Better for Soothing Arthritis Pain: Ice or Heat?&rdquo; health.clevelandclinic.org</li>
-        <li>Harvard Health Publishing. &ldquo;Cold versus heat for pain relief: How to use them safely and effectively.&rdquo; health.harvard.edu</li>
-        <li>Hospital for Special Surgery (HSS). &ldquo;Ice or Heat?&rdquo; hss.edu</li>
-        <li>Houston Methodist. &ldquo;Ice Vs. Heat: When to Use Which for Aches &amp; Pain.&rdquo; houstonmethodist.org</li>
-        <li>Baptist Health. &ldquo;When to Use Ice vs. Heat for Muscle Soreness or Joint Pain.&rdquo; baptisthealth.net</li>
-        <li>The Nobel Assembly at Karolinska Institutet. &ldquo;Press release: The Nobel Prize in Physiology or Medicine 2021.&rdquo; nobelprize.org</li>
-      </ol>
-      <p class="n">General background on cold, heat and how they are sensed. These sources are not about LioStrong.</p>
-    </section>
-  </div>
+      <section class="card card-hero">
+        <span class="res-badge">Profile identified</span>
+        <h2 class="card-title" id="res-title"></h2>
+        <div class="stat-grid" id="res-stats"></div>
+      </section>
+
+      <div class="callout callout-info" id="res-note"></div>
+
+      <section class="block">
+        <h2>Why nothing you tried lasted</h2>
+        <p id="res-why-intro"></p>
+        <div class="why-list" id="res-why-list"></div>
+      </section>
+
+      <section class="block">
+        <h2>The pattern behind it</h2>
+        <div class="callout callout-info"><p id="res-trap"></p></div>
+      </section>
+
+      <section class="block">
+        <h2>What actually helps a knee like yours</h2>
+        <p>This part is free &mdash; write it down.</p>
+        <div class="plan" id="res-plan"></div>
+        <div class="callout callout-warn">
+          <p><strong>One honest warning.</strong> None of this is a cure. A knee that has been complaining for <span id="res-dur-inline"></span> will not be fixed by one trick. But real, daily comfort changes everything about how you live while you sort the rest out with your doctor.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>The money you already spent</h2>
+        <p>You told me exactly what you tried. So let&rsquo;s do the math together &mdash; rough pharmacy prices, and I&rsquo;ll stay fair:</p>
+        <div class="math-box" id="res-math"></div>
+        <p id="res-math-after"></p>
+      </section>
+
+      <section class="block">
+        <h2>What finally worked for me &mdash; and why it costs 119 lei</h2>
+        <p>I&rsquo;m not going to pretend 119 lei for a small tube is &ldquo;cheap&rdquo;. A normal gel is 50. Here is why the price is what it is &mdash; and why, after the math above, it may be the smallest number on this page.</p>
+        <ul class="bullets">
+          <li><strong>It does two jobs, not one.</strong> A gel needs one active ingredient. This needs the cooling set (menthol, camphor, eucalyptus) <em>and</em> the warming set (capsicum, methyl salicylate) <em>and</em> the plant extracts (comfrey, horse chestnut). That&rsquo;s a different league of formulation.</li>
+          <li><strong>The order is engineered, not mixed.</strong> Cool first, then warmth &mdash; built into one tube, so you can&rsquo;t get it wrong. Making a balm that switches phases instead of just &ldquo;tingling&rdquo; is genuinely harder to manufacture.</li>
+          <li><strong>It replaces a drawer of half-solutions.</strong> Look at your number above. One tube that does both steps vs. several products that each did half.</li>
+        </ul>
+        <p>It&rsquo;s called <strong>LioStrong</strong>. And before you roll your eyes &mdash; here is exactly how it maps onto <em>your</em> answers:</p>
+        <div class="callout callout-info">
+          <p class="callout-label">How it matches your profile</p>
+          <p id="res-match-text"></p>
+        </div>
+      </section>
+
+      <img class="sec-img" src="https://picsum.photos/seed/product-reveal-tube/1200/800" alt="">
+
+      <section class="block">
+        <h2>How to use it</h2>
+        <p>The massage is half of the effect. Two minutes, slow circles around the whole knee &mdash; while the kettle boils.</p>
+        <ol class="steps">
+          <li>Wash and dry the skin around your knee.</li>
+          <li>A small amount on each knee.</li>
+          <li>Massage in slowly, in circles, about 2 minutes, until absorbed.</li>
+          <li>2&ndash;3 times a day &mdash; and always once before bed.</li>
+          <li>Wash your hands.</li>
+        </ol>
+        <p>Be honest with yourself for two weeks. That&rsquo;s the deal I made with myself, and it&rsquo;s the only reason I&rsquo;m writing this.</p>
+      </section>
+
+      <img class="sec-img" src="https://picsum.photos/seed/park-walking-friends/1200/800" alt="">
+
+      <section class="block">
+        <h2>It wasn&rsquo;t only me</h2>
+        <div class="quote">&ldquo;I can actually feel the warmth building. None of the others ever did that.&rdquo;<span class="who">Daniela, 56 &mdash; my sister, two weeks in</span></div>
+        <div class="quote">&ldquo;I&rsquo;ve been out here a while. I haven&rsquo;t even thought about sitting down.&rdquo;<span class="who">My mother, 71 &mdash; calling me from the garden</span></div>
+        <p>My mother had heard <em>&ldquo;at your age, what do you expect?&rdquo;</em> for years. My sister didn&rsquo;t believe me at first either.</p>
+      </section>
+
+      <section class="block">
+        <h2>How ordering works</h2>
+        <ol class="steps">
+          <li>Fill in the short form below &mdash; name and phone only.</li>
+          <li>An operator calls you &mdash; ask anything: ingredients, usage, delivery.</li>
+          <li>Courier brings it to your door.</li>
+          <li>You pay <strong>119 lei, cash on delivery</strong>. If the call doesn&rsquo;t convince you, you simply don&rsquo;t order.</li>
+        </ol>
+        <p>One tip: after sending the form, keep your phone nearby and answer unknown numbers.</p>
+      </section>
+
+      <a class="cta" href="#order" data-scroll-order>GET LIOSTRONG &mdash; PAY ON DELIVERY &rarr;</a>
+      <p class="cta-sub">Cash on delivery &middot; No card needed &middot; You decide after the confirmation call</p>
+
+      <section class="block">
+        <h2>Two choices</h2>
+        <p>One: another gel, another pill, another bench, another year of watching everyone walk ahead. Two: try the only thing that finally did <em>both</em> steps &mdash; and judge it yourself, at your door, for 119 lei.</p>
+        <p>I waited almost two years to make that choice. You don&rsquo;t have to.</p>
+        <p class="signoff">With love,<br><strong>Adriana B.</strong></p>
+        <div class="ps">P.S. Last year I told myself &ldquo;I&rsquo;ll deal with it later.&rdquo; Later lasted two years &mdash; about 100 Sundays, most of them on a bench. I can&rsquo;t get those back. You still have yours.</div>
+      </section>
+
+      <section class="fm" id="orderWrap">
+        <form id="order" method="post" action="#" novalidate>
+          <p class="product-name">LioStrong Balm</p>
+          <img class="product-img" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795786209/Screenshot_2026-11-25_212603.png" alt="LioStrong Balm" onerror="this.style.display='none'">
+          <p class="product-price">119 lei</p>
+          <p class="product-price-sub">Cash on delivery &mdash; pay when the parcel arrives</p>
+          <label class="f">Full name
+            <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Your full name">
+          </label>
+          <label class="f">Phone number
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="0722 123 456">
+            <span style="display:block;font-weight:400;font-size:12.5px;color:#666;margin-top:5px;">Write it your usual way: 0722 123 456 or +40 722 123 456</span>
+          </label>
+          <div class="err" id="err" role="alert">Please enter your name and a valid phone number, for example 0722 123 456.</div>
+          <button type="submit" class="btn-cta" id="submitBtn">ORDER NOW &mdash; PAY ON DELIVERY</button>
+          <div class="callback-box">
+            <p><strong>A representative will call you</strong> shortly to confirm your order. Please answer calls from unknown numbers.</p>
+            <p><strong>Cash on delivery</strong> &mdash; no card needed. You pay when it arrives.</p>
+          </div>
+          <p class="note">By submitting, you agree to our <a href="#" data-dialog="terms">Terms &amp; Conditions</a> and <a href="#" data-dialog="privacy">Privacy Policy</a>.</p>
+        </form>
+      </section>
+
+      <section class="src" id="sources">
+        <h2>Sources and further reading</h2>
+        <ol>
+          <li>Cleveland Clinic. &ldquo;What&rsquo;s Better for Soothing Arthritis Pain: Ice or Heat?&rdquo; health.clevelandclinic.org</li>
+          <li>Harvard Health Publishing. &ldquo;Cold versus heat for pain relief: How to use them safely and effectively.&rdquo; health.harvard.edu</li>
+          <li>Hospital for Special Surgery (HSS). &ldquo;Ice or Heat?&rdquo; hss.edu</li>
+          <li>Houston Methodist. &ldquo;Ice Vs. Heat: When to Use Which for Aches &amp; Pain.&rdquo; houstonmethodist.org</li>
+          <li>Baptist Health. &ldquo;When to Use Ice vs. Heat for Muscle Soreness or Joint Pain.&rdquo; baptisthealth.net</li>
+          <li>The Nobel Assembly at Karolinska Institutet. &ldquo;Press release: The Nobel Prize in Physiology or Medicine 2021.&rdquo; nobelprize.org</li>
+        </ol>
+        <p class="n">General background on cold, heat and how they are sensed. These sources are not about LioStrong.</p>
+      </section>
+
+    </div><!-- /page-main -->
+
+    <aside class="page-side" aria-label="Order summary">
+      <div class="side-sticky">
+        <div class="side-card">
+          <p class="side-price">119 lei</p>
+          <p class="side-price-sub">Cash on delivery &mdash; pay when it arrives</p>
+          <a class="btn-cta side-cta" href="#order" data-scroll-order>GET LIOSTRONG &rarr;</a>
+          <ul class="side-trust">
+            <li>No card needed</li>
+            <li>Confirmation call first</li>
+            <li>You decide at your door</li>
+          </ul>
+          <p class="side-note">Cosmetic product for external use only.</p>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /page -->
 
   <footer>
     <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product LioStrong. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. VitaDaily is an advertising brand and is not a health authority or a medical publisher. The narrator, the people in the story and the images are fictional and were created for advertising purposes; they are not real customers. Please read the product information and the ingredient list carefully before ordering (more information will be provided by our call center). LioStrong is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains methyl salicylate; do not use if allergic to any ingredient. Ingredients: Aqua, Alcohol, Glycerin, Paraffinum Liquidum, Menthol, Symphytum Officinale Leaf Extract, PEG-40 Hydrogenated Castor Oil, Phenoxyethanol, Ethylhexylglycerin, Capsicum Frutescens Resin, Camphor, Eucalyptus Globulus Leaf Oil, Abies Sibirica Oil, Pinus Pinaster Oil, Citrus Limon Peel Oil, Methyl Salicylate, Propylene Glycol, Aesculus Hippocastanum Seed Extract, Carbomer, Xanthan Gum, Niacinamide, Triethanolamine.</p>
@@ -518,34 +673,34 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
 const CIRCUMFERENCE = 2 * Math.PI * 70;
 
 const POOL = [
-  { type:'single', tag:"Let's start simple", q:'First things first &mdash; what is your age group?',
+  { type:'single', q:'First things first &mdash; what is your age group?',
     opts:['Under 50','50 &ndash; 59','60 &ndash; 69','70 &ndash; 79','80 or older'] },
-  { type:'multi', tag:'Detective work', q:'Which of these sound like YOUR knees? (Select all that apply)',
+  { type:'multi', q:'Which of these sound like YOUR knees?',
     opts:['Ache on the stairs, especially going down','I push on my hands to get up from a chair','Tight and heavy after a long day on my feet','Stiff in the morning, can\'t find a position at night','They crack sometimes','Worse in the cold'] },
-  { type:'single', tag:'The timeline', q:'How long have your knees been bothering you?',
+  { type:'single', q:'How long have your knees been bothering you?',
     opts:['Less than 6 months','6 &ndash; 12 months','1 &ndash; 2 years','More than 2 years'] },
-  { type:'slide', tag:'Good to know',
+  { type:'slide',
     text:'Around your knee sit muscles and tendons. Two things happen to them, again and again. After a long time on your feet they get tired and irritated &mdash; that feeling needs <strong>cool</strong>. After sitting, sleeping or in the cold they get tight &mdash; that feeling needs <strong>warmth</strong>. You live both almost every day. <strong>So your knee needs both.</strong>',
     img:'https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=900&q=80' },
-  { type:'single', tag:'Your pattern', q:'When is it WORST for you?',
+  { type:'single', q:'When is it WORST for you?',
     opts:['Going down the stairs','Getting up from a chair','After a long day on my feet','Mornings and at night'] },
-  { type:'multi', tag:'The evidence', q:'What have you already tried for your knees? (Select all that apply)',
+  { type:'multi', q:'What have you already tried for your knees?',
     opts:['Gels and creams (Voltaren, Fastum, herbal)','Painkillers from the pharmacy','Collagen or glucosamine supplements','Knee brace','Ice packs','Heating pad','Nothing has really worked'] },
-  { type:'single', tag:'Be honest', q:'What worries you most?',
+  { type:'single', q:'What worries you most?',
     opts:['That it will keep getting worse','That it is heading toward surgery','That one day my knee will just give way','That nobody can tell me WHY'] },
-  { type:'slide', tag:'The key insight',
+  { type:'slide',
     text:'Most products do only ONE thing. The gels cool. The heating pad warms. The pills make you wait. The brace only holds the knee still. So whatever you use, one problem is always left over. It helps for a while &mdash; then it stops. This is what I call <strong>The One-Sided Trap</strong>. It is not your fault. Everything you tried was only half the answer.',
     img:'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=80' },
-  { type:'single', tag:'How often', q:'How often do your knees bother you?',
+  { type:'single', q:'How often do your knees bother you?',
     opts:['A few times a month','A few times a week','Almost every day','Constantly, it never really stops'] },
-  { type:'multi', tag:'Your life', q:'What do your knees stop you from doing? (Select all that apply)',
+  { type:'multi', q:'What do your knees stop you from doing?',
     opts:['Walking with friends or family','Stairs in my own home','Gardening or kneeling','Travelling, hiking, mountains','Sleeping well at night','Nothing yet &mdash; but I feel it coming'] },
-  { type:'single', tag:'Timing matters', q:'When do you need relief the MOST?',
+  { type:'single', q:'When do you need relief the MOST?',
     opts:['In the morning, the first steps','During the day, while on my feet','In the evening, after a long day','At night, so I can sleep'] },
-  { type:'slide', tag:'One more thing',
+  { type:'slide',
     text:'Ice first, then a warm towel? It sounds right, but it fails in practice. An ice pack only cools while it is on your knee. A warm towel loses its heat within minutes. In between, your knee goes back to how it was. <strong>And the order matters: cool first, to calm the knee. Then warmth, to loosen it.</strong> Warmth first, on a hot irritated knee, is too harsh. Your knee needs the same two steps, in the same order, every time.',
     img:'https://images.unsplash.com/photo-1520206183501-b80df61043c2?w=900&q=80' },
-  { type:'single', tag:'Final question', q:'If something finally did BOTH steps &mdash; cool first, then warm &mdash; would you try it?',
+  { type:'single', q:'If something finally did BOTH steps &mdash; cool first, then warm &mdash; would you try it?',
     opts:['Yes, show me what it is','Maybe &mdash; I want to know more first','I\'m just looking around'] },
 ];
 
@@ -572,11 +727,6 @@ let selectedOptions = [];
 let busy = false;
 const TOTAL_REAL = POOL.length;
 
-function setHdrStep(t, on){
-  const el = document.getElementById('hdrStep');
-  el.textContent = t;
-  el.classList.toggle('on', !!on);
-}
 function getCurrentRealNumber(){ return Math.min(idx + 1, TOTAL_REAL); }
 function updateHeaderCounter(){
   document.getElementById('q-num').textContent = getCurrentRealNumber();
@@ -589,7 +739,6 @@ function updateProgressFill(){
 
 function startQuiz(){
   idx = 0;
-  setHdrStep('Question 1 of ' + TOTAL_REAL, true);
   show('quiz');
   renderQuestion();
 }
@@ -597,7 +746,6 @@ function startQuiz(){
 function renderQuestion(){
   updateProgressFill();
   updateHeaderCounter();
-  setHdrStep('Question ' + getCurrentRealNumber() + ' of ' + TOTAL_REAL, true);
   const q = POOL[idx];
   const card = document.getElementById('quiz-card');
   const fb = document.getElementById('fixed-bottom');
@@ -609,7 +757,6 @@ function renderQuestion(){
     btnC.disabled = false;
     btnC.onclick = () => { next(); };
     card.innerHTML = '<div class="slide-wrap">' +
-      '<span class="q-tag" style="align-self:center">' + q.tag + '</span>' +
       (q.img ? '<img class="slide-img" src="' + q.img + '" alt="" loading="lazy">' : '') +
       '<p class="slide-text">' + q.text + '</p></div>';
   } else if (q.type === 'single'){
@@ -617,7 +764,7 @@ function renderQuestion(){
     const saved = answers[idx];
     const opts = q.opts.map((o,i) =>
       '<button class="opt' + (saved === i ? ' selected' : '') + '" data-val="' + i + '">' + o + '</button>').join('');
-    card.innerHTML = '<div class="q-wrap"><span class="q-tag" style="align-self:center">' + q.tag + '</span>' +
+    card.innerHTML = '<div class="q-wrap">' +
       '<div class="q-text">' + q.q + '</div><div class="options-list">' + opts + '</div></div>';
     card.querySelectorAll('.opt').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -627,7 +774,6 @@ function renderQuestion(){
         btn.closest('.options-list').querySelectorAll('.opt').forEach(b => { b.disabled = true; b.classList.remove('selected','flash'); });
         btn.classList.add('flash');
         answers[idx] = val;
-        showTick();
         setTimeout(() => { next(); busy = false; }, 260);
       });
     });
@@ -636,10 +782,10 @@ function renderQuestion(){
     const savedArr = Array.isArray(answers[idx]) ? answers[idx] : [];
     selectedOptions = [...savedArr];
     btnC.disabled = savedArr.length === 0;
-    btnC.onclick = () => { answers[idx] = [...selectedOptions]; showTick(); next(); };
+    btnC.onclick = () => { answers[idx] = [...selectedOptions]; next(); };
     const opts = q.opts.map((o,i) =>
       '<button class="opt multi ' + (savedArr.includes(i) ? 'selected' : '') + '" data-multi="' + i + '"><span class="opt-check"></span>' + o + '</button>').join('');
-    card.innerHTML = '<div class="q-wrap"><span class="q-tag" style="align-self:center">' + q.tag + '</span>' +
+    card.innerHTML = '<div class="q-wrap">' +
       '<div class="q-text">' + q.q + '</div><div class="q-hint">Select all that apply</div><div class="options-list">' + opts + '</div></div>';
     card.querySelectorAll('.opt.multi').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -654,13 +800,6 @@ function renderQuestion(){
   }
 }
 
-function showTick(){
-  const t = document.getElementById('floatTick');
-  t.classList.add('show');
-  clearTimeout(t._tm);
-  t._tm = setTimeout(() => t.classList.remove('show'), 700);
-}
-
 function next(){
   idx++;
   if (idx >= POOL.length) { startLoading(); return; }
@@ -673,7 +812,6 @@ function goBack(){
     idx = 0;
     document.getElementById('progress-fill').style.transform = 'scaleX(0)';
     document.getElementById('fixed-bottom').style.display = 'none';
-    setHdrStep('Health Quiz', false);
     show('landing');
     return;
   }
@@ -681,10 +819,7 @@ function goBack(){
   doTransition(renderQuestion);
 }
 
-/* Smooth, glitch-free card transition:
-   1) slide current card out + fade, pointer-events locked
-   2) reset scroll FIRST, swap content, position new card off-screen right
-   3) rAF x2 -> spring it in. No layout jumps. */
+/* Smooth, glitch-free card transition */
 function doTransition(fn){
   const card = document.getElementById('quiz-card');
   card.style.pointerEvents = 'none';
@@ -738,7 +873,7 @@ function openMiniQ(p){
     b.className = 'mq-opt';
     b.innerHTML = o;
     b.addEventListener('click', () => {
-      popAnswers.push(o.replace(/&[a-z]+;/g,''));
+      popAnswers.push(b.textContent.trim());
       box.querySelectorAll('.mq-opt').forEach(x => { x.disabled = true; });
       b.classList.add('sel');
       setTimeout(() => { wrap.style.display = 'none'; popupOpen = false; }, 420);
@@ -746,7 +881,6 @@ function openMiniQ(p){
     box.appendChild(b);
   });
   wrap.style.display = 'flex';
-  /* auto-dismiss if ignored */
   setTimeout(() => {
     if (popupOpen && wrap.style.display === 'flex'){
       wrap.style.display = 'none';
@@ -758,7 +892,6 @@ function openMiniQ(p){
 function startLoading(){
   document.getElementById('progress-fill').style.transform = 'scaleX(1)';
   document.getElementById('fixed-bottom').style.display = 'none';
-  setHdrStep('Building your result', true);
   show('loading');
 
   popupQueue = [...POPUPS];
@@ -769,7 +902,7 @@ function startLoading(){
   loadPct = 0;
 
   const iv = setInterval(() => {
-    if (popupOpen) return;                 /* progress pauses while popup is open */
+    if (popupOpen) return;
     loadPct = Math.min(loadPct + 1, 100);
     pctEl.textContent = loadPct;
     arc.style.strokeDashoffset = CIRCUMFERENCE - (CIRCUMFERENCE * loadPct / 100);
@@ -794,11 +927,8 @@ function startLoading(){
 /* ================= RESULT PERSONALISATION ================= */
 function showResult(){
   buildResultPage();
-  setHdrStep('Your result', true);
   show('result');
 }
-
-function esc(s){ return String(s).replace(/</g,'&lt;'); }
 
 function buildResultPage(){
   const worstIdx = answers[4];
@@ -808,36 +938,49 @@ function buildResultPage(){
   const triedArr = Array.isArray(answers[5]) ? answers[5] : [];
   const symptomCount = Array.isArray(answers[1]) ? answers[1].length : 0;
 
-  /* --- H1 + hero title, customised to the dominant pattern --- */
+  /* --- H1 + hero title --- */
   let title, h1;
-  if (worstIdx === 3){ h1 = 'Your knees aren&rsquo;t worn out. They&rsquo;re stuck.'; title = 'Yours is a <u>stiffness-led</u> knee: it needs warmth &mdash; but only after the cool step.'; }
-  else if (worstIdx === 2){ h1 = 'Your knees aren&rsquo;t worn out. They&rsquo;re irritated.'; title = 'Yours is an <u>overload-led</u> knee: it needs cool first &mdash; then warmth.'; }
-  else { h1 = 'Your knees aren&rsquo;t worn out. They&rsquo;re under-served.'; title = 'Your knee needs <u>both</u> cool and warm &mdash; in the right order.'; }
+  if (worstIdx === 3){
+    h1 = 'Your knees aren&rsquo;t worn out. They&rsquo;re stuck.';
+    title = 'Yours is a <u>stiffness-led</u> knee: it needs warmth &mdash; but only after the cool step.';
+  } else if (worstIdx === 2){
+    h1 = 'Your knees aren&rsquo;t worn out. They&rsquo;re irritated.';
+    title = 'Yours is an <u>overload-led</u> knee: it needs cool first &mdash; then warmth.';
+  } else {
+    h1 = 'Your knees aren&rsquo;t worn out. They&rsquo;re under-served.';
+    title = 'Your knee needs <u>both</u> cool and warm &mdash; in the right order.';
+  }
   document.getElementById('res-h1').innerHTML = h1;
   document.getElementById('res-title').innerHTML = title;
 
-  /* --- summary of their answers --- */
-  let items = [];
-  if (answers[0] !== undefined) items.push('Age group: <strong>' + AGE[answers[0]] + '</strong>');
-  if (symptomCount) items.push('You recognise <strong>' + symptomCount + ' of 6</strong> classic knee-pain signs');
-  if (durIdx !== undefined) items.push('Bothering you for: <strong>' + DUR[durIdx] + '</strong>');
-  if (worstIdx !== undefined) items.push('Worst moment: <strong>' + WORST[worstIdx] + '</strong>');
-  if (triedArr.length) items.push('Already tried: <strong>' + triedArr.length + ' different approaches</strong>');
-  if (freqIdx !== undefined) items.push('Frequency: <strong>' + FREQ[freqIdx] + '</strong>');
-  if (popAnswers.length) items.push('Bonus answers: <strong>' + popAnswers.join(' &middot; ') + '</strong>');
-  document.getElementById('res-summary').innerHTML = items.map(i => '<li>' + i + '</li>').join('');
+  /* --- answer summary as clean stat cards --- */
+  const stats = [];
+  if (answers[0] !== undefined) stats.push(['Age group', AGE[answers[0]]]);
+  if (symptomCount) stats.push(['Signs you recognise', symptomCount + ' of 6']);
+  if (durIdx !== undefined) stats.push(['Bothering you for', DUR[durIdx]]);
+  if (worstIdx !== undefined) stats.push(['Worst moment', WORST[worstIdx]]);
+  if (triedArr.length) stats.push(['Already tried', triedArr.length + (triedArr.length > 1 ? ' approaches' : ' approach')]);
+  if (freqIdx !== undefined) stats.push(['Frequency', FREQ[freqIdx]]);
+  if (popAnswers[0]) stats.push(['Clicking or cracking', popAnswers[0]]);
+  if (popAnswers[1]) stats.push(['Products at home', popAnswers[1]]);
+
+  const grid = document.getElementById('res-stats');
+  grid.innerHTML = stats.map((s,i) => {
+    const wide = (stats.length % 2 === 1 && i === stats.length - 1) ? ' wide' : '';
+    return '<div class="stat' + wide + '"><span class="k">' + s[0] + '</span><span class="v">' + s[1] + '</span></div>';
+  }).join('');
 
   /* --- dynamic note --- */
   let note = 'Based on your answers, your knee shows <strong>both</strong> patterns &mdash; heavy and irritated (needs cool) AND tight and stiff (needs warmth). Single-purpose products can only ever fix half of it. That is why everything you tried helped for a while &mdash; then stopped.';
   if (triedArr.length >= 4 && durIdx >= 2) note = 'You have tried ' + triedArr.length + ' different things over ' + DUR[durIdx] + '. That is not bad luck &mdash; it is the One-Sided Trap. Each product did only half the job. Your knee needs <strong>both steps, in the right order: cool first, then warm</strong>.';
   else if (triedArr.length >= 4) note = 'You have already tried ' + triedArr.length + ' different approaches &mdash; and nothing lasted. That is the One-Sided Trap: each product did only half the job. Your knee needs <strong>both steps, in the right order: cool first, then warm</strong>.';
   else if (durIdx >= 2) note = 'For ' + DUR[durIdx] + ' the pattern has been the same &mdash; because the root need was never met. Your knee needs <strong>both steps, in the right order: cool first, then warm</strong>.';
-  document.getElementById('res-note').innerHTML = note;
+  document.getElementById('res-note').innerHTML = '<p>' + note + '</p>';
 
-  /* --- "why nothing lasted": only the items THEY selected --- */
+  /* --- "why nothing lasted" --- */
   const intro = document.getElementById('res-why-intro');
   if (triedArr.length){
-    intro.innerHTML = 'You told me you tried <strong>' + triedArr.length + ' thing' + (triedArr.length > 1 ? 's' : '') + '</strong>. I&rsquo;m going to be straight with you about each one &mdash; not to make you feel bad, but because once you see the pattern, you can&rsquo;t unsee it:';
+    intro.innerHTML = 'You told me you tried <strong>' + triedArr.length + ' thing' + (triedArr.length > 1 ? 's' : '') + '</strong>. I&rsquo;ll be straight with you about each one &mdash; not to make you feel bad, but because once you see the pattern, you can&rsquo;t unsee it:';
     document.getElementById('res-why-list').innerHTML = triedArr.map(i =>
       '<div class="why-item"><div class="why-x">&times;</div><div><div class="why-t">' + TRIED[i] + '</div><div class="why-d">' + TRIED_WHY[TRIED[i]] + '</div></div></div>'
     ).join('');
@@ -846,7 +989,7 @@ function buildResultPage(){
     document.getElementById('res-why-list').innerHTML = '<div class="why-item"><div class="why-x">&times;</div><div><div class="why-t">Every single-purpose product</div><div class="why-d">Gels cool. Heat pads warm. Pills quiet the signal. Braces hold you still. Each one does one job &mdash; your knee needs two.</div></div></div>';
   }
 
-  /* --- the trap insight, personalised by frequency --- */
+  /* --- the trap --- */
   let trap = 'Around your knee, muscles and tendons live two different lives. On your feet they get tired and irritated &mdash; that needs <strong>cool</strong>. At rest they tighten &mdash; that needs <strong>warmth</strong>. ';
   trap += freqIdx >= 2
     ? 'And because yours bothers you ' + FREQ[freqIdx] + ', you live BOTH of those states nearly every single day. One-sided products were never going to keep up.'
@@ -886,7 +1029,7 @@ function buildResultPage(){
   ).join('');
   document.getElementById('res-dur-inline').innerHTML = durIdx !== undefined ? DURIN[durIdx] : 'a while';
 
-  /* --- money math: their own list, pharmacy prices --- */
+  /* --- money math --- */
   const real = triedArr.filter(i => i !== 6);
   const spent = real.reduce((s,i) => s + TRIED_PRICE[i], 0);
   const mb = document.getElementById('res-math');
@@ -898,8 +1041,8 @@ function buildResultPage(){
     '<p class="math-hint">Fair, rounded-down pharmacy estimates &mdash; the point isn&rsquo;t the exact number, it&rsquo;s the pattern: real money, zero lasting result.</p>';
     document.getElementById('res-math-after').innerHTML =
       spent >= 119
-      ? 'Read that again: roughly <strong>' + spent + ' lei</strong> &mdash; more than the price of the one thing that does both steps. You didn&rsquo;t lose the money on the products; you lost it on buying <em>half</em> of the answer, five times.'
-      : 'Even if your total is &ldquo;only&rsquo; ~' + spent + ' lei &mdash; that bought half-answers. The next half-solution will close the gap to 119 anyway. The only question is whether the next spend finally covers <em>both</em> steps.';
+      ? 'Read that again: roughly <strong>' + spent + ' lei</strong> &mdash; more than the price of the one thing that does both steps. You didn&rsquo;t lose the money on the products; you lost it on buying <em>half</em> of the answer, several times.'
+      : 'Even if your total is &ldquo;only&rdquo; ~' + spent + ' lei &mdash; that bought half-answers. The next half-solution will close the gap to 119 anyway. The only question is whether the next spend finally covers <em>both</em> steps.';
   } else {
     mb.innerHTML = '<div class="math-row"><span>Average woman with knee pain tries 4&ndash;6 products before finding the right question</span><span>200&ndash;400 lei</span></div>' +
       '<div class="math-total"><span>That&rsquo;s the money trap: paying for half-answers, repeatedly</span><span>&mdash;</span></div>' +
@@ -907,7 +1050,7 @@ function buildResultPage(){
     document.getElementById('res-math-after').innerHTML = 'You skipped the expensive part of the lesson most women pay for. Keep it that way.';
   }
 
-  /* --- how the product matches their answers --- */
+  /* --- how the product matches --- */
   let match = '';
   if (worstIdx === 3) match += 'Your worst moments are <strong>mornings and nights</strong> &mdash; stiffness-led. The warming phase of LioStrong is exactly what your first steps are missing, and using it before bed is what my mother (and I) credit for sleeping through the night. ';
   if (worstIdx === 2) match += 'Your worst moments come <strong>after long days on your feet</strong> &mdash; overload-led. The cooling phase calms that heavy, irritated feeling within seconds, and the warmth follows on its own &mdash; you don&rsquo;t have to remember the order. ';
@@ -916,8 +1059,8 @@ function buildResultPage(){
   match += 'Use it ' + (freqIdx >= 2 ? 'daily &mdash; your frequency (' + FREQ[freqIdx] + ') is exactly the profile it was made for.' : 'around your bad days, and always before bed.');
   document.getElementById('res-match-text').innerHTML = match;
 
-  const d = new Date();
-  document.getElementById('resDate').textContent = d.toLocaleDateString('en-US', { month:'long', day:'numeric', year:'numeric' });
+  const dateStr = new Date().toLocaleDateString('en-US', { month:'long', day:'numeric', year:'numeric' });
+  document.querySelectorAll('.res-date').forEach(el => { el.textContent = dateStr; });
 }
 
 /* ================= DATES / DIALOGS / SCROLL ================= */
