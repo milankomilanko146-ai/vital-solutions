@@ -11,6 +11,8 @@
 <link rel="preload" href="media/poster.jpg" as="image">
 <title>The One Thing Women With Knee Pain Never Figure Out | VitaDaily</title>
 <style>
+.vbox{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;margin:0 0 20px}
+.vbox video,.vbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;display:block}
 @font-face{font-family:'OS Local';src:url(media/OpenSans-var.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:swap}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
@@ -28,7 +30,7 @@ img,video{max-width:100%;height:auto}
 .breadcrumbs{font-size:12px;line-height:1.5;color:#666;font-style:italic;margin:8px 0 6px}
 .breadcrumbs a{color:#666;text-decoration:none}
 .breadcrumbs a:last-of-type{text-decoration:underline}
-.page h1{font-family:'OS Local','Open Sans',Arial,Helvetica,sans-serif;font-size:37px;line-height:1.5;font-weight:400;color:#111;margin:10px 0 24px;text-align:left}
+.page h1{font-family:'OS Local','Open Sans',Arial,Helvetica,sans-serif;font-size:34px;line-height:1.45;font-weight:400;color:#111;margin:10px 0 24px;text-align:left}
 .page h1 .h-b{font-weight:800}
 .page h1 mark.hl{padding:0 2px;font-weight:600}
 .sub{font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:20px;line-height:31px;font-style:italic;font-weight:400;letter-spacing:.1px;margin:0 0 20px;color:#222}
@@ -112,7 +114,7 @@ footer .dsc{font-size:13px;line-height:20px;color:#555;margin:0 auto 14px;max-wi
 footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
 @media (max-width:768px){.page h2{font-size:25px}}
 @media (max-width:600px){
-  .page h1{font-size:29px;line-height:1.48}
+  .page h1{font-size:26px;line-height:1.45}
   .page h2{font-size:23px;line-height:30px}
   .sub{font-size:18px;line-height:28px}
   .states{grid-template-columns:1fr}
@@ -124,7 +126,7 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   .cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}
   .fm .btn-cta{font-size:20px}
 }
-@media (max-width:350px){.page h1{font-size:26px}}
+@media (max-width:350px){.page h1{font-size:24px}}
 </style>
 <!-- META PIXEL START - replace 000000000000000 with your Pixel ID -->
 <script>
@@ -157,10 +159,10 @@ fbq('track','PageView');
   <h1><b class="h-b">The <span class="rd">One Thing</span> Women With Knee Pain Never Figure Out,</b> and What a Friend Finally Told Me That <mark class="hl">I Wish I Had Known 2 Years Ago</mark></h1>
 
 
-  <video id="kneeVid" class="sec-img" autoplay loop muted defaultMuted playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="media/poster.jpg" aria-label="Knee joint animation" style="background:#000;min-height:200px;">
+  <div class="vbox"><video id="kneeVid" autoplay loop muted defaultMuted playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="media/poster.jpg" aria-label="Knee joint animation">
     <source src="media/Knee_joint_bending_and_flashing_d1608fcd.mp4" type="video/mp4">
     Your browser does not support video playback.
-  </video>
+  </video></div>
 
   <div class="by">
     <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.style.visibility='hidden'">
@@ -610,9 +612,7 @@ fbq('track','PageView');
   function swap(){
     if(done)return;done=true;
     var g=new Image();
-    g.className=v.className;
     g.alt=v.getAttribute('aria-label')||'';
-    g.style.cssText='background:#000';
     g.src='media/knee.gif';
     v.parentNode.replaceChild(g,v);
   }
@@ -624,7 +624,8 @@ fbq('track','PageView');
   v.addEventListener('canplay',go);
   v.addEventListener('error',swap,true);
   var src=v.querySelector('source');if(src)src.addEventListener('error',swap);
-  setTimeout(function(){if(!done&&(v.paused||v.readyState<3))swap()},1800);
+  ['touchstart','click','scroll'].forEach(function(ev){window.addEventListener(ev,function(){if(!done&&v.paused)go()},{passive:true,once:true})});
+  setTimeout(function(){if(!done&&v.paused)swap()},4500);
 })();
 </script>
 <script>
