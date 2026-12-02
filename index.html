@@ -605,19 +605,26 @@ fbq('track','PageView');
 (function(){
   var v=document.getElementById('kneeVid');
   if(!v)return;
+  var done=false;
   v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');
+  function swap(){
+    if(done)return;done=true;
+    var g=new Image();
+    g.className=v.className;
+    g.alt=v.getAttribute('aria-label')||'';
+    g.style.cssText='background:#000';
+    g.src='media/knee.gif';
+    v.parentNode.replaceChild(g,v);
+  }
+  function ok(){done=true}
+  v.addEventListener('playing',ok);
   function go(){var p=v.play();if(p&&p.catch)p.catch(function(){})}
   go();
   v.addEventListener('loadeddata',go);
   v.addEventListener('canplay',go);
-  window.addEventListener('load',go);
-  document.addEventListener('visibilitychange',function(){if(!document.hidden)go()});
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(e){if(e[0].isIntersecting&&v.paused)go()},{threshold:.25}).observe(v);
-  }
-  ['touchstart','click','scroll','keydown'].forEach(function(ev){
-    window.addEventListener(ev,function f(){if(v.paused)go();else window.removeEventListener(ev,f)},{passive:true});
-  });
+  v.addEventListener('error',swap,true);
+  var src=v.querySelector('source');if(src)src.addEventListener('error',swap);
+  setTimeout(function(){if(!done&&(v.paused||v.readyState<3))swap()},1800);
 })();
 </script>
 <script>
