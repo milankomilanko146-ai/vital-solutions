@@ -26,16 +26,18 @@ img,video{max-width:100%;height:auto}
 .breadcrumbs{font-size:12px;line-height:1.5;color:#666;font-style:italic;margin:8px 0 6px}
 .breadcrumbs a{color:#666;text-decoration:none}
 .breadcrumbs a:last-of-type{text-decoration:underline}
-.page h1{font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:35px;line-height:1.3;font-weight:400;color:#111;margin:10px 0 20px}
-.page h1 .h-b{font-weight:800}
-.page h1 .rd{font-weight:800}
+.page h1{font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:34px;line-height:1.38;font-weight:400;color:#111;margin:10px 0 20px;text-align:left}
+.page h1 .h-b{font-weight:700}
+.page h1 .rd{font-weight:700}
 .page h1 mark.hl{padding:1px 5px;font-weight:600}
 .sub{font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:20px;line-height:31px;font-style:italic;font-weight:400;letter-spacing:.1px;margin:0 0 20px;color:#222}
 .rd{color:#e60000;font-weight:800}
 mark.hl{background:#fff04d;color:inherit;font-weight:inherit;padding:1px 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .page p{margin:0 0 20px}
+.page p.who{margin-top:30px}
 .page h2{font-size:26px;font-weight:800;line-height:33px;padding-bottom:16px;margin:34px 0 0;text-transform:none;text-wrap:balance}
 .page h3{font-size:13px;line-height:18px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;margin:0 0 8px;padding:0}
+video::-webkit-media-controls,video::-webkit-media-controls-start-playbutton,video::-webkit-media-controls-overlay-play-button{display:none!important;-webkit-appearance:none}
 .sec-img{display:block;width:100%;border-radius:10px;margin:0 0 20px}
 .sec-img.prod{object-fit:contain}
 .by{display:flex;align-items:center;margin:0 0 20px}
@@ -109,7 +111,7 @@ footer .dsc{font-size:13px;line-height:20px;color:#555;margin:0 auto 14px;max-wi
 footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
 @media (max-width:768px){.page h2{font-size:25px}}
 @media (max-width:600px){
-  .page h1{font-size:30px;line-height:1.28}
+  .page h1{font-size:26px;line-height:1.42}
   .page h2{font-size:23px;line-height:30px}
   .sub{font-size:18px;line-height:28px}
   .states{grid-template-columns:1fr}
@@ -153,7 +155,10 @@ fbq('track','PageView');
   <h1><b class="h-b">The <span class="rd">One Thing</span> Women With Knee Pain Never Figure Out,</b> and What a Friend Finally Told Me That <mark class="hl">I Wish I Had Known 2 Years Ago</mark></h1>
 
 
-  <img class="sec-img" src="media/knee.gif" width="640" height="360" alt="Knee joint animation" style="background:#000;">
+  <video id="kneeVid" class="sec-img" autoplay loop muted defaultMuted playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="media/poster.jpg" aria-label="Knee joint animation" style="background:#000;min-height:200px;">
+    <source src="media/Knee_joint_bending_and_flashing_d1608fcd.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
 
   <div class="by">
     <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.style.visibility='hidden'">
@@ -192,8 +197,12 @@ fbq('track','PageView');
     <li>After sitting, and in the morning, the first steps are stiff.</li>
     <li>At night, I can’t find a position.</li>
   </ul>
+  <p>Stairs. Chairs. Long days. Mornings. Nights.</p>
+  <p>Five different moments. It feels like five different problems.</p>
+  <p>It isn’t.</p>
   <p><strong>If even one of these is you, everything Mihaela told me next is for you too.</strong></p>
-  <p>They all come from the same thing. And almost nobody talks about it.</p>
+  <p>“They all come from the same thing,” Mihaela said.</p>
+  <p>“And almost nobody talks about it.”</p>
   <p>“And what are you afraid of?” Mihaela asked.</p>
   <p>I had never said it out loud.</p>
   <p>“That it keeps getting worse,” I said. “That I’ll need surgery. That one day my knee will give way, in the street, in front of everyone. That I’ll become a burden to my children.”</p>
@@ -290,9 +299,16 @@ fbq('track','PageView');
   <p>“And the 2-in-1 balms?” I asked. “I tried two.”</p>
   <p>“I tried every one I could find,” Mihaela said. “They were all done badly.”</p>
   <p>“Why?” I asked.</p>
-  <p>“Real ingredients are expensive, so the company uses cheap ones,” she said. “The ‘cool’ is a bit of cheap menthol, gone in a minute. The ‘warm’ is something cheap that irritates, so it burns your skin, not the muscle. And it all hits at once, not in the right order. First cool, then warm.”</p>
+  <p>“Real ingredients are expensive,” she said. “So the company uses cheap ones.”</p>
+  <p>“The ‘cool’ is a bit of cheap menthol. Gone in a minute.”</p>
+  <p>“The ‘warm’ is something cheap that irritates. It burns your skin, not the muscle.”</p>
+  <p>“And it all hits at once. Not in the right order.”</p>
+  <p>“First cool. Then warm.”</p>
   <p>“So what did you use?” I asked.</p>
-  <p>“I looked for a long time,” Mihaela said. “I needed something that does both, in the right order, with real ingredients, that you rub in so it goes deeper.”</p>
+  <p>“I looked for a long time,” Mihaela said. “I needed three things.”</p>
+  <p>“Cool and warm, in the right order.”</p>
+  <p>“Real ingredients, not cheap ones.”</p>
+  <p>“And something you rub in, so it goes deeper.”</p>
   <p>“Then I found this.”</p>
   <p>She opened her bag.</p>
 
@@ -391,28 +407,24 @@ fbq('track','PageView');
   <h2>It Wasn’t Only Me</h2>
 
   <p>Soon, three other women asked me about the tube.</p>
-  <p>Each felt her knees in a different way.</p>
+  <p>Each one felt her knees in a different way.</p>
 
-  <div class="box">
-    <p><strong>My sister Daniela, 56. Eight hours on her feet in a shop.</strong></p>
-    <p>By evening, her legs were so heavy she couldn’t think. Two weeks after she started, she called me.</p>
-    <p>“Yesterday I finished my shift and walked home,” Daniela said. “My legs weren’t heavy. I didn’t have to sit down once.”</p>
-  </div>
+  <p class="who"><strong>Daniela, my sister, 56.</strong> Eight hours on her feet in a shop.</p>
+  <p>By evening, her legs were so heavy she couldn’t think.</p>
+  <p>Two weeks after she started, she called me.</p>
+  <p>“Yesterday I finished my shift and walked home. My legs weren’t heavy. I didn’t have to sit down once.”</p>
 
-  <div class="box">
-    <p><strong>My neighbour Elena, 48. Stiff every morning.</strong></p>
-    <p>Her first steps out of bed were the worst. She held the wall in the hallway.</p>
-    <p>“Last week I walked to the kitchen and only noticed afterwards that I hadn’t touched the wall,” Elena told me.</p>
-  </div>
+  <p class="who"><strong>Elena, my neighbour, 48.</strong> Stiff every morning.</p>
+  <p>Her first steps out of bed were the worst. She held the wall in the hallway.</p>
+  <p>“Last week I walked to the kitchen and only noticed afterwards that I hadn’t touched the wall.”</p>
 
-  <div class="box">
-    <p><strong>My mother, 71. A garden she had stopped visiting.</strong></p>
-    <p>Kneeling had become too much, so she stopped going out. I gave her a tube. A few weeks later, she called me from the garden.</p>
-    <p>“I’ve been out here a while,” my mother said. “I haven’t even thought about sitting down.”</p>
-    <p>I had to stop talking for a moment.</p>
-  </div>
+  <p class="who"><strong>My mother, 71.</strong> A garden she had stopped visiting.</p>
+  <p>Kneeling had become too much, so she stopped going out.</p>
+  <p>I gave her a tube. A few weeks later, she called me from the garden.</p>
+  <p>“I’ve been out here a while. I haven’t even thought about sitting down.”</p>
+  <p>I had to stop talking for a moment.</p>
 
-  <p>Daniela’s knees were tired. Elena’s were stiff. My mother’s were both.</p>
+  <p class="who">Daniela’s knees were tired. Elena’s were stiff. My mother’s were both.</p>
   <p><strong>All three needed cool and warm.</strong></p>
 
   <section class="rv" id="rv" hidden>
@@ -469,10 +481,13 @@ fbq('track','PageView');
     </ol>
   </div>
 
-  <p>Think of the call as a simple conversation, not a sales speech. You can ask about returns, when the package will arrive, how to use it, anything at all.</p>
-  <p>The operator explains everything, and you decide on the phone.</p>
+  <p>The call is a simple conversation.</p>
+  <p>Not a sales speech.</p>
+  <p>Ask anything you want: returns, delivery time, how to use it.</p>
+  <p>The operator explains everything. You decide on the phone.</p>
   <p><strong>The form commits you to nothing.</strong></p>
-  <p>You pay nothing in advance. You pay only when the package is in your hands.</p>
+  <p>You pay nothing in advance.</p>
+  <p>You pay only when the package is in your hands.</p>
   <p>If something is unclear or you’re not convinced, you simply say no.</p>
   <p>After you send the form, keep your phone close and answer unknown numbers.</p>
 
