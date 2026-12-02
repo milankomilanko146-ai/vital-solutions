@@ -7,9 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="preload" href="media/OpenSans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="media/poster.jpg" as="image">
 <title>The One Thing Women With Knee Pain Never Figure Out | VitaDaily</title>
 <style>
+@font-face{font-family:'OS Local';src:url(media/OpenSans-var.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:swap}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
 body{margin:0;background:#fff;color:#000;font-family:'Open Sans',sans-serif;font-size:18px;line-height:28px;overflow-x:clip}
@@ -26,7 +28,7 @@ img,video{max-width:100%;height:auto}
 .breadcrumbs{font-size:12px;line-height:1.5;color:#666;font-style:italic;margin:8px 0 6px}
 .breadcrumbs a{color:#666;text-decoration:none}
 .breadcrumbs a:last-of-type{text-decoration:underline}
-.page h1{font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:35px;line-height:1.4;font-weight:400;color:#111;margin:10px 0 22px;text-align:left}
+.page h1{font-family:'OS Local','Open Sans',Arial,Helvetica,sans-serif;font-size:35px;line-height:1.4;font-weight:400;color:#111;margin:10px 0 22px;text-align:left}
 .page h1 .h-b{font-weight:800}
 .page h1 mark.hl{padding:0 2px;font-weight:600}
 .sub{font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:20px;line-height:31px;font-style:italic;font-weight:400;letter-spacing:.1px;margin:0 0 20px;color:#222}
@@ -154,7 +156,10 @@ fbq('track','PageView');
   <h1><b class="h-b">The <span class="rd">One Thing</span> Women With Knee Pain Never Figure Out,</b> and What a Friend Finally Told Me That <mark class="hl">I Wish I Had Known 2 Years Ago</mark></h1>
 
 
-  <img class="sec-img" src="media/knee.gif" width="640" height="360" alt="Knee joint animation" style="background:#000;">
+  <video id="kneeVid" class="sec-img" autoplay loop muted defaultMuted playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="media/poster.jpg" aria-label="Knee joint animation" style="background:#000;min-height:200px;">
+    <source src="media/Knee_joint_bending_and_flashing_d1608fcd.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
 
   <div class="by">
     <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.style.visibility='hidden'">
