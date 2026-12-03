@@ -610,6 +610,7 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   v.addEventListener('error',swap,true);
   var src=v.querySelector('source');if(src)src.addEventListener('error',swap);
   ['touchstart','click','scroll'].forEach(function(ev){window.addEventListener(ev,function(){if(!done&&v.paused)go()},{passive:true,once:true})});
+  setTimeout(function(){if(!done&&(v.error||v.networkState===3))swap()},1500);
   setTimeout(function(){if(!done&&v.paused)swap()},4500);
 })();
 </script>
