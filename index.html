@@ -54,7 +54,7 @@ ul.list-new{list-style:disc;padding-left:50px;margin:0 0 27px}
 ul.list-new li{margin-bottom:10px}
 .page ul.list-new{padding-left:22px;margin-left:0;list-style-position:outside}
 .src h2,.rv h2{border:0;padding:0}
-.cta,.btn-cta{display:block;background:#FFE400;color:#000!important;font-family:Helvetica,Arial,sans-serif;font-size:30px;font-weight:700;line-height:32px;padding:15px 10px;width:100%;text-align:center;border:0;border-radius:5px;box-shadow:0 0 1px 1px #dadada;text-decoration:none;cursor:pointer}
+.cta,.btn-cta{display:flex;align-items:center;justify-content:center;min-height:84px;box-sizing:border-box;background:#FFE400;color:#000!important;font-family:Helvetica,Arial,sans-serif;font-size:26px;font-weight:700;line-height:32px;padding:14px 16px;width:100%;text-align:center;border:0;border-radius:5px;box-shadow:0 0 1px 1px #dadada;text-decoration:none;cursor:pointer}
 .cta{margin:26px 0}
 .btn-cta[disabled]{opacity:.6;cursor:wait}
 .rv{margin:0 0 20px}
@@ -70,7 +70,7 @@ ul.list-new li{margin-bottom:10px}
 .fm label.f{display:block;font-weight:600;font-size:16px;margin:0 0 16px;color:#111}
 .fm input[type=text],.fm input[type=tel]{display:block;width:100%;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:400;font-size:18px;padding:14px;border:1.5px solid #999;border-radius:6px;margin-top:5px;background:#fff;color:#111}
 .fm input:focus{border-color:#000;outline:none}
-.fm .btn-cta{margin-top:8px;font-size:24px;line-height:28px}
+.fm .btn-cta{margin-top:8px}
 .callback-box{margin-top:14px;padding:14px 16px;background:#fefbd9;border:2px solid #dbdb95;border-radius:8px;font-size:15px;color:#000;line-height:1.5;text-align:center}
 .callback-box p{margin:0;font-size:15px;line-height:1.5}
 .callback-box p+p{margin-top:6px}
@@ -96,16 +96,15 @@ dialog button{background:#1a3560;color:#fff;border:0;border-radius:6px;padding:1
 footer{margin-top:36px;padding:30px 15px 60px;text-align:center;background:#fff;color:#555}
 footer .dsc{font-size:13px;line-height:20px;color:#555;margin:0 auto 14px;max-width:620px}
 footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:pointer}
+@media (max-width:700px){
+  .cta,.btn-cta{font-size:22px;line-height:28px;min-height:88px;padding:12px 14px}
+}
 @media (max-width:600px){
   .page h1{font-size:26px;line-height:1.46}
   .page h2{font-size:26px;line-height:33px}
   .sub{font-size:18px;line-height:28px}
   #dlg-thanks h2{font-size:24px}
   #dlg-thanks .call{font-size:16px;line-height:24px}
-}
-@media (max-width:480px){
-  .cta,.btn-cta{font-size:20px;line-height:25px;padding:12px 10px}
-  .fm .btn-cta{font-size:20px}
 }
 @media (max-width:350px){.page h1{font-size:24px}}
 .ck{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#fff;border-top:1px solid #dadada;box-shadow:0 -6px 24px rgba(0,0,0,.14);padding:14px 16px calc(14px + env(safe-area-inset-bottom));display:none}
@@ -450,7 +449,7 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   <p>“So these are real ingredients, not cheap fillers,” Mihaela added. “That’s what you’re paying for.”</p>
   <p>For me, it was worth it.</p>
 
-  <a class="cta" href="#order">Yes, I Want LioStrong — 119 Lei →</a>
+  <a class="cta" href="#order">Yes, I Want LioStrong — 119&nbsp;Lei&nbsp;→</a>
 
   <h2>How to Order</h2>
 
