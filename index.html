@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='22' fill='white' stroke='%232f80ed' stroke-width='10'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="48x48" href="media/favicon-48.png">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
@@ -127,18 +130,16 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   .fm .btn-cta{font-size:20px}
 }
 @media (max-width:350px){.page h1{font-size:25px}}
+.ck{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#fff;border-top:1px solid #dadada;box-shadow:0 -6px 24px rgba(0,0,0,.14);padding:14px 16px calc(14px + env(safe-area-inset-bottom));display:none}
+.ck.show{display:block}
+.ck .in{max-width:660px;margin:0 auto;display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap}
+.ck p{margin:0;flex:1 1 260px;font-size:14px;line-height:1.45;color:#222}
+.ck p a{color:#222;text-decoration:underline;cursor:pointer}
+.ck .b{display:flex;align-items:center;gap:14px;flex:0 0 auto;width:100%;justify-content:flex-end}
+.ck-y{background:#2f9e44;color:#fff;border:0;border-radius:8px;padding:13px 30px;font:700 16px 'Open Sans',Arial,sans-serif;cursor:pointer;flex:1 1 auto;max-width:260px}
+.ck-n{background:none;border:0;color:#666;font:400 13px 'Open Sans',Arial,sans-serif;text-decoration:underline;cursor:pointer;padding:8px 4px}
+@media (min-width:600px){.ck .b{width:auto}}
 </style>
-<!-- META PIXEL START - replace 000000000000000 with your Pixel ID -->
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','000000000000000');
-fbq('track','PageView');
-</script>
-<!-- META PIXEL END -->
 </head>
 <body>
 <header class="top">
@@ -170,20 +171,20 @@ fbq('track','PageView');
     <span class="d dynamic-date" id="authorDate"></span></p>
   </div>
 
-  <p>For two years, I thought my knees were simply getting old.</p>
+  <p>For two years, I thought my knees were just getting old.</p>
   <p>I was wrong.</p>
   <p>And I only found out because of a bench.</p>
   <p>One Sunday, I went for a walk with my friends.</p>
-  <p>Ten minutes in, my knees started to ache. A deep, heavy ache. The kind that stops you mid-step.</p>
+  <p>Ten minutes in, my knees started to ache. A deep, dull ache. The kind that stops you mid-step.</p>
   <p>So I sat down on the first bench I saw.</p>
   <p>Then I noticed Mihaela.</p>
-  <p>She didn’t sit down. She kept walking with the others. Laughing.</p>
+  <p>She did not sit down. She kept walking with the others. Laughing.</p>
   <p><strong>I was shocked.</strong></p>
-  <p>A year earlier, she had been on a bench too, rubbing her knees and saying, “I think this is just how it is now.”</p>
+  <p>A year earlier, Mihaela had been on a bench too. She was rubbing her knees and saying, “I think this is just how it is now.”</p>
   <p>Now she was at the front. And I was the one left behind.</p>
-  <p>That night, I climbed my stairs one step at a time. Both hands on the rail.</p>
+  <p>That night, I went up my stairs one step at a time. Both hands on the rail.</p>
   <p>I thought: <em>Is this how the rest of my life will look?</em></p>
-  <p>The next day, I called her.</p>
+  <p>The next day, I called Mihaela.</p>
   <p>“What did you do for your knees?” I asked.</p>
   <p>“It’s not what I did,” Mihaela said. “It’s what I finally understood. Come over for coffee.”</p>
 
@@ -195,32 +196,41 @@ fbq('track','PageView');
   <p>“When do your knees bother you?” Mihaela asked.</p>
   <p>I told her:</p>
   <ul class="list-new">
-    <li>On the stairs, especially going down.</li>
-    <li>When I get up from a chair, I push on my hands.</li>
-    <li>After a long day on my feet, they feel hot and heavy.</li>
-    <li>After sitting, and in the morning, the first steps are stiff.</li>
-    <li>At night, I can’t find a position.</li>
+    <li>On the stairs, most of all going down.</li>
+    <li>When I stand up from a chair, I push with my hands.</li>
+    <li>After a long day on my feet, they feel hot and achy.</li>
+    <li>After sitting, and in the morning, my first steps are stiff.</li>
+    <li>At night, I can’t find a comfortable position.</li>
   </ul>
-  <p><strong>If even one of these is you, everything Mihaela told me next is for you too.</strong></p>
-  <p>“They all come from the same thing,” Mihaela said. “And almost nobody talks about it.”</p>
-  <p>“And what are you afraid of?” Mihaela asked.</p>
+  <p>Mihaela nodded slowly, like she had heard all of this before.</p>
+  <p>“It all comes from one thing,” Mihaela said. “And almost nobody talks about it.”</p>
+  <p><strong>If even one of these sounds like you, keep reading. What Mihaela told me next is for you too.</strong></p>
+
+  <h2>What I Was Really Afraid Of</h2>
+
+  <p>I wanted to know what that one thing was.</p>
+  <p>But first, Mihaela asked me a question.</p>
+  <p>“What are you afraid of?” she asked.</p>
   <p>I had never said it out loud.</p>
-  <p>“That it keeps getting worse,” I said. “That I’ll need surgery. That one day my knee will give way, in the street, in front of everyone. That I’ll become a burden to my children.”</p>
+  <p>“That it will get worse,” I said. “That I will need surgery. That one day my knee will give way, in the street, in front of everyone. That I will be a burden to my children.”</p>
   <p>Mihaela’s eyes filled with tears.</p>
-  <p>“I was afraid of the same things,” she said quietly. “I even looked up what a knee replacement costs.”</p>
+  <p>“I was afraid of the same things,” Mihaela said quietly. “A year ago, I even looked up what a knee replacement costs.”</p>
   <p>I had never seen her like this.</p>
-  <p>“And the worst part? Nobody could tell me why this was happening.”</p>
+  <p>“And the worst part,” Mihaela said, “was that nobody could tell me why my knees ached like this.”</p>
+  <p>I thought: <em>I have been asking myself the same thing.</em></p>
   <p>“Is it my age?” I asked. “My weight? My hormones?”</p>
-  <p>“Those can play a part,” Mihaela said. “But that doesn’t mean you have to live with the pain. You can ease it. A lot.”</p>
-  <p>“How did you ease it, Mihaela?” I asked.</p>
-  <p>“First, tell me what you’ve tried,” she said.</p>
+  <p>“They can play a part,” Mihaela said. “But that does not mean you have to live with the pain. You can ease it. A lot.”</p>
+  <p>“How did you ease it?” I asked.</p>
+  <p>“First, tell me what you have tried,” Mihaela said.</p>
+
+  <h2>Everything I Had Tried</h2>
+
   <p>I listed it all:</p>
   <ul class="list-new">
     <li>Voltaren gel</li>
     <li>Fastum gel</li>
     <li>Herbal comfrey ointment (tătăneasă)</li>
     <li>A strong horse balm</li>
-    <li>Two different 2-in-1 balms, cool and warm</li>
     <li>Painkillers from the pharmacy</li>
     <li>Collagen, for three months</li>
     <li>A glucosamine supplement</li>
@@ -232,28 +242,29 @@ fbq('track','PageView');
   <img class="sec-img" src="media/Gemini_Generated_Image_p7iufp7iufp7iufp.jpg" alt="" loading="lazy">
 
   <p>“Did any of it help?” Mihaela asked.</p>
-  <p>“A little,” I said. “The gels took the edge off for an hour. The pills helped, but my stomach hated them. The collagen did nothing. Nothing ever gave me real relief.”</p>
-  <p>“I know,” Mihaela said. “I had almost the same list.”</p>
+  <p>“A little,” I said. “The gels helped for an hour. The pills helped, but my stomach hated them. The collagen did nothing. Nothing gave me real relief.”</p>
+  <p>“I know,” Mihaela said. “My list was almost the same.”</p>
   <p>“So why doesn’t anything work for me?” I asked. “Is something wrong with me?”</p>
-  <p>“No,” she said. “It’s just that <strong>nothing on your list does what your knee needs.</strong>”</p>
+  <p>“No,” Mihaela said. “It’s just that <strong>nothing on your list does what your knee needs.</strong>”</p>
   <p>“What does my knee need?” I asked.</p>
   <p>“Let me show you,” Mihaela said.</p>
 
   <h2>Why Your Knees Hurt</h2>
 
-  <p>Mihaela put down her cup. She explained it in five minutes.</p>
-  <p>“It’s simpler than you think,” she said.</p>
-  <p>Around your knee, you have muscles. They carry you on every step.</p>
-  <p>All day, those muscles are in one of two states. They’re tired, or they’re stiff.</p>
-  <p>And that’s what you feel as pain. A tired muscle aches. A stiff muscle pulls.</p>
+  <p>Mihaela put down her cup.</p>
+  <p>“It’s simple,” Mihaela said. “I’ll explain it in five minutes.”</p>
+  <p>Here is what she told me.</p>
+  <p>Around your knee, you have muscles. They carry you with every step.</p>
+  <p>All day, your muscles are in one of two states. They are tired, or they are stiff.</p>
+  <p>That is what you feel as pain. A tired muscle aches. A stiff muscle pulls.</p>
 
   <div class="states">
     <div class="st st-c">
       <h3>The muscles are tired</h3>
       <ul>
         <li>After you walk, stand or take the stairs.</li>
-        <li>Your knee feels hot and heavy.</li>
-        <li>A hot, heavy knee needs <strong>cool</strong>.</li>
+        <li>Your knee feels hot and achy.</li>
+        <li>A hot, achy knee needs <strong>cool</strong>.</li>
       </ul>
     </div>
     <div class="st st-w">
@@ -267,7 +278,7 @@ fbq('track','PageView');
   </div>
 
   <p>You switch between the two all day. You walk, you sit, you walk again.</p>
-  <p>That’s why your knee needs <strong>both cool and warm, every day.</strong></p>
+  <p>So your knee needs <strong>both cool and warm, every day.</strong></p>
   <p>And in this order:</p>
 
   <div class="box">
@@ -277,32 +288,38 @@ fbq('track','PageView');
     </ol>
   </div>
 
-  <p>You may notice only one of them. The louder one hides the other. But both are there.</p>
-  <p>“Okay, I understand. But then why didn’t anything I tried work?” I asked.</p>
-  <p>“Let’s check your list,” Mihaela said.</p>
+  <p>You may feel only one of them. The louder one hides the other. But both are there.</p>
+  <p>“Okay, that’s interesting. But why did everything I tried fail?” I asked.</p>
+  <p>“Let’s look at your list,” Mihaela said.</p>
 
   <h2>Why Nothing You Tried Has Worked</h2>
 
-  <p>She asked one question about every item I had mentioned: <em>Does it cool? Does it warm? Or does it do both?</em></p>
-  <p>Ice. It cools. It doesn’t warm.</p>
-  <p>The heating pad. It warms. It doesn’t cool.</p>
-  <p>The gels and balms. One or the other. Never both.</p>
-  <p>The painkillers. Neither. They only switch off the pain for a few hours.</p>
-  <p>Collagen, glucosamine, the brace. Neither. Maybe they help in other ways. But not with this.</p>
-  <p>“Not one of them does both,” she said. “So half of what your knee needs was always missing.”</p>
-  <p>“And that’s why nothing ever gave you real relief,” Mihaela said.</p>
+  <p>Mihaela asked one question about every item on my list:</p>
+  <p><em>Does it cool? Does it warm? Or does it do both?</em></p>
+  <ul class="list-new">
+    <li><strong>Ice.</strong> It cools. It doesn’t warm.</li>
+    <li><strong>The heating pad.</strong> It warms. It doesn’t cool.</li>
+    <li><strong>The gels and balms.</strong> One or the other. Never both.</li>
+    <li><strong>The painkillers.</strong> Neither. They only switch off the pain for a few hours.</li>
+    <li><strong>Collagen, glucosamine, the brace.</strong> Neither. Maybe they help in other ways. But not with this.</li>
+  </ul>
+  <p>“Not one of them does both,” Mihaela said. “So half of what your knee needs was always missing.”</p>
+  <p>“That’s why nothing ever gave you real relief,” she added.</p>
   <p>“But I could use both,” I said. “Ice first, then a warm towel.”</p>
   <p>“I tried that,” Mihaela said. “It doesn’t work.”</p>
   <p>“Why not?” I asked.</p>
-  <p>“Your muscles sit deep, under the skin,” she said. “Ice mostly cools the skin. A warm towel warms the skin, and it’s cold again in a few minutes. Neither goes deep enough.”</p>
-  <p>“And who has ice and a warm towel ready two or three times a day?” she added. “At work, in the park, at night?”</p>
-  <p>“And the 2-in-1 balms, the ones that do cold and heat?” I asked. “I tried two.”</p>
-  <p>“I tried every one I could find,” Mihaela said. “They were all done badly.”</p>
+  <p>“Your muscles are deep under the skin,” Mihaela said. “Ice only cools the skin. A warm towel only warms the skin, and it’s cold again in minutes. Neither goes deep enough.”</p>
+  <p>“And who has ice and a warm towel ready three times a day?” Mihaela added. “At work? In the park? At night?”</p>
+  <p>“And the 2-in-1 balms?” I asked. “The ones that do cold and heat. I tried two of those too.”</p>
+  <p>“I tried every one I could find,” Mihaela said. “They were all made badly.”</p>
   <p>“Why?” I asked.</p>
-  <p>“Real ingredients are expensive,” she said. “So the company uses cheap ones.”</p>
-  <p>“The ‘cool’ is a bit of cheap menthol. Gone in a minute.”</p>
-  <p>“The ‘warm’ is something cheap that irritates. It burns your skin, not the muscle.”</p>
-  <p>“And it all hits at once, not first cool, then warm.”</p>
+  <p>“Real ingredients cost a lot,” Mihaela said. “So the companies use cheap ones.”</p>
+  <p>Then she told me what goes wrong:</p>
+  <ul class="list-new">
+    <li>The “cool” is a little cheap menthol. It’s gone in a minute.</li>
+    <li>The “warm” is something cheap that irritates. It burns the skin, not the muscle.</li>
+    <li>Both hit at once, not first cool, then warm.</li>
+  </ul>
   <p>“So what did you use?” I asked.</p>
   <p>“I looked for a long time,” Mihaela said. “I needed three things:”</p>
   <ul class="list-new">
@@ -310,7 +327,7 @@ fbq('track','PageView');
     <li>Real ingredients, not cheap ones.</li>
     <li>Something you rub in, so it goes deeper.</li>
   </ul>
-  <p>“Then I found this.”</p>
+  <p>“And then I found this,” Mihaela said.</p>
   <p>She opened her bag.</p>
 
   <h2>The Small Tube in Her Bag</h2>
@@ -322,7 +339,7 @@ fbq('track','PageView');
   <p>My first thought: <em>Another 2-in-1 cream.</em></p>
   <p>I said it out loud.</p>
   <p>“I thought the same,” Mihaela said. “Then I read what’s inside.”</p>
-  <p>“It works in two steps,” she said.</p>
+  <p>“It works in two steps,” Mihaela said.</p>
 
   <div class="box">
     <ul class="list-new">
@@ -332,26 +349,26 @@ fbq('track','PageView');
   </div>
 
   <p>“<strong>Cool first. Warm after. One tube.</strong> Real ingredients, in the right order. That’s the difference,” Mihaela said.</p>
-  <p>“And two herbs you know from the jars: comfrey and horse chestnut,” she added.</p>
+  <p>“And two herbs you know from the jars: comfrey and horse chestnut,” Mihaela added.</p>
   <p>I read the label myself.</p>
-  <p>Everything she said was there.</p>
+  <p>Everything Mihaela said was there.</p>
   <p>Then I asked, “Does it really do something? Or does it only feel like it?”</p>
-  <p>“You can feel it, the cool and then the warmth,” Mihaela said. “But a balm isn’t a medicine. It doesn’t repair your knee. It gives you comfort. Real, deep comfort, the kind you feel in every step.”</p>
-  <p>I respected that. She wasn’t selling me a miracle.</p>
+  <p>“You can feel it,” Mihaela said. “First the cool, then the warmth. But a balm is not a medicine. It does not repair your knee. It gives you comfort. Real, deep comfort, with every step.”</p>
+  <p>I liked that. Mihaela was not selling me a miracle.</p>
+  <p>So I ordered it that night.</p>
 
   <h2>My First Two Weeks</h2>
 
   <img class="sec-img" src="media/Gemini_Generated_Image_h3m0zgh3m0zgh3m0.jpg" alt="" loading="lazy">
 
-  <p>I ordered it that night.</p>
   <p><strong>Days 1 to 4: Nothing happened.</strong></p>
-  <p>I used it like any cream. A little on each knee, rubbed in fast, done.</p>
-  <p>It was pleasant. But honestly, it felt like everything else I had tried.</p>
-  <p>By day 4, I was ready to give up.</p>
+  <p>I used it like any cream. A little on each knee, rubbed in fast. Done.</p>
+  <p>It felt nice. But honestly, it felt like everything else I had tried.</p>
+  <p>By day 4, I wanted to give up.</p>
   <p><strong>Day 5: I told Mihaela.</strong></p>
-  <p>“Do you massage it?” Mihaela asked.</p>
+  <p>“Do you massage it in?” Mihaela asked.</p>
   <p>“No,” I said. “I just put it on.”</p>
-  <p>“That’s the problem,” she said. “The massage is half of it. It pushes the cool and the warmth deeper into your knee. Take two minutes.”</p>
+  <p>“That’s the problem,” Mihaela said. “The massage is half of it. It pushes the cool and the warmth deeper into your knee. Take two minutes.”</p>
   <p>Two minutes sounded long. It isn’t. I did it while the kettle boiled.</p>
   <p>This is exactly how I used it from then on:</p>
 
@@ -370,39 +387,40 @@ fbq('track','PageView');
   <p>The cool was clearer. The warmth lasted longer and spread further.</p>
   <p>My first steps after sitting felt looser.</p>
   <p><strong>Week 2: The whole day.</strong></p>
-  <p>One evening, I realised I hadn’t thought about my knees all day.</p>
+  <p>One evening, I realised I had not thought about my knees all day.</p>
   <p>The next day, the same.</p>
   <p><strong>Not better for one hour, like the gels. Better for the whole day.</strong></p>
-  <p>The heavy ache I had lived with for two years was almost gone.</p>
-  <p>It wasn’t perfect. After a very long day, my knees still told me they were tired.</p>
-  <p>But it was an ordinary tired. Not the heavy ache from before.</p>
+  <p>The deep ache I had lived with for two years was almost gone.</p>
+  <p>It wasn’t perfect. After a very long day, my knees still felt tired.</p>
+  <p>But it was an ordinary tired. Not the deep ache from before.</p>
+  <p>And then Mihaela called.</p>
 
   <h2>Back in the Park</h2>
 
   <img class="sec-img" src="media/8fd4533d-f85b-4c21-be6c-01388cf50ed4.webp" alt="" loading="lazy">
 
-  <p>Then Mihaela called me.</p>
-  <p>“Walk on Sunday?” she asked.</p>
+  <p>“Walk on Sunday?” Mihaela asked.</p>
   <p>“Yes,” I said. “Let’s go.”</p>
   <p>The next Sunday, same park. Same friends.</p>
-  <p>I didn’t look for a bench.</p>
+  <p>I did not look for a bench.</p>
   <p>At the ten-minute mark, I waited for the ache.</p>
   <p>It didn’t come.</p>
   <p>I waited another ten minutes. Nothing.</p>
   <p>Later, I noticed I was walking next to Mihaela, and we were both laughing.</p>
-  <p>I only knew I hadn’t thought about my knees for a long time.</p>
+  <p>I had not thought about my knees for a long time.</p>
   <p>In the days after, I kept noticing small things:</p>
   <ul class="list-new">
     <li>One morning, I went down the stairs while talking on the phone. Halfway down, I realised I wasn’t holding the rail.</li>
-    <li>I got up from a chair to answer the door. Afterwards, I noticed I hadn’t pushed on my hands.</li>
+    <li>I got up from a chair to answer the door. Afterwards, I noticed I hadn’t pushed with my hands.</li>
     <li>I got out of the bathtub without thinking about it.</li>
     <li>At night, I fell asleep on my side and woke up in the same position.</li>
   </ul>
-  <p>Small things. But exactly the things I had been planning my days around.</p>
+  <p>Small things. But they were exactly the things I had planned my days around.</p>
   <p>Then Mihaela invited all of us to the mountains for a weekend.</p>
-  <p>A year earlier, I would have said no before she finished the sentence.</p>
+  <p>A year earlier, I would have said no before she finished her sentence.</p>
   <p>This time I said, “Count me in.”</p>
   <p><strong>I felt like myself again.</strong></p>
+  <p>And I was not the only one.</p>
 
   <h2>It Wasn’t Only Me</h2>
 
@@ -410,22 +428,23 @@ fbq('track','PageView');
   <p>Each one felt her knees in a different way.</p>
 
   <p class="who"><strong>Daniela, my sister, 56.</strong> Eight hours on her feet in a shop.</p>
-  <p>By evening, her knees were so heavy she couldn’t think.</p>
+  <p>By evening, her knees were so sore she could think of nothing else.</p>
   <p>Two weeks after taking LioStrong, she called me.</p>
-  <p>“Yesterday I finished my shift and walked home. My knees weren’t heavy. I didn’t have to sit down once.”</p>
+  <p>“Yesterday I finished my shift and walked home,” Daniela said. “My knees didn’t hurt. I didn’t have to sit down once.”</p>
 
   <p class="who"><strong>Elena, my neighbour, 48.</strong> Stiff every morning.</p>
   <p>Her first steps out of bed were the worst. She held the wall in the hallway.</p>
-  <p>“Last week I walked to the kitchen and only noticed afterwards that I hadn’t touched the wall.”</p>
+  <p>“Last week I walked to the kitchen,” Elena told me. “Only afterwards I noticed I hadn’t touched the wall.”</p>
 
   <p class="who"><strong>My mother, 71.</strong> A garden she had stopped visiting.</p>
   <p>Kneeling had become too much, so she stopped going out.</p>
   <p>I gave her a tube. A few weeks later, she called me from the garden.</p>
-  <p>“I’ve been out here a while. I haven’t even thought about sitting down.”</p>
+  <p>“I’ve been out here a while,” my mother said. “I haven’t even thought about sitting down.”</p>
   <p>I had to stop talking for a moment.</p>
 
   <p class="who">Daniela’s knees were tired. Elena’s were stiff. My mother’s were both.</p>
   <p><strong>The knees of all three needed cool and warm.</strong></p>
+  <p>Then each of them asked me the same question: “How much is it?”</p>
 
   <section class="rv" id="rv" hidden>
     <h2>Messages From Readers</h2>
@@ -436,6 +455,7 @@ fbq('track','PageView');
 
   <img class="sec-img" src="media/LIO%20STRONG%20balzam%20v%20%C3%BAtulnej%20kuchyni.png" alt="" loading="lazy">
 
+  <p>When I told them, all three said the same thing: “119 lei? That’s crazy.”</p>
   <p>That was my first reaction too.</p>
   <p>An herbal ointment at home cost 20 lei. A pharmacy gel, 50.</p>
   <p>And this, for one small tube?</p>
@@ -461,7 +481,7 @@ fbq('track','PageView');
 
   <p><strong>Way more than the normal price of LioStrong.</strong></p>
   <p>“But a company doesn’t buy one small bottle,” Mihaela said. “It buys by the kilo, in big amounts. So it pays far less for each tube.”</p>
-  <p>“So these are real ingredients, not cheap fillers,” she added. “That’s what you’re paying for.”</p>
+  <p>“So these are real ingredients, not cheap fillers,” Mihaela added. “That’s what you’re paying for.”</p>
   <p>For me, it was worth it.</p>
 
   <a class="cta" href="#order">Yes, I Want LioStrong — 119 Lei →</a>
@@ -515,6 +535,7 @@ fbq('track','PageView');
   <p class="product-name">LioStrong Balm</p>
   <img class="product-img" src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795786209/Screenshot_2026-11-25_212603.png" alt="LioStrong Balm" onerror="this.style.display='none'">
   <p class="product-price">119 lei</p>
+  <div style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
   <label class="f">Full name
     <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Your full name">
   </label>
@@ -582,9 +603,13 @@ fbq('track','PageView');
   <h3>2. Technical data</h3>
   <p>Together with the form, we send technical and campaign information: browser type, website domain, advertising campaign parameters (UTM) and an order reference ID.</p>
   <h3>3. Meta Pixel</h3>
-  <p>This page uses the Meta Pixel (Meta Platforms) to measure our advertising on Facebook and Instagram, for example page visits and form submissions. The Pixel uses cookies. Meta handles this data under its own privacy policy.</p>
+  <p>This page uses the Meta Pixel (Meta Platforms) to measure our advertising on Facebook and Instagram, for example page visits and form submissions. The Pixel uses cookies and is loaded only after you accept cookies. Meta handles this data under its own privacy policy.</p>
   <h3>4. Sharing</h3>
   <p>Your data is shared only with the seller / affiliate network, their delivery partner and the services mentioned above. We do not sell your data.</p>
+  <h3>5. Cookies</h3>
+  <p>We use cookies only for the Meta Pixel, and only after you press “Accept”. If you choose “Only necessary”, the Pixel is not loaded. Your choice is saved in your browser, and you can clear it at any time in your browser settings.</p>
+  <h3>6. Your rights</h3>
+  <p>You can ask the seller to show, correct or delete your data. To do this, tell the representative during the confirmation call, or use the contact details on your delivery documents.</p>
   <button data-close>Close</button>
 </dialog>
 
@@ -657,6 +682,7 @@ var REVIEWS=[];
   var OFFER = 1738;
   var FLOW = null;
   var DEBUG = /[?&]debug=1/.test(location.search);
+  var LOADED = Date.now();
   var d = new Date();
   d.setDate(d.getDate() - 3);
   var dateStr = d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
@@ -744,6 +770,8 @@ var REVIEWS=[];
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
     err.style.display = 'none';
+    var hp = form.elements.website && form.elements.website.value;
+    if (hp || (Date.now() - LOADED) < 2500) { showDone(); return; }
     var name = form.elements.name.value.trim();
     var phone = form.elements.phone.value.trim();
     if (name.length < 2 || !okPhone(phone)) {
@@ -796,6 +824,39 @@ var REVIEWS=[];
     btn.disabled = false;
     btn.textContent = 'ORDER NOW — PAY ON DELIVERY';
   });
+})();
+</script>
+<div class="ck" id="ck" role="dialog" aria-label="Cookies">
+  <div class="in">
+    <p>We use cookies to keep this page working and to measure our ads. Is that okay with you? <a data-dialog="privacy">Details</a></p>
+    <div class="b">
+      <button type="button" class="ck-n" id="ckN">Only necessary</button>
+      <button type="button" class="ck-y" id="ckY">Accept</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='ck_consent',PIXEL='000000000000000';
+  function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  function loadPixel(){
+    if(window.fbq)return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init',PIXEL);
+    fbq('track','PageView');
+  }
+  var box=document.getElementById('ck');
+  var c=get();
+  if(c==='yes'){loadPixel()}
+  else if(!c){setTimeout(function(){box.classList.add('show')},900)}
+  document.getElementById('ckY').addEventListener('click',function(){set('yes');box.classList.remove('show');loadPixel()});
+  document.getElementById('ckN').addEventListener('click',function(){set('no');box.classList.remove('show')});
+  var det=box.querySelector('[data-dialog]');if(det)det.addEventListener('click',function(e){e.preventDefault();var d=document.getElementById('dlg-privacy');if(d&&d.showModal)d.showModal()});
 })();
 </script>
 </body>
