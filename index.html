@@ -21,22 +21,18 @@
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
 body{margin:0;background:#fff;color:#000;font-family:'Open Sans',sans-serif;font-size:18px;line-height:30px;overflow-x:clip}
 img,video{max-width:100%;height:auto}
-.top{background:#fff;border-bottom:2px solid #dadada}
-.top .in{max-width:660px;margin:0 auto;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.logo{color:#000;font-size:24px;line-height:1;font-weight:600;text-decoration:none;display:flex;align-items:center;pointer-events:none;cursor:default}
-.logo .v{font-weight:800;color:#000}
-.logo::before{content:"";display:inline-block;width:20px;height:20px;border-radius:50%;border:3px solid #2f80ed;margin-right:9px}
-.adv{text-align:right;line-height:1.5;color:#666;font-size:12px;font-weight:600;letter-spacing:.6px;white-space:nowrap}
-.adv .tr{font-size:13px;font-weight:700;letter-spacing:0;color:#000}
-.adv .ad2{font-size:11px;font-weight:400;letter-spacing:.3px;color:#8c8c8c}
+.top{max-width:660px;margin:0 auto;padding:10px 15px 0}
+.top .in{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid #e3e3e3}
+.logo{color:#000;font-size:22px;line-height:1;font-weight:800;text-decoration:none;display:flex;align-items:center;pointer-events:none;cursor:default}
+.logo::before{content:"";display:inline-block;width:16px;height:16px;border-radius:50%;border:3px solid #2f80ed;margin-right:7px}
+.top .tag{font-size:11px;line-height:1;letter-spacing:.8px;text-transform:uppercase;color:#777}
+.crumbs{padding-top:8px;font-size:12px;line-height:1.4;color:#777}
+.crumbs a{color:#777;text-decoration:none}
 .page{max-width:660px;margin:0 auto;padding:0 15px}
-.breadcrumbs{font-size:12px;line-height:1.5;color:#666;font-style:italic;margin:8px 0 6px}
-.breadcrumbs a{color:#666;text-decoration:none}
-.breadcrumbs a:last-of-type{text-decoration:underline}
-.page h1{font-family:'OS Local','Open Sans',Arial,Helvetica,sans-serif;font-size:33px;line-height:1.47;font-weight:400;color:#111;margin:10px 0 24px;text-align:left}
-.page h1 .h-b{font-weight:800}
-.page h1 mark.hl{padding:0 2px;font-weight:600}
-.sub{font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:20px;line-height:31px;font-style:italic;font-weight:400;letter-spacing:.1px;margin:0 0 20px;color:#222}
+.page h1{font-family:Arial,Helvetica,sans-serif;font-size:36px;line-height:1.2;font-weight:700;color:#000;margin:22px 0 14px;text-align:center}
+.page h1 .rd{font-weight:700}
+.page h1 mark.hl{padding:0 2px;font-weight:700}
+.page p.sub{font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:1.4;font-style:normal;font-weight:400;text-align:center;margin:0 0 18px;color:#000}
 .rd{color:#e60000;font-weight:800}
 mark.hl{background:#fff04d;color:inherit;font-weight:inherit;padding:1px 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .page p{margin:0 0 27px}
@@ -45,11 +41,10 @@ mark.hl{background:#fff04d;color:inherit;font-weight:inherit;padding:1px 3px;-we
 video::-webkit-media-controls,video::-webkit-media-controls-start-playbutton,video::-webkit-media-controls-overlay-play-button{display:none!important;-webkit-appearance:none}
 .sec-img{display:block;width:100%;height:auto;border-radius:10px;margin:0 0 27px}
 .sec-img.prod{object-fit:contain}
-.by{display:flex;align-items:center;margin:0 0 20px}
+.by{display:flex;align-items:center;gap:10px;margin:0 0 22px}
 .by img{width:50px;height:50px;border-radius:50%;object-fit:cover;background:#1a1a1a;flex:none}
-.by p{margin:0;font-style:italic;line-height:1.45;white-space:nowrap}
-.by img+p{margin-left:10px}
-.by .d{color:#4d5358}
+.by p{margin:0;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-style:normal;line-height:1.4;white-space:nowrap}
+.by .d{color:#000}
 ul.list-new{list-style:disc;padding-left:50px;margin:0 0 27px}
 ul.list-new li{margin-bottom:10px}
 .page ul.list-new{padding-left:22px;margin-left:0;list-style-position:outside}
@@ -101,13 +96,13 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
   .cta,.btn-cta{font-size:22px;line-height:28px;min-height:88px;padding:12px 14px}
 }
 @media (max-width:600px){
-  .page h1{font-size:26px;line-height:1.46}
+  .page h1{font-size:30px;line-height:1.2}
   .page h2{font-size:26px;line-height:33px}
-  .sub{font-size:18px;line-height:28px}
+  .page p.sub{font-size:20px;line-height:1.4}
   #dlg-thanks h2{font-size:24px}
   #dlg-thanks .call{font-size:16px;line-height:24px}
 }
-@media (max-width:350px){.page h1{font-size:24px}}
+@media (max-width:350px){.page h1{font-size:26px}.by p{font-size:14px}}
 .ck{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#fff;border-top:1px solid #dadada;box-shadow:0 -6px 24px rgba(0,0,0,.14);padding:14px 16px calc(14px + env(safe-area-inset-bottom));display:none}
 .ck.show{display:block}
 .ck .in{max-width:660px;margin:0 auto;display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap}
@@ -122,21 +117,17 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
 <body>
 <header class="top">
   <div class="in">
-    <a class="logo" href="#"><span class="v">Vita</span>Daily</a>
-    <span class="adv">
-      <span class="tr">Trending in ‘Health’</span><br>
-      <span class="ad2">Advertorial</span>
-    </span>
+    <a class="logo" href="#">VitaDaily</a>
+    <span class="tag">Advertorial</span>
   </div>
+  <div class="crumbs"><a href="#">Home</a> &gt; <a href="#">Women</a> &gt; <a href="#">Health &amp; Wellness</a></div>
 </header>
 
 <div class="page">
-  <div class="breadcrumbs">
-    <a href="#">Home</a> &gt; <a href="#">Women</a> &gt; <a href="#">Health &amp; Wellness</a>
-  </div>
 
-  <h1><b class="h-b">The <span class="rd">One Thing</span> Women With Knee Pain Never Figure Out,</b> and What a Friend Finally Told Me That <mark class="hl">I Wish I Had Known 2 Years Ago</mark></h1>
+  <h1>The <span class="rd">One Thing</span> Women With Knee Pain Never Figure Out</h1>
 
+  <p class="sub">What a friend told me over coffee, and what I wish I’d known <mark class="hl">2 years ago</mark>.</p>
 
   <div class="vbox"><video id="kneeVid" autoplay loop muted defaultMuted playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="media/poster.jpg" aria-label="Knee joint animation">
     <source src="media/knee.mp4" type="video/mp4">
@@ -145,8 +136,7 @@ footer a{color:#555;font-size:13px;margin:0 6px;text-decoration:none;cursor:poin
 
   <div class="by">
     <img src="https://res.cloudinary.com/dpie2cuxu/image/upload/v1795805816/bfa907ae-21ff-47db-a235-34fd473e1aa8.png" alt="" onerror="this.remove()">
-    <p>Written by <span data-name>Adriana B.</span><br>
-    <span class="d dynamic-date" id="authorDate"></span></p>
+    <p>By <b><span data-name>Adriana B.</span></b> &nbsp;|&nbsp; <span class="d dynamic-date" id="authorDate"></span></p>
   </div>
 
   <p>For two years, I thought my knees were simply getting old.</p>
