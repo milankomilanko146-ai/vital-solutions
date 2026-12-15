@@ -65,7 +65,8 @@
   article .orderbox h2{font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:1.2;font-weight:700;margin:0 0 6px;text-align:center}
   .ob-sub{text-align:center;font-size:16px;line-height:1.5;color:#222;margin:0 0 18px!important}
   .ob-img{display:block;width:100%;max-width:320px;height:auto;margin:0 auto 14px;border-radius:8px}
-  .ob-price{text-align:center;font-size:34px;font-weight:700;line-height:1;margin:0 0 20px!important}
+  .ob-price{text-align:center;font-size:34px;font-weight:700;line-height:1;margin:0 0 8px!important}
+  .ob-ship{text-align:center;font-size:14px;line-height:1.45;color:#444;margin:0 0 18px!important}
   .form{display:flex;flex-direction:column;gap:4px}
   .form label.lbl{display:block;font-size:15px;font-weight:600;margin-top:10px;line-height:1.4}
   .form input[type=text],.form input[type=tel]{width:100%;font:inherit;font-size:19px;padding:15px 14px;border:1px solid #9a9a9a;border-radius:6px;background:#fff;margin-top:6px}
@@ -338,9 +339,9 @@
 <ul>
   <li>You fill in a short form. Only your name and phone number. No card.</li>
   <li>An operator calls you to confirm the order in your name.</li>
-  <li>You talk to the operator. Ask anything: how to use it, how long a tube lasts, how delivery works, what the guarantee is.</li>
+  <li>You talk to the operator. Ask anything: how to use it, how long a tube lasts, the shipping cost, how delivery works, the return conditions.</li>
   <li>If everything is clear, you confirm. The courier brings the package to your door.</li>
-  <li><strong>You pay 119 lei when it arrives.</strong></li>
+  <li><strong>You pay on delivery: 119 lei for the cream, plus shipping if it applies.</strong> The operator tells you the exact total before you confirm.</li>
 </ul>
 <p>The call is a simple conversation. The operator explains everything, and you decide on the phone.</p>
 <p><strong>The form commits you to nothing.</strong></p>
@@ -363,6 +364,7 @@
   <h2>Order Eternal Youth</h2>
   <img class="ob-img" src="media/eternal-youth.webp" width="720" height="720" alt="Eternal Youth Multivitamin Face and Neck Cream">
   <p class="ob-price">119 lei</p>
+  <p class="ob-ship">+ shipping, if it applies. The call center tells you the exact shipping cost and final total <b>before</b> you confirm.</p>
   <p class="ob-sub">Leave your name and phone number. A representative will call you to confirm the order.</p>
 
   <form id="order" class="form" method="post" action="#" novalidate>
@@ -384,9 +386,10 @@
     <ul class="ticks">
       <li>Pay the courier when the parcel arrives</li>
       <li>No online payment, no card needed</li>
-      <li>We call you to confirm before anything is sent. Please answer calls from unknown numbers.</li>
+      <li>The seller&rsquo;s call center calls you first and explains the shipping cost, delivery time and return conditions. Nothing is sent until you confirm.</li>
+      <li>This page only collects your request. Please answer calls from unknown numbers.</li>
     </ul>
-    <p class="note">By submitting, you agree to our <a href="#" data-dialog="terms">Terms &amp; Conditions</a> and <a href="#" data-dialog="privacy">Privacy Policy</a>.</p>
+    <p class="note">By submitting, you agree to our <a href="terms.html" target="_blank">Terms &amp; Conditions</a> and <a href="privacy.html" target="_blank">Privacy Policy</a>. See also <a href="shipping.html" target="_blank">Shipping</a> and <a href="returns.html" target="_blank">Returns</a>.</p>
   </form>
 </div>
 
@@ -410,11 +413,15 @@
 </div>
 
 <footer>
-  <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product Eternal Youth Multivitamin Face and Neck Cream. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. VitaDaily is an advertising brand and is not a health authority or a medical publisher. The photos on this page, except the product photo, are stock images used as illustrations; they do not show customers of this product. Please read the product information and the ingredient list carefully before ordering (more information will be provided by our call center). Eternal Youth is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains a vitamin A derivative (retinyl palmitate); do not use if allergic to any ingredient. Ingredients: Aqua, Isopropyl Palmitate, Pentylene Glycol, Glyceryl Stearate Citrate, Polyamide-5, Propanediol, Panthenol, Dimethicone, Glyceryl Stearate SE, Alcohol, Triethanolamine, Retinyl Palmitate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Aloe Barbadensis Leaf Juice, Iris Florentina Root Extract, Hamamelis Virginiana (Witch Hazel) Leaf Extract, Allantoin, Zinc Sulfate, Tocopheryl Acetate, Zinc Gluconate, Magnesium Aspartate, Copper Gluconate, Calcium Gluconate, Fragrance, Saccharomyces Ferment/Silica, Saccharomyces Ferment/Magnesium, Saccharomyces Ferment/Copper, Saccharomyces Ferment/Iron, Saccharomyces Ferment/Zinc.</p>
-  <div>
-    <a href="#" data-dialog="terms">Terms &amp; Conditions</a> |
-    <a href="#" data-dialog="privacy">Privacy Policy</a>
-  </div>
+  <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product Eternal Youth Multivitamin Face and Neck Cream. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. VitaDaily is an advertising brand and is not a health authority or a medical publisher. The photos on this page, except the product photo, are stock images used as illustrations; they do not show customers of this product. Please read the product information and the ingredient list carefully before ordering (the seller&rsquo;s call center gives you all details on the phone). Eternal Youth is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains a vitamin A derivative (retinyl palmitate); do not use if allergic to any ingredient. Ingredients: Aqua, Isopropyl Palmitate, Pentylene Glycol, Glyceryl Stearate Citrate, Polyamide-5, Propanediol, Panthenol, Dimethicone, Glyceryl Stearate SE, Alcohol, Triethanolamine, Retinyl Palmitate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Aloe Barbadensis Leaf Juice, Iris Florentina Root Extract, Hamamelis Virginiana (Witch Hazel) Leaf Extract, Allantoin, Zinc Sulfate, Tocopheryl Acetate, Zinc Gluconate, Magnesium Aspartate, Copper Gluconate, Calcium Gluconate, Fragrance, Saccharomyces Ferment/Silica, Saccharomyces Ferment/Magnesium, Saccharomyces Ferment/Copper, Saccharomyces Ferment/Iron, Saccharomyces Ferment/Zinc.</p>
+  <p class="dsc"><b>This page only collects order requests (name and phone number).</b> We do not sell or ship the product and do not take payment. Price, shipping cost, delivery and return conditions are explained by the seller&rsquo;s call center before you confirm. Contact: <a href="mailto:privacy@vital-solutions.center" style="margin:0">privacy@vital-solutions.center</a></p>
+  <nav>
+    <a href="terms.html">Terms &amp; Conditions</a> |
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="shipping.html">Shipping</a> |
+    <a href="returns.html">Returns</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
   <p class="dsc" style="margin-top:10px">&copy; <span id="yr"></span> VitaDaily &middot; Advertorial</p>
 </footer>
 
@@ -423,50 +430,12 @@
 <dialog id="dlg-thanks">
   <h2>Thank you!</h2>
   <p>Your request has been received.</p>
-  <p class="call">Please keep your phone nearby &mdash; our representative will call you shortly to confirm your order. Please answer calls from unknown numbers.</p>
+  <p class="call">Please keep your phone nearby &mdash; the seller&rsquo;s representative will call you shortly to confirm your order. Please answer calls from unknown numbers.</p>
   <p>Payment is cash on delivery &mdash; you pay when your parcel arrives.</p>
   <button data-close>Back to page</button>
 </dialog>
 
-<dialog id="dlg-terms">
-  <h2>Terms &amp; Conditions</h2>
-  <p>This website is an <strong>affiliate advertorial page</strong>. We are an independent affiliate partner of the product seller. We do not sell the product ourselves and we do not process payments.</p>
-  <h3>1. Lead form</h3>
-  <p>The form on this page collects only your <strong>name and phone number</strong>. These details are sent to the seller / affiliate network, whose representative will call you to confirm your order and delivery details.</p>
-  <h3>2. Order confirmation</h3>
-  <p>The form itself is not a purchase. Your order becomes binding only after phone confirmation with the seller&rsquo;s representative.</p>
-  <h3>3. Payment</h3>
-  <p>No payment is collected on this website. Payment is made on delivery (cash on delivery), unless agreed otherwise during the confirmation call.</p>
-  <h3>4. Delivery</h3>
-  <p>Delivery is arranged by the seller through a courier service. No advance payment is required.</p>
-  <h3>5. Product information</h3>
-  <p>Eternal Youth Multivitamin Face and Neck Cream is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies.</p>
-  <h3>6. Advertising measurement</h3>
-  <p>This page uses the Google tag (Google Ads) to measure the performance of our advertising (page visits and form submissions). Details are described in the Privacy Policy.</p>
-  <h3>7. Contact</h3>
-  <p>Questions about this page or your data: <a href="mailto:privacy@vital-solutions.center">privacy@vital-solutions.center</a>. For questions about your order or delivery, use the contact details given by the representative during the confirmation call.</p>
-  <h3>8. Responsibility</h3>
-  <p>The seller is responsible for the product, its delivery, returns and the fulfilment of your order. The operator of this page is not responsible for the product, the delivery or the seller&rsquo;s actions. For any questions about your order, please use the contact details provided by the representative during the confirmation call or on the delivery documents.</p>
-  <button data-close>Close</button>
-</dialog>
 
-<dialog id="dlg-privacy">
-  <h2>Privacy Policy</h2>
-  <p>This page explains in simple terms how your data is used.</p>
-  <h3>1. Form data</h3>
-  <p>When you submit the form, we collect your <strong>name and phone number</strong>. They are passed on to the seller / affiliate network, whose representative will call you to confirm your order and arrange delivery. The data is forwarded through a technical relay service (Cloudflare Workers).</p>
-  <h3>2. Technical data</h3>
-  <p>Together with the form, we send technical and campaign information: browser type, website domain, advertising campaign parameters (UTM) and an order reference ID.</p>
-  <h3>3. Google Ads measurement</h3>
-  <p>This page uses the Google tag (Google Ireland Ltd.) to measure our advertising on Google, for example page visits and form submissions. Advertising cookies are set only after you press &ldquo;Accept&rdquo;. Until then, or if you choose &ldquo;Only necessary&rdquo;, Google Consent Mode keeps advertising storage and personalisation switched off and the tag sends only limited, cookieless signals. Google handles this data under its own privacy policy (policies.google.com/privacy).</p>
-  <h3>4. Sharing</h3>
-  <p>Your data is shared only with the seller / affiliate network, their delivery partner and the services mentioned above. We do not sell your data.</p>
-  <h3>5. Cookies</h3>
-  <p>We use advertising cookies only for Google Ads measurement, and only after you press &ldquo;Accept&rdquo;. If you choose &ldquo;Only necessary&rdquo;, no advertising cookies are set. Your choice is saved in your browser, and you can clear it at any time in your browser settings.</p>
-  <h3>6. Your rights</h3>
-  <p>You can ask to see, correct or delete your data. Write to <a href="mailto:privacy@vital-solutions.center">privacy@vital-solutions.center</a>, or tell the representative during the confirmation call.</p>
-  <button data-close>Close</button>
-</dialog>
 
 <script>
 (function () {
@@ -615,7 +584,7 @@
 
 <div class="ck" id="ck" role="dialog" aria-label="Cookies">
   <div class="in">
-    <p>We use cookies to keep this page working and to measure our ads. Is that okay with you? <a data-dialog="privacy">Details</a></p>
+    <p>We use cookies to keep this page working and to measure our ads. Is that okay with you? <a href="privacy.html" target="_blank">Details</a></p>
     <div class="b">
       <button type="button" class="ck-n" id="ckN">Only necessary</button>
       <button type="button" class="ck-y" id="ckY">Accept</button>
@@ -635,7 +604,6 @@
   if(!c){setTimeout(function(){box.classList.add('show')},900)}
   document.getElementById('ckY').addEventListener('click',function(){set('yes');box.classList.remove('show');grant()});
   document.getElementById('ckN').addEventListener('click',function(){set('no');box.classList.remove('show')});
-  var det=box.querySelector('[data-dialog]');if(det)det.addEventListener('click',function(e){e.preventDefault();var d=document.getElementById('dlg-privacy');if(d&&d.showModal)d.showModal()});
 })();
 </script>
 </body>
