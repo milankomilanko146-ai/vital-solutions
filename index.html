@@ -84,7 +84,8 @@
   .ticks li:before{content:"\2713";position:absolute;left:2px;top:0;color:#000;font-weight:700}
   .note{font-size:13px;color:#555;text-align:center;margin:14px 0 0!important;line-height:1.5}
   .note a{color:#000;text-decoration:underline}
-  .pinfo{margin:20px 0 0;border:1px solid #cfcfcf;border-radius:8px;background:#fff}
+  .pi-link{display:block;margin:4px 0 0;font-size:14px;color:#0b57a4;text-decoration:underline}
+  .pinfo{scroll-margin-top:16px;margin:20px 0 0;border:1px solid #cfcfcf;border-radius:8px;background:#fff}
   .pinfo summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 18px;font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:700;color:#000}
   .pinfo summary::-webkit-details-marker{display:none}
   .pinfo summary:after{content:"+";font-size:26px;line-height:1;font-weight:400;color:#555}
@@ -411,11 +412,13 @@
       <li>Your details go only to the seller</li>
     </ul>
 
+    <a class="pi-link" href="#pinfo">See product information: ingredients and how to use &darr;</a>
+
     <button type="submit" class="btn-cta" id="submitBtn">Order now</button>
 
     <p class="note">We are not the seller, we only pass your name and phone to the seller&rsquo;s call center. By submitting you agree to the <a href="terms.html" target="_blank">Terms</a> and <a href="privacy.html" target="_blank">Privacy Policy</a>. <a href="shipping.html" target="_blank">Shipping</a> &middot; <a href="returns.html" target="_blank">Returns</a></p>
   </form>
-  <details class="pinfo">
+  <details class="pinfo" id="pinfo">
     <summary>Product information</summary>
     <div class="pi-body">
       <p><b>Product:</b> Eternal Youth Multivitamin Face and Neck Cream</p>
@@ -626,6 +629,13 @@
     </div>
   </div>
 </div>
+<script>
+// "See product information" link: open the section, then scroll to it
+(function(){
+  var l=document.querySelector('.pi-link'), d=document.getElementById('pinfo');
+  if(l&&d) l.addEventListener('click',function(e){e.preventDefault();d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});});
+})();
+</script>
 <script>
 (function(){
   var KEY='ck_consent';
