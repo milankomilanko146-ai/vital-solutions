@@ -630,13 +630,6 @@
   </div>
 </div>
 <script>
-// "See product information" link: open the section, then scroll to it
-(function(){
-  var l=document.querySelector('.pi-link'), d=document.getElementById('pinfo');
-  if(l&&d) l.addEventListener('click',function(e){e.preventDefault();d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});});
-})();
-</script>
-<script>
 (function(){
   var KEY='ck_consent';
   function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
