@@ -64,7 +64,7 @@
   .orderbox{background:#fff;border:1px solid #d6d6d6;border-radius:8px;box-shadow:0 2px 16px rgba(0,0,0,.07);padding:28px 26px 24px;margin:38px 0 10px;scroll-margin-top:16px;color:#000}
   article .orderbox h2{font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:1.2;font-weight:700;margin:0 0 6px;text-align:center}
   .ob-sub{text-align:center;font-size:16px;line-height:1.5;color:#222;margin:0 0 18px!important}
-  .ob-img{display:block;width:100%;max-width:320px;height:auto;margin:0 auto 14px;border-radius:8px}
+  .ob-img{display:block;width:100%;max-width:230px;height:auto;margin:0 auto 14px;border-radius:8px}
   .ob-price{text-align:center;font-size:34px;font-weight:700;line-height:1;margin:0 0 8px!important}
   .ob-ship{text-align:center;font-size:14px;line-height:1.45;color:#444;margin:0 0 18px!important}
   .form{display:flex;flex-direction:column;gap:4px}
@@ -390,33 +390,30 @@
 <div class="orderbox" id="orderWrap">
   <h2>Order Eternal Youth</h2>
   <img class="ob-img" src="media/eternal-youth-square.jpg" width="604" height="604" alt="Eternal Youth Multivitamin Face and Neck Cream">
-  <p class="ob-price" style="margin-bottom:20px!important">119 lei</p>
-  <p class="ob-sub">Leave your name and phone. The seller&rsquo;s call center calls you to confirm.</p>
+  <p class="ob-price" style="margin-bottom:14px!important">119 lei</p>
 
   <form id="order" class="form" method="post" action="#" novalidate>
     <div style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 
-    <label class="lbl">Full name
-      <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Your full name">
+    <label class="lbl">Name
+      <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Your name">
     </label>
 
-    <label class="lbl">Phone number
+    <label class="lbl">Phone
       <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="e.g. 0743 218 506">
-      <span class="hint">Write it as <b>07XX&nbsp;XXX&nbsp;XXX</b> or <b>40&nbsp;7XX&nbsp;XXX&nbsp;XXX</b></span>
     </label>
 
     <div class="err" id="err" role="alert">Please enter your name and a valid mobile number, for example 0722&nbsp;123&nbsp;456 or 40&nbsp;722&nbsp;123&nbsp;456.</div>
 
     <ul class="points">
-      <li>Shipping cost, delivery time and returns are explained on the call, before you confirm</li>
-      <li>You can ask anything about the product</li>
-      <li>Your name and phone number are shared only with the seller who calls you</li>
+      <li>Shipping, delivery and returns explained on the call</li>
+      <li>Ask anything about the product</li>
+      <li>Your details go only to the seller</li>
     </ul>
 
     <button type="submit" class="btn-cta" id="submitBtn">Order now</button>
 
-    <p class="note">We are not the seller. This page only collects your name and phone number so the seller can call you. Shipping, returns and complaints are handled fully by the seller.</p>
-    <p class="note">By submitting, you agree to our <a href="terms.html" target="_blank">Terms &amp; Conditions</a> and <a href="privacy.html" target="_blank">Privacy Policy</a>. See also <a href="shipping.html" target="_blank">Shipping</a> and <a href="returns.html" target="_blank">Returns</a>.</p>
+    <p class="note">We are not the seller, we only pass your name and phone to the seller&rsquo;s call center. By submitting you agree to the <a href="terms.html" target="_blank">Terms</a> and <a href="privacy.html" target="_blank">Privacy Policy</a>. <a href="shipping.html" target="_blank">Shipping</a> &middot; <a href="returns.html" target="_blank">Returns</a></p>
   </form>
   <details class="pinfo">
     <summary>Product information</summary>
