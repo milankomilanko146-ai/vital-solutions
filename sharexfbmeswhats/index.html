@@ -84,9 +84,9 @@
   .form label.lbl{display:block;font-size:15px;font-weight:600;margin-top:10px;line-height:1.4}
   .form input[type=text],.form input[type=tel]{width:100%;font:inherit;font-size:19px;padding:15px 14px;border:1px solid #9a9a9a;border-radius:6px;background:#fff;margin-top:6px}
   .form input::placeholder{color:#8a8a8a;font-size:16px;opacity:1}
-  @media (max-width:370px){ .form input::placeholder{font-size:14.5px} }
   .form input:focus{outline:3px solid rgba(0,0,0,.25);border-color:#000}
-  .hint{display:block;font-weight:400;font-size:13px;color:#666;margin-top:6px;line-height:1.4}
+  .hint{display:block;font-weight:400;font-size:14px;color:#555;margin-top:7px;line-height:1.4}
+  .hint b{font-weight:600;color:#222;white-space:nowrap}
   .err{display:none;margin:10px 0 0;padding:10px 12px;border-radius:6px;background:#fdecec;color:#9b1c1c;font-size:15px;line-height:1.45}
   .btn-cta{display:block;width:100%;margin:18px 0 0;background:#FFE400;color:#000;border:1px solid #d6c200;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.15);font:inherit;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:21px;padding:17px 12px;cursor:pointer}
   .btn-cta:hover{background:#f5d800}
@@ -420,7 +420,8 @@
     </label>
 
     <label class="lbl">Phone
-      <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="07xx xxx xxx / +40 7xx xxx xxx">
+      <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="07xx xxx xxx" aria-describedby="phoneHint">
+      <span class="hint" id="phoneHint">Or with country code: <b>+40 7xx xxx xxx</b> <span style="white-space:nowrap">(the + is optional)</span></span>
     </label>
 
     <div class="err" id="err" role="alert">Please enter your name and a valid mobile number, for example 0722&nbsp;123&nbsp;456 or 40&nbsp;722&nbsp;123&nbsp;456.</div>
