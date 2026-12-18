@@ -28,7 +28,9 @@
   .top .in{max-width:560px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0}
   .logo{color:#b50a0a;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:26px;line-height:1;letter-spacing:-.5px}
   .adtag{font-size:12px;line-height:1;letter-spacing:.9px;text-transform:uppercase;color:#fff;opacity:.92;white-space:nowrap}
-  .tag{font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.2;color:#6b6b6b;white-space:nowrap;text-align:right}
+  .tag{display:flex;flex-direction:column;align-items:flex-end;gap:3px;font-family:Arial,Helvetica,sans-serif;white-space:nowrap;text-align:right}
+  .tag .t1{font-size:12px;line-height:1.2;color:#6b6b6b}
+  .tag .t2{font-size:13px;line-height:1.2;font-weight:700;color:#111}
   .menu{flex:none;width:34px;height:28px;padding:0;margin:0 -5px 0 0;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;-webkit-tap-highlight-color:transparent}
   .menu span{display:block;width:22px;height:2px;background:#b50a0a;border-radius:2px}
   .crumbs{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 0 4px;font-size:12px;line-height:1.4;color:#777;margin:-12px 0 14px}
@@ -202,7 +204,7 @@
   <div class="top">
     <div class="in">
       <div class="logo">VitaDaily</div>
-      <div class="tag">Advertorial &middot; Beauty &amp; Skincare</div>
+      <div class="tag"><span class="t1">Advertorial</span><span class="t2">Beauty &amp; Skincare</span></div>
     </div>
   </div>
 </header>
