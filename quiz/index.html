@@ -61,7 +61,7 @@ a.qgo:hover{background:#c49943;box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 
 @media (min-width:768px){a.qgo{display:table;width:auto}}
 .qgo .rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.4);transform:scale(0);animation:qgoRip .5s ease-out forwards;pointer-events:none}
 @keyframes qgoRip{to{transform:scale(1);opacity:0}}
-#quizapp.qin{animation:qIn .38s cubic-bezier(.2,.8,.2,1) both}
+#quizapp.qin{animation:qIn .26s cubic-bezier(.2,.8,.2,1) both}
 @keyframes qIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#quizapp.qin{animation:none}}
 a.btn:hover{background:var(--ac-h);box-shadow:0 8px 12px -2px rgba(0,0,0,.2)}
@@ -128,7 +128,7 @@ body.mode-quiz .ck,body.mode-loading .ck{display:none!important}
 /* ---- quiz (base = Health Quiz template, with a different style for each question) ---- */
 #quizapp{position:fixed;inset:0;z-index:300;background:#fff;flex-direction:column;font-family:'Open Sans',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--g900);line-height:1.4}
 .pg{flex:none;height:7px;background:var(--g200)}
-.pg i{display:block;height:7px;width:10%;background:var(--ac);border-radius:0 4px 4px 0;transition:width .45s cubic-bezier(.4,0,.2,1)}
+.pg i{display:block;height:7px;width:10%;background:var(--ac);border-radius:0 4px 4px 0;transition:width .3s cubic-bezier(.4,0,.2,1)}
 .qt{flex:none;text-align:center;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--ac-d);padding:12px 16px 0}
 #qscr,#lscr{flex:1;min-height:0;display:flex;flex-direction:column}
 #qscr{position:relative}
@@ -145,7 +145,7 @@ body.mode-quiz #lscr{display:none}
 @keyframes toast{0%{opacity:0;transform:translate(-50%,-50%) scale(.92)}20%{opacity:1;transform:translate(-50%,-50%) scale(1)}75%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%)}}
 .qb{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;width:100%;max-width:560px;margin:0 auto;padding:18px 24px 24px}
 .qb.has-bar{padding-bottom:104px}
-.qb.anim{animation:qfade .22s ease-out both}
+.qb.anim{animation:qfade .14s ease-out both}
 @keyframes qfade{from{opacity:0}to{opacity:1}}
 .q-hint{min-height:20px;font-size:13px;line-height:20px;color:var(--g400);text-align:center;margin:-4px 0 12px}
 .q-text{display:flex;align-items:center;justify-content:center;min-height:2.6em;font-size:clamp(21px,4.8vw,26px);font-weight:800;color:var(--g900);line-height:1.3;margin:0 0 12px;letter-spacing:-.02em;text-align:center}
@@ -190,16 +190,16 @@ body.mode-quiz #lscr{display:none}
 .opt.on{border-color:var(--ac);background:var(--ac-l);color:#5b4410}
 .opt{position:relative;overflow:hidden}
 .opt.flash{border-color:var(--ac);background:var(--ac);color:#2e2107;transition:all .1s}
-.opt.flash:after{content:"";position:absolute;top:8px;right:8px;width:24px;height:24px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a37a1d' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/16px no-repeat;box-shadow:0 2px 6px rgba(120,85,10,.3);animation:pop .32s cubic-bezier(.3,1.7,.5,1) both}
-.opt .rip,.qbtn .rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rip .5s ease-out forwards;pointer-events:none}
+.opt.flash:after{content:"";position:absolute;top:8px;right:8px;width:24px;height:24px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a37a1d' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/16px no-repeat;box-shadow:0 2px 6px rgba(120,85,10,.3);animation:pop .2s cubic-bezier(.3,1.7,.5,1) both}
+.opt .rip,.qbtn .rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rip .38s ease-out forwards;pointer-events:none}
 .opt:not(.flash) .rip{background:rgba(212,168,83,.28)}
 @keyframes rip{to{transform:scale(1);opacity:0}}
 @keyframes pop{0%{transform:scale(0)}100%{transform:scale(1)}}
-.chip.on .c2,.et.on .bd{animation:pop .3s cubic-bezier(.3,1.7,.5,1) both}
-.qb.anim .opt{animation:optIn .32s ease-out both}
-.qb.anim .opt:nth-child(2){animation-delay:.04s}.qb.anim .opt:nth-child(3){animation-delay:.08s}.qb.anim .opt:nth-child(4){animation-delay:.12s}
-.qb.anim .opt:nth-child(5){animation-delay:.16s}.qb.anim .opt:nth-child(6){animation-delay:.2s}.qb.anim .opt:nth-child(7){animation-delay:.24s}
-@keyframes optIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.chip.on .c2,.et.on .bd{animation:pop .2s cubic-bezier(.3,1.7,.5,1) both}
+.qb.anim .opt{animation:optIn .2s cubic-bezier(.2,.8,.2,1) both;will-change:transform,opacity}
+.qb.anim .opt:nth-child(2){animation-delay:.025s}.qb.anim .opt:nth-child(3){animation-delay:.05s}.qb.anim .opt:nth-child(4){animation-delay:.07s}
+.qb.anim .opt:nth-child(5){animation-delay:.09s}.qb.anim .opt:nth-child(6){animation-delay:.1s}.qb.anim .opt:nth-child(7){animation-delay:.11s}
+@keyframes optIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .pg i{position:relative;overflow:hidden}
 .qbtn{position:relative;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.qb.anim .opt,.opt.flash:after{animation:none}}
@@ -917,7 +917,7 @@ body.mode-quiz,body.mode-loading{overscroll-behavior:none}
       startQuiz();
       var qa = $('quizapp'); qa.classList.remove('qin'); void qa.offsetWidth; qa.classList.add('qin');
       setTimeout(function(){ qa.classList.remove('qin'); el.classList.remove('go'); if(rp.parentNode) rp.parentNode.removeChild(rp); going = false; }, 450);
-    }, 280);
+    }, 160);
   }); }
   window.addEventListener('popstate', function(e){
     var m = e.state && e.state.m;
@@ -966,7 +966,7 @@ body.mode-quiz,body.mode-loading{overscroll-behavior:none}
     qb.classList.toggle('has-bar', s.type==='multi');
     if(s.type==='multi'){
       showBar(true); cont.disabled = !(cur && cur.length);
-      cont.onclick = function(e){ if(busy||cont.disabled) return; busy = true; ripple(cont,e); try{ if(navigator.vibrate) navigator.vibrate(10); }catch(x){} toast(cheer()); setTimeout(function(){ busy = false; next(); }, 450); };
+      cont.onclick = function(e){ if(busy||cont.disabled) return; busy = true; ripple(cont,e); try{ if(navigator.vibrate) navigator.vibrate(10); }catch(x){} toast(cheer()); setTimeout(function(){ busy = false; next(); }, 200); };
     } else { showBar(false); }
     qb.classList.remove('anim'); void qb.offsetWidth; qb.classList.add('anim');
   }
@@ -989,7 +989,7 @@ body.mode-quiz,body.mode-loading{overscroll-behavior:none}
       A[s.id] = o.v;
       toast(cheer());
       try{ if(navigator.vibrate) navigator.vibrate(12); }catch(e){}
-      setTimeout(function(){ busy = false; next(); }, 480);
+      setTimeout(function(){ busy = false; next(); }, 270);
     } else {
       var arr = (A[s.id]||[]).slice();
       var has = arr.indexOf(o.v) > -1;
