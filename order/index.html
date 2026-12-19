@@ -343,16 +343,16 @@
     el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
-  // back arrow: return to the article the visitor came from (/ or /xfaceb/), keeping utm/gclid
+  // back arrow: return to the article the visitor came from (/, /xfaceb/ or /quiz/), keeping utm/gclid
   (function () {
     var a = document.getElementById('backLink');
     if (!a) return;
     var path = '/';
     try {
       var u = new URL(document.referrer);
-      if (u.origin === location.origin && (u.pathname === '/' || u.pathname === '/xfaceb/')) path = u.pathname;
+      if (u.origin === location.origin && (u.pathname === '/' || u.pathname === '/xfaceb/' || u.pathname === '/quiz/')) path = u.pathname;
     } catch (e) {}
-    a.href = path + location.search;
+    a.href = path + location.search + (path === '/quiz/' ? '#result' : '');   // quiz: reopen the visitor's own result
   })();
 
   var d = new Date();
