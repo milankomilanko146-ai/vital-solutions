@@ -37,13 +37,13 @@ mark.hl{background:#fff04d;color:inherit;padding:1px 3px;-webkit-box-decoration-
 @keyframes pulse{50%{box-shadow:0 6px 26px rgba(163,122,29,.55);transform:scale(1.015)}}
 .go:hover{background:var(--ac-h)}
 .gonote{text-align:center;font-size:14px;color:var(--mu);margin:0 0 10px}
-.src{margin:40px 0 0;border-top:2px solid #1a1a1a;padding-top:22px}
+.src{margin:30px 0 0;border-top:2px solid #1a1a1a;padding-top:22px}
 .src h2{font-size:14px;line-height:20px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;margin:0 0 14px;color:#000}
 .src ol{padding-left:22px;margin:0 0 14px;font-size:14px;line-height:22px;color:#444}
 .src li{margin-bottom:10px;word-break:break-word}
 .src a{color:inherit;text-decoration:none}
 .src .n{font-size:12.5px;line-height:19px;color:#666;margin:0}
-footer{max-width:700px;margin:0 auto;padding:22px 15px 50px;text-align:center;color:#555}
+footer{max-width:700px;margin:110px auto 0;padding:22px 15px 10px;border-top:1px solid #eee;text-align:center;color:#555}
 footer .dsc{font-size:12.5px;line-height:19px;color:#555;margin:0 auto 14px}
 footer a{color:#555;font-size:12.5px;margin:0 5px;text-decoration:none}
 
@@ -93,32 +93,37 @@ body.in-app #app{display:block}
 .oi{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:var(--ac-l);display:flex;align-items:center;justify-content:center;transition:background .25s,transform .3s cubic-bezier(.2,1.6,.4,1)}
 .oi svg{width:24px;height:24px;stroke:var(--ac-d);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s}
 .opt .tx{flex:1}
-.opt .ck{width:24px;height:24px;flex:0 0 24px;border-radius:50%;border:2px solid #d8d0bb;display:flex;align-items:center;justify-content:center;transition:all .2s}
-.opt.m .ck{border-radius:7px}
+.opt .okc{width:24px;height:24px;flex:0 0 24px;border-radius:50%;border:2px solid #d8d0bb;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.opt.m .okc{border-radius:7px}
 .opt.on{border-color:var(--ac);background:var(--ac-l)}
 .opt.on .oi{background:var(--ac);transform:scale(1.12) rotate(-6deg)}
 .opt.on .oi svg{stroke:#fff}
-.opt.on .ck{background:var(--ac);border-color:var(--ac);animation:pop .35s cubic-bezier(.2,1.8,.4,1)}
-.opt.on .ck:after{content:"";width:10px;height:6px;border:solid #fff;border-width:0 0 2.6px 2.6px;transform:rotate(-45deg) translate(1px,-1px)}
+.opt.on .okc{background:var(--ac);border-color:var(--ac);animation:pop .35s cubic-bezier(.2,1.8,.4,1)}
+.opt.on .okc:after{content:"";width:10px;height:6px;border:solid #fff;border-width:0 0 2.6px 2.6px;transform:rotate(-45deg) translate(1px,-1px)}
 .opt.flash{background:var(--ac);border-color:var(--ac);color:#fff}
 .opt.flash .oi{background:#fff}
 .opt.flash .oi svg{stroke:var(--ac-d)}
-.opt.flash .ck{background:#fff;border-color:#fff}
-.opt.flash .ck:after{border-color:var(--ac-d)}
+.opt.flash .okc{background:#fff;border-color:#fff}
+.opt.flash .okc:after{border-color:var(--ac-d)}
 .rip{position:absolute;border-radius:50%;background:rgba(212,168,83,.35);transform:scale(0);animation:rip .55s ease-out;pointer-events:none}
 @keyframes rip{to{transform:scale(4);opacity:0}}
 @keyframes pop{0%{transform:scale(.3)}100%{transform:scale(1)}}
 .opts.g2{grid-template-columns:1fr 1fr}
 .opts.g2 .opt{flex-direction:column;justify-content:center;text-align:center;padding:20px 8px;gap:4px}
-.opts.g2 .opt .ck{position:absolute;top:10px;right:10px;width:20px;height:20px;flex-basis:20px}
-.opts.g2 .opt .big{font-size:26px;font-weight:800;line-height:1}
+.opts.g2 .opt .okc{position:absolute;top:7px;right:7px;width:18px;height:18px;flex-basis:18px}
+.opts.g2 .opt{padding-top:24px}
+.opts.g2 .opt.wide{padding-top:14px}
+.opts.g2 .opt .tx{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}
+.opts.g2 .opt .big{font-size:26px;font-weight:800;line-height:1;white-space:nowrap}
+.opts.g2 .opt.wide{grid-column:1/-1;padding:14px 8px}
+.opts.g2 .opt.wide .big{font-size:20px}
 .opts.g2 .opt small{font-size:13px;font-weight:600;color:var(--mu)}
 .opts.g2 .opt.flash small{color:#fff}
 .opts.g3{grid-template-columns:1fr 1fr}
 .opts.g3 .opt{flex-direction:column;text-align:center;padding:16px 8px 14px;gap:8px;font-size:15.5px}
 .opts.g3 .opt .oi{width:52px;height:52px;flex-basis:52px;border-radius:50%}
 .opts.g3 .opt .oi svg{width:28px;height:28px}
-.opts.g3 .opt .ck{position:absolute;top:10px;right:10px;width:20px;height:20px;flex-basis:20px}
+.opts.g3 .opt .okc{position:absolute;top:10px;right:10px;width:20px;height:20px;flex-basis:20px}
 
 /* slider */
 .rng{padding:14px 4px 6px}
@@ -377,6 +382,21 @@ details.fq p{margin:8px 0 0;font-size:15.5px;color:#374151}
     <ul class="blist"><li>your skin type,</li><li>why your face looks older than you feel,</li><li>and what actually helps your type.</li></ul>
     <button class="go" type="button" id="start">Find Out My Skin Type &gt;&gt;&gt;</button>
     <p class="gonote">Free. Your personal result at the end.</p>
+  </main>
+<footer>
+  <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product Eternal Youth Multivitamin Face and Neck Cream. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. VitaDaily is an advertising brand and is not a health authority or a medical publisher. The photos on this page, except the product photo and the author photo, are stock images used as illustrations; they do not show customers of this product. Please read the product information and the ingredient list carefully before ordering (the seller&rsquo;s call center gives you all details on the phone). Eternal Youth is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains a vitamin A derivative (retinyl palmitate); do not use if allergic to any ingredient.</p>
+  <p class="dsc"><b>This page only collects order requests (name and phone number).</b> We are not the seller: we do not sell or ship the product and do not take payment. Price, shipping cost, delivery and return conditions are explained by the seller&rsquo;s call center before you confirm. Shipping, returns and complaints are handled fully by the seller. Contact: <a href="mailto:privacy@vital-solutions.center" style="margin:0">privacy@vital-solutions.center</a></p>
+  <nav>
+    <a href="/terms.html">Terms &amp; Conditions</a> |
+    <a href="/privacy.html">Privacy Policy</a> |
+    <a href="/shipping.html">Shipping</a> |
+    <a href="/returns.html">Returns</a> |
+    <a href="/contact.html">Contact</a>
+  </nav>
+  <p class="dsc" style="margin-top:10px">&copy; <span id="yr"></span> Vital Solutions &middot; VitaDaily &middot; Advertorial &middot; <a href="mailto:privacy@vital-solutions.center" style="margin:0">privacy@vital-solutions.center</a></p>
+</footer>
+
+  <div class="w" style="padding-bottom:40px">
 <section class="src" id="sources">
   <h2>Sources</h2>
   <ol>
@@ -404,20 +424,7 @@ details.fq p{margin:8px 0 0;font-size:15.5px;color:#374151}
   <p class="n">General background on skin ageing and cosmetic ingredients. These sources are not about Eternal Youth and do not evaluate it.</p>
 </section>
 
-  </main>
-<footer>
-  <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product Eternal Youth Multivitamin Face and Neck Cream. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. VitaDaily is an advertising brand and is not a health authority or a medical publisher. The photos on this page, except the product photo and the author photo, are stock images used as illustrations; they do not show customers of this product. Please read the product information and the ingredient list carefully before ordering (the seller&rsquo;s call center gives you all details on the phone). Eternal Youth is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains a vitamin A derivative (retinyl palmitate); do not use if allergic to any ingredient.</p>
-  <p class="dsc"><b>This page only collects order requests (name and phone number).</b> We are not the seller: we do not sell or ship the product and do not take payment. Price, shipping cost, delivery and return conditions are explained by the seller&rsquo;s call center before you confirm. Shipping, returns and complaints are handled fully by the seller. Contact: <a href="mailto:privacy@vital-solutions.center" style="margin:0">privacy@vital-solutions.center</a></p>
-  <nav>
-    <a href="/terms.html">Terms &amp; Conditions</a> |
-    <a href="/privacy.html">Privacy Policy</a> |
-    <a href="/shipping.html">Shipping</a> |
-    <a href="/returns.html">Returns</a> |
-    <a href="/contact.html">Contact</a>
-  </nav>
-  <p class="dsc" style="margin-top:10px">&copy; <span id="yr"></span> Vital Solutions &middot; VitaDaily &middot; Advertorial &middot; <a href="mailto:privacy@vital-solutions.center" style="margin:0">privacy@vital-solutions.center</a></p>
-</footer>
-
+  </div>
 </div>
 
 <!-- ======================= APP ======================= -->
@@ -480,9 +487,9 @@ function okPhone(v){ var n=normPhone(v); if(!n) return false; if(/^40/.test(n)&&
 /* ===== IMAGE SLOTS: change the Pexels id, or put your own image URL. The size on the page stays fixed. ===== */
 var IMG = {
   when:    ['5240243','Woman looking at her face in a bathroom mirror'],
-  water:   ['','Image: a glass of water'],
-  sleep:   ['','Image: woman sleeping in bed'],
-  sun:     ['','Image: woman outdoors in the sun with a hat'],
+  water:   ['33793906','Fresh aloe vera leaves'],
+  sleep:   ['6948180','Woman during her evening skincare routine'],
+  sun:     ['40545881','Woman outdoors in warm sunlight'],
   tried:   ['8101674','Skincare jars and bottles on a table'],
   half:    ['40545881','Woman smiling outdoors in warm light'],
   want:    ['3938891','Women laughing together at dinner'],
@@ -495,7 +502,9 @@ var IMG = {
   courier: ['13456097','Courier handing a package to a woman at her door']
 };
 function imgUrl(v){ return !v ? '' : /^https?:|^\//.test(v) ? v : 'https://images.pexels.com/photos/'+v+'/pexels-photo-'+v+'.jpeg?auto=compress&cs=tinysrgb&w=1000'; }
-function ph(key, ban){ var m=IMG[key]||['','Image']; var u=imgUrl(m[0]); return '<div class="ph'+(ban?' ban':'')+(u?'':' fail')+'">'+(u?'<img src="'+u+'" alt="'+m[1]+'" onerror="this.parentNode.classList.add(\'fail\');this.remove()">':'')+'<span>'+m[1]+'</span></div>'; }
+var FALLBACK = ['5240243','40545881','33793906','6948180','13456097'];   /* photos already used on the live site */
+var fbN = 0;
+function ph(key, ban){ var m=IMG[key]||['','Image']; var u=imgUrl(m[0]); var fb=imgUrl(FALLBACK[(fbN++)%FALLBACK.length]); return '<div class="ph'+(ban?' ban':'')+(u?'':' fail')+'">'+(u?'<img src="'+u+'" alt="'+m[1]+'" data-fb="'+fb+'" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=\'\';}else{this.parentNode.classList.add(\'fail\');this.remove();}">':'')+'<span>'+m[1]+'</span></div>'; }
 
 function $(id){ return document.getElementById(id); }
 function ev(n,p){ try{ if(window.gtag) gtag('event',n,p||{}); }catch(e){} }
@@ -623,7 +632,7 @@ function habitsBad(){
 /* ===== slides ===== */
 var S = [
  /* --- Your Skin --- */
- {ch:0,id:'age',type:'one',lay:'g2',q:'First, how old are you?',qh:'So we compare you with women your age.',o:[['35','<span class="big">35&ndash;44</span><small>years</small>'],['45','<span class="big">45&ndash;54</span><small>years</small>'],['55','<span class="big">55&ndash;64</span><small>years</small>'],['65','<span class="big">65+</span><small>years</small>']]},
+ {ch:0,id:'age',type:'one',lay:'g2',q:'First, how old are you?',qh:'So we compare you with women your age.',o:[['30','<span class="big">Under 35</span>',0,0,'wide'],['35','<span class="big">35&ndash;44</span><small>years</small>'],['45','<span class="big">45&ndash;54</span><small>years</small>'],['55','<span class="big">55&ndash;64</span><small>years</small>'],['65','<span class="big">65+</span><small>years</small>']]},
  {ch:0,id:'area',type:'multi',lay:'g3',q:'Where on your face do you see it most?',qh:'Tap all that apply.',o:[['eyes','Around the eyes','eye'],['forehead','Forehead','brow'],['mouth','Around the mouth','mouth'],['cheeks','Cheeks','cheek'],['jaw','Jawline','jaw'],['neck','Neck','neck']]},
  {ch:0,id:'see',type:'multi',q:'What do you notice most?',qh:'Select all that apply.',o:[['eyes','Lines around the eyes','lines'],['mouth','Lines around the mouth','mouth'],['folds','Folds from nose to mouth','folds'],['dry','Tight or dry skin','dry'],['dull','A tired, dull look','dull'],['firm','Skin that looks less firm','lift'],['rough','Rough skin, no glow','rough']]},
  {ch:0,id:'wash',type:'one',q:'How does your skin feel right after washing?',o:[['tight','Tight and dry','dry'],['normal','Comfortable, normal','face'],['oily','Oily','drop'],['mixed','Tight in places, oily in others','half']]},
@@ -692,9 +701,9 @@ function setBar(label, enabled, fn){
   if(label===null){ bar.hidden = true; return; }
   bar.hidden = false; cta.innerHTML = label; cta.disabled = !enabled; cta.onclick = fn;
 }
-function go(n, back){
+function go(n, back, replace){
   if(loadTimer){ clearInterval(loadTimer); loadTimer=null; }
-  if(!back){ hist.push(i); if(S[i].toast) toast(S[i].toast); }
+  if(!back){ if(!replace){ hist.push(i); try{ history.pushState({q:1},''); }catch(x){} } else { try{ history.replaceState({q:1},''); }catch(x){} } if(S[i].toast) toast(S[i].toast); }
   i = n; render(back); window.scrollTo(0,0);
 }
 function next(){ go(i+1); }
@@ -716,7 +725,7 @@ function render(back){
     h += '<div class="opts'+(s.lay?' '+s.lay:'')+'">';
     s.o.forEach(function(o){
       var on = multi ? (A[s.id]||[]).indexOf(o[0])>-1 : A[s.id]===o[0];
-      h += '<button type="button" class="opt'+(multi?' m':'')+(on?' on':'')+'" data-v="'+o[0]+'"'+(o[3]?' data-x="1"':'')+'>'+(o[2]?oi(o[2]):'')+'<span class="tx">'+o[1]+'</span><span class="ck"></span></button>';
+      h += '<button type="button" class="opt'+(multi?' m':'')+(o[4]?' '+o[4]:'')+(on?' on':'')+'" data-v="'+o[0]+'"'+(o[3]?' data-x="1"':'')+'>'+(o[2]?oi(o[2]):'')+'<span class="tx">'+o[1]+'</span><span class="okc"></span></button>';
     });
     h += '</div>';
     var box = show(h);
@@ -788,7 +797,7 @@ function render(back){
       var p=Math.min(1,(Date.now()-t0)/D);
       $('arc').setAttribute('stroke-dashoffset', 276.5*(1-p)); $('pct').textContent=Math.round(p*100)+'%';
       lis.forEach(function(li,k){ if(p>(k+1)/(lis.length+1) && !li.classList.contains('done')){ li.classList.add('done'); buzz(); } });
-      if(p>=1){ clearInterval(loadTimer); loadTimer=null; ev('quiz_complete',{type:topType()}); setTimeout(function(){ go(i+1); hist.pop(); },400); }
+      if(p>=1){ clearInterval(loadTimer); loadTimer=null; ev('quiz_complete',{type:topType()}); setTimeout(function(){ go(i+1,false,true); },400); }
     },60);
     return;
   }
@@ -942,9 +951,12 @@ function render(back){
   }
 }
 
-$('start').onclick = function(){ document.body.classList.add('in-app'); ev('quiz_start'); i=0; hist=[]; render(); window.scrollTo(0,0); };
-$('bk').onclick = function(){ if(!hist.length){ document.body.classList.remove('in-app'); bar.hidden=true; window.scrollTo(0,0); return; } var p=hist.pop(); while(S[p] && S[p].type==='load' && hist.length) p=hist.pop(); go(p,true); };
+$('start').onclick = function(){ try{ history.pushState({q:1},''); }catch(x){} document.body.classList.add('in-app'); ev('quiz_start'); i=0; hist=[]; render(); window.scrollTo(0,0); };
+function doBack(){ if(!hist.length){ document.body.classList.remove('in-app'); bar.hidden=true; window.scrollTo(0,0); return; } var p=hist.pop(); while(S[p] && S[p].type==='load' && hist.length) p=hist.pop(); go(p,true); }
+$('bk').onclick = function(){ history.back(); };
+window.addEventListener('popstate', function(){ if(document.body.classList.contains('in-app')) doBack(); });
 $('ordtop').onclick = function(e){ e.preventDefault(); go(S.length-1); };
+try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch(x){}
 })();
 </script>
 <div class="ck" id="ck" role="dialog" aria-label="Cookies">
