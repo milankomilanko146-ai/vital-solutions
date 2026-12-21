@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex, nofollow">
-<title>Find Your Skin Type</title>
+<title>After 35, Every Face Ages in One of 4 Ways</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <style>
@@ -43,7 +43,7 @@ mark.hl{background:#fff04d;color:inherit;padding:1px 3px;-webkit-box-decoration-
 .src li{margin-bottom:10px;word-break:break-word}
 .src a{color:inherit;text-decoration:none}
 .src .n{font-size:12.5px;line-height:19px;color:#666;margin:0}
-footer{max-width:700px;margin:110px auto 0;padding:22px 15px 10px;border-top:1px solid #eee;text-align:center;color:#555}
+footer{max-width:700px;margin:20px auto 0;padding:22px 15px 40px;border-top:1px solid #eee;text-align:center;color:#555}
 footer .dsc{font-size:12.5px;line-height:19px;color:#555;margin:0 auto 14px}
 footer a{color:#555;font-size:12.5px;margin:0 5px;text-decoration:none}
 
@@ -542,6 +542,12 @@ var SPENT = {u200:'less than 200 lei', '200':'200&ndash;500 lei', '500':'500&nda
 var WANT = {goodage:'a face that looks good for your age', younger:'a younger-looking face', rested:'rested, fresh skin', myself:'yourself again'};
 var BEL = {age:'You thought it was just age. But then every woman your age would look the same.', genes:'You thought it was your genes. Genes matter, but these gaps can be filled in any skin.', marketing:'You thought anti-aging is just marketing. Often it is: one ingredient, a big promise.', procedures:'You thought only procedures help. They are expensive, and they don&rsquo;t give skin its daily basics.', notfound:'You thought you just hadn&rsquo;t found the right one. You were right.'};
 
+var SKIP = {
+  W:[['drop','One-ingredient serums','They add water, but nothing helps your skin keep it.'],['bolt','Strong retinol on its own','It can leave thirsty skin even drier.'],['x','Harsh foaming cleansers','They strip the little moisture that&rsquo;s left.']],
+  P:[['moon','Night cream only','Daily wear happens during the day.'],['spark','One trendy vitamin','Tired skin needs more than one.'],['face','A heavy mask once a week','A weekly fix can&rsquo;t keep up with daily wear.']],
+  F:[['pill','Collagen drinks on their own','They go to your whole body, not your face.'],['neck','Face-only creams','Your neck needs the same care.'],['lift','Quick &ldquo;lifting&rdquo; gels','The effect is gone by the evening.']],
+  R:[['rough','Harsh scrubs','They make the surface rougher.'],['drop','Heavy oils','They sit on the surface and dull it.'],['spark','Glow primers','They hide it. They don&rsquo;t change it.']]
+};
 function scores(){
   var s={W:0,P:0,F:0,R:0};
   function add(o){ for(var k in o) s[k]+=o[k]; }
@@ -608,11 +614,13 @@ var S = [
  {ch:3,type:'needs',btn:'How do I find that?',toast:'Your Result: done'},
  /* --- Your Plan --- */
  {ch:4,id:'label',type:'multi',img:'label',q:'Check your current cream. What does its label have?',qh:'Tap what you see, or &ldquo;I don&rsquo;t know&rdquo;.',o:[['W','Water helpers: aloe, panthenol','drop'],['P','Vitamins: E or A','shield'],['F','Minerals: zinc or copper','lift'],['R','Plant extracts: iris, witch hazel','leaf'],['dk','I don&rsquo;t know','q',1]]},
- {ch:4,type:'labres',btn:'So where do I find all four?'},
- {ch:4,type:'story',btn:'Show me'},
+ {ch:4,type:'labres',btn:'What should I stop buying?'},
+ {ch:4,type:'skip',btn:'What should my cream have?'},
+ {ch:4,type:'must',btn:'Is there one with all four?'},
  {ch:4,type:'tease',btn:'Reveal My Match'},
  {ch:4,type:'product',btn:'What&rsquo;s inside?'},
- {ch:4,type:'inside',btn:'How do I use it?'},
+ {ch:4,type:'inside',btn:'How is it different?'},
+ {ch:4,type:'compare',btn:'How do I use it?'},
  {ch:4,type:'routine',btn:'What can I expect?'},
  {ch:4,type:'timeline',btn:'Imagine it'},
  {ch:4,type:'imagine',btn:'How do I get it?'},
@@ -652,8 +660,9 @@ function ripple(el,e){ var r=el.getBoundingClientRect(), d=Math.max(r.width,r.he
 function buzz(){ try{ if(navigator.vibrate) navigator.vibrate(10); }catch(e){} }
 function show(h, btn, fn){ var box=document.createElement('div'); box.className='sl'+(render.back?' back':''); box.innerHTML=h; stage.innerHTML=''; stage.appendChild(box); if(btn) setBar(btn+' &rarr;', true, fn||next); return box; }
 
+function save(){ try{ sessionStorage.setItem('ey_qd', JSON.stringify({A:A,i:i,hist:hist,inApp:document.body.classList.contains('in-app')})); }catch(x){} }
 function render(back){
-  render.back = back;
+  render.back = back; save();
   var s = S[i], h = '';
   progress();
   ev('slide_view',{slide:i+1, type:s.type, id:s.id||''});
@@ -806,6 +815,24 @@ function render(back){
     show(h, s.btn); return;
   }
 
+  if(s.type==='skip'){
+    h += '<p class="eb">Save your money</p><h2 class="ti">What to stop buying for '+TT.n+'</h2><div class="rows">'+SKIP[top].map(function(r){ return '<div class="row bad">'+oi(r[0])+'<div><b>'+r[1]+'</b><span>'+r[2]+'</span></div></div>'; }).join('')+'</div><div class="ln">'+ps(['None of these are bad products.','They&rsquo;re just made for a different face than yours.'])+'</div>';
+    show(h, s.btn); return;
+  }
+
+  if(s.type==='must'){
+    var order=[top].concat(['W','P','F','R'].filter(function(k){ return k!==top; }));
+    h += '<p class="eb">Your checklist</p><h2 class="ti">Your cream must have all 4</h2><div class="rows">'+order.map(function(k,j){ return '<div class="row'+(j===0?' good':'')+'">'+oi(F[k].ic)+'<div><b>'+(j===0?'Most important: ':'')+F[k].n+'</b><span>'+F[k].lay+'. Look for: '+F[k].ing+'.</span></div></div>'; }).join('')+'</div><div class="ln">'+ps(['Use this list in any shop, with any brand.','Most creams tick one or two boxes. We looked for one that ticks <b>all four</b>.'])+'</div>';
+    show(h, s.btn); return;
+  }
+
+  if(s.type==='compare'){
+    var tr2=tried().slice(0,3);
+    var rowsC=(tr2.length?tr2.map(function(v){ return '<div class="tr"><div><b>'+TRN[v][0]+'</b><span>What you tried</span></div><div class="seg"><i class="on"></i><i></i><i></i><i></i><em>1 of 4</em></div></div>'; }).join(''):'<div class="tr"><div><b>A typical cream</b><span>Supermarket or pharmacy</span></div><div class="seg"><i class="on"></i><i class="on"></i><i></i><i></i><em>2 of 4</em></div></div>');
+    h += '<p class="eb">Side by side</p><h2 class="ti">Why this one is different</h2><div class="trs">'+rowsC+'<div class="tr me"><div><b>Eternal Youth</b><span>Your match</span></div><div class="seg"><i></i><i></i><i></i><i></i><em>4 of 4</em></div></div></div><div class="ln">'+ps(['It&rsquo;s not stronger. It&rsquo;s <b>complete</b>.','Everything your skin type needs, in one tube, every day.'])+'</div>';
+    show(h, s.btn); return;
+  }
+
   if(s.type==='story'){
     h += '<p class="eb">The search</p><h2 class="ti">I turned every jar around.</h2>'+ph('label')+'<div class="ln">'+ps(['Water helpers here. One vitamin there. A trendy extract somewhere else.','Never all four in one tube.','I wanted something built like a <b>multivitamin</b>: a full set, so nothing is missing.','For face <b>and</b> neck. Simple to use.','It took a while. Then I found one.'])+'</div>';
     show(h, s.btn); return;
@@ -891,9 +918,12 @@ function render(back){
   }
 }
 
-if(MODE==='quiz'){ document.body.classList.add('in-app'); ev('quiz_start'); render(); }
-else $('start').onclick = function(){ try{ history.pushState({q:1},''); }catch(x){} document.body.classList.add('in-app'); ev('quiz_start'); i=0; hist=[]; render(); window.scrollTo(0,0); };
-function doBack(){ if(!hist.length && MODE==='quiz'){ location.href = INTRO_URL + location.search; return; } if(!hist.length){ document.body.classList.remove('in-app'); bar.hidden=true; window.scrollTo(0,0); return; } var p=hist.pop(); while(S[p] && S[p].type==='load' && hist.length) p=hist.pop(); go(p,true); }
+var SAVED=null; try{ SAVED=JSON.parse(sessionStorage.getItem('ey_qd')||'null'); }catch(x){}
+function restore(){ if(SAVED && S[SAVED.i]){ A=SAVED.A||{}; hist=SAVED.hist||[]; i=SAVED.i; if(S[i].type==='load') i=Math.max(0,i-1); return true; } return false; }
+if(MODE==='quiz'){ document.body.classList.add('in-app'); if(!restore()) ev('quiz_start'); render(); }
+else if(SAVED && SAVED.inApp && restore()){ document.body.classList.add('in-app'); render(); }
+if($('start')) $('start').onclick = function(){ A={}; try{ history.pushState({q:1},''); }catch(x){} document.body.classList.add('in-app'); ev('quiz_start'); i=0; hist=[]; render(); window.scrollTo(0,0); };
+function doBack(){ if(!hist.length && MODE!=='quiz'){ try{ sessionStorage.removeItem('ey_qd'); }catch(x){} } if(!hist.length && MODE==='quiz'){ location.href = INTRO_URL + location.search; return; } if(!hist.length){ document.body.classList.remove('in-app'); bar.hidden=true; window.scrollTo(0,0); return; } var p=hist.pop(); while(S[p] && S[p].type==='load' && hist.length) p=hist.pop(); go(p,true); }
 $('bk').onclick = function(){ if(MODE==='quiz' && !hist.length){ location.href = INTRO_URL + location.search; return; } history.back(); };
 window.addEventListener('popstate', function(){ if(document.body.classList.contains('in-app')) doBack(); });
 $('ordtop').onclick = function(e){ e.preventDefault(); go(S.length-1); };
