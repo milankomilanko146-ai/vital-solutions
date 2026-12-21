@@ -24,14 +24,14 @@ button{font-family:inherit}
 
 /* ================= INTRO (white page) ================= */
 #intro{background:#fff}
-.lbl{font-size:12px;color:var(--mu);text-align:center;margin:0;padding:14px 0 16px}
+.lbl{font-size:12px;color:var(--mu);text-align:center;margin:0;padding:14px 0 28px}
 #intro h1{font-family:Arial,Helvetica,sans-serif;font-size:36px;line-height:1.2;font-weight:700;color:#000;text-align:center;margin:6px 0 14px}
-#intro .sub{font-size:19px;line-height:1.55;font-style:italic;color:#1f2937;text-align:center;margin:0 0 20px}
+#intro .sub{font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:1.65;font-style:italic;font-weight:400;color:#000;text-align:center;margin:0 0 20px}
 .rd{color:#c8102e}
-#intro .sub .rd{font-weight:700}
+#intro .sub .rd{color:#e60000;font-weight:800}
 mark.hl{background:#fff04d;color:inherit;padding:1px 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.herobox{width:100%;aspect-ratio:3/2;border-radius:10px;overflow:hidden;background:var(--bg)}
-.herobox img{display:block;width:100%;height:100%;object-fit:cover}
+.herobox{width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--bg)}
+.herobox img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 .byline{display:flex;align-items:center;gap:11px;margin:16px 0 22px;font-size:15px;line-height:1.35;color:#555}
 .byline img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 46px}
 .byline b{font-weight:700;color:#222}
@@ -42,7 +42,7 @@ mark.hl{background:#fff04d;color:inherit;padding:1px 3px;-webkit-box-decoration-
 #intro .go{display:flex;align-items:center;justify-content:center;width:100%;max-width:440px;margin:28px auto;min-height:60px;padding:14px 18px;background:#FFE400;color:#000;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:700;line-height:1.25;text-align:center;border:1px solid #d6c200;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.15);cursor:pointer}
 @keyframes pulse{50%{box-shadow:0 6px 26px rgba(163,122,29,.55);transform:scale(1.015)}}
 #intro .go:hover{background:#f5d800}
-@media (max-width:600px){#intro .go{font-size:18px;margin:24px auto}#intro h1{font-size:30px}}
+@media (max-width:600px){#intro .go{font-size:18px;margin:24px auto}#intro h1{font-size:30px}#intro .sub{font-size:20px}}
 @media (max-width:350px){#intro h1{font-size:26px}}
 .gonote{text-align:center;font-size:14px;color:var(--mu);margin:0 0 10px}
 .src{margin:30px 0 0;border-top:2px solid #1a1a1a;padding-top:22px}
@@ -342,7 +342,6 @@ details.fq p{margin:8px 0 0;font-size:15.5px;color:#374151}
 .sent h2{margin:0 0 10px}
 .sent .call{font-size:17px;line-height:1.45;font-weight:700;margin:10px 0 0;padding:14px;border-radius:10px;background:var(--ac-l);border:2px solid var(--ac);color:#000}
 @media (min-width:768px){
-  #intro .sub{font-size:21px}
   .q{font-size:30px}
   .ti{font-size:34px}
   .ph.ban{height:200px}
