@@ -450,7 +450,6 @@ details.fq p{margin:8px 0 0;font-size:15.5px;color:#374151}
   var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
   document.getElementById('start').onclick=function(){
     try{ if(window.gtag) gtag('event','intro_click'); }catch(e){}
-    try{ sessionStorage.removeItem('ey_qd'); }catch(e){}
     location.href='/quiz/'+location.search;
   };
 })();
