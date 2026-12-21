@@ -189,6 +189,15 @@ input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;bac
 .chk li.done i{background:var(--ac);border-color:var(--ac);animation:pop .35s cubic-bezier(.2,1.8,.4,1)}
 .chk li.done i:after{content:"";width:9px;height:5px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-1px)}
 
+.scan{font-size:16px;color:var(--mu);margin:-6px 0 14px;min-height:24px}
+.scan b{color:var(--ink)}
+.scan.found{color:var(--ac-d);font-size:18px;animation:pop .45s cubic-bezier(.2,1.8,.4,1)}
+.scan.found b{color:var(--ac-d)}
+.ring.done{animation:ringpop .7s cubic-bezier(.2,1.6,.4,1)}
+.ring.done span{color:var(--ac-d)}
+@keyframes ringpop{40%{transform:scale(1.08);filter:drop-shadow(0 0 14px rgba(212,168,83,.7))}}
+.load .ring{filter:drop-shadow(0 0 0 rgba(212,168,83,0));animation:breathe 1.6s ease-in-out infinite}
+@keyframes breathe{50%{filter:drop-shadow(0 0 10px rgba(212,168,83,.45))}}
 /* result */
 .rev{text-align:center}
 .tic{width:100px;height:100px;margin:0 auto 8px;border-radius:50%;background:var(--ac-l);display:flex;align-items:center;justify-content:center;animation:pop .6s cubic-bezier(.2,1.6,.4,1);box-shadow:0 0 0 10px rgba(212,168,83,.12)}

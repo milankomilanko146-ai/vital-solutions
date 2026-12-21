@@ -189,6 +189,15 @@ input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;bac
 .chk li.done i{background:var(--ac);border-color:var(--ac);animation:pop .35s cubic-bezier(.2,1.8,.4,1)}
 .chk li.done i:after{content:"";width:9px;height:5px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-1px)}
 
+.scan{font-size:16px;color:var(--mu);margin:-6px 0 14px;min-height:24px}
+.scan b{color:var(--ink)}
+.scan.found{color:var(--ac-d);font-size:18px;animation:pop .45s cubic-bezier(.2,1.8,.4,1)}
+.scan.found b{color:var(--ac-d)}
+.ring.done{animation:ringpop .7s cubic-bezier(.2,1.6,.4,1)}
+.ring.done span{color:var(--ac-d)}
+@keyframes ringpop{40%{transform:scale(1.08);filter:drop-shadow(0 0 14px rgba(212,168,83,.7))}}
+.load .ring{filter:drop-shadow(0 0 0 rgba(212,168,83,0));animation:breathe 1.6s ease-in-out infinite}
+@keyframes breathe{50%{filter:drop-shadow(0 0 10px rgba(212,168,83,.45))}}
 /* result */
 .rev{text-align:center}
 .tic{width:100px;height:100px;margin:0 auto 8px;border-radius:50%;background:var(--ac-l);display:flex;align-items:center;justify-content:center;animation:pop .6s cubic-bezier(.2,1.6,.4,1);box-shadow:0 0 0 10px rgba(212,168,83,.12)}
@@ -741,16 +750,21 @@ function render(back){
   }
 
   if(s.type==='load'){
-    var L=['Reading your answers','Checking the signs on your face','Weighing your habits','Comparing with what you tried','Finding your skin type'];
-    h += '<div class="load"><div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="#f1ece0" stroke-width="8"/><circle id="arc" cx="50" cy="50" r="44" fill="none" stroke="#d4a853" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="276.5"/></svg><span id="pct">0%</span></div><h2 class="ti" style="font-size:24px">Analysing your skin&hellip;</h2><ul class="chk">'+L.map(function(x){ return '<li><i></i>'+x+'</li>'; }).join('')+'</ul></div>';
+    var L=['Reading your '+S.slice(0,i).filter(function(x){ return x.id; }).length+' answers','Checking the signs on your face','Weighing your habits','Comparing with what you tried','Testing all 4 skin types','Finding your best match'];
+    var TN=['Thirsty Skin','Tired Skin','Less Firm Skin','Flat Skin'];
+    h += '<div class="load"><div class="ring" id="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="#f1ece0" stroke-width="8"/><circle id="arc" cx="50" cy="50" r="44" fill="none" stroke="#d4a853" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="276.5"/></svg><span id="pct">0%</span></div><h2 class="ti" style="font-size:24px" id="ltit">Analysing your skin&hellip;</h2><p class="scan" id="scan">&nbsp;</p><ul class="chk">'+L.map(function(x){ return '<li><i></i>'+x+'</li>'; }).join('')+'</ul></div>';
     var lb=show(h); setBar(null);
-    var t0=Date.now(), D=7000, lis=lb.querySelectorAll('.chk li');
+    var t0=Date.now(), D=11000, lis=lb.querySelectorAll('.chk li'), lastScan=0, k2=0;
     loadTimer = setInterval(function(){
-      var p=Math.min(1,(Date.now()-t0)/D);
-      $('arc').setAttribute('stroke-dashoffset', 276.5*(1-p)); $('pct').textContent=Math.round(p*100)+'%';
-      lis.forEach(function(li,k){ if(p>(k+1)/(lis.length+1) && !li.classList.contains('done')){ li.classList.add('done'); buzz(); } });
-      if(p>=1){ clearInterval(loadTimer); loadTimer=null; ev('quiz_complete',{type:topType()}); setTimeout(function(){ go(i+1,false,true); },400); }
-    },60);
+      var el=Date.now()-t0, p=Math.min(1,el/D);
+      var e=p<.5 ? 2*p*p : 1-Math.pow(-2*p+2,2)/2;            /* slow start, fast middle, slow end */
+      if(p>.86 && p<.97) e=Math.min(e,.94);                   /* hold near the end for tension */
+      $('arc').setAttribute('stroke-dashoffset', 276.5*(1-e)); $('pct').textContent=Math.round(e*100)+'%';
+      lis.forEach(function(li,k){ if(p>(k+1)/(lis.length+1.4) && !li.classList.contains('done')){ li.classList.add('done'); buzz(); } });
+      if(p>.55 && p<.93 && el-lastScan>(p>.8?380:200)){ lastScan=el; $('scan').innerHTML='Checking: <b>'+TN[(k2++)%4]+'</b>'; }
+      if(p>=.93 && !lb.dataset.found){ lb.dataset.found=1; $('scan').innerHTML='<b>Match found</b>'; $('scan').classList.add('found'); $('ltit').innerHTML='Your result is ready'; $('ring').classList.add('done'); buzz(); }
+      if(p>=1){ clearInterval(loadTimer); loadTimer=null; $('pct').textContent='100%'; ev('quiz_complete',{type:topType()}); setTimeout(function(){ go(i+1,false,true); },700); }
+    },50);
     return;
   }
 
