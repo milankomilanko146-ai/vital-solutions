@@ -645,6 +645,23 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
   .nx-toc a:hover{color:#467ee5}
   .nx-toc a.on{color:#467ee5;border-left-color:#467ee5}
 }
+/* computer: "Related reading" box on the right (real articles, open in new tab) */
+@media (min-width:1100px){
+  .nx-box{padding:18px 18px 8px}
+  .nx-rel{list-style:none;margin:0;padding:0}
+  .nx-rel li{margin:0;padding:12px 0;border-top:1px solid #eee}
+  .nx-rel li:first-child{border-top:0;padding-top:4px}
+  .nx-rel a{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:#1a1a1a}
+  .nx-rel img{width:92px;height:70px;object-fit:cover;border-radius:4px;flex:0 0 92px;background:#f1f1f1}
+  .nx-rel span{display:block}
+  .nx-rel b{display:block;font:600 14.5px/1.35 'Open Sans',Arial,sans-serif;color:#1a1a1a}
+  .nx-rel i{display:block;font:400 12.5px/1.3 'Open Sans',Arial,sans-serif;color:#888;font-style:normal;margin-top:4px}
+  .nx-rel a:hover b{color:#467ee5}
+  /* cookies on computer: small card bottom-left instead of a full-width bar */
+  .ck{left:24px;right:auto;bottom:24px;width:380px;border:1px solid #dadada;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.16);padding:16px 18px}
+  .ck .in{max-width:none}
+  .ck .b{width:100%;justify-content:space-between}
+}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
@@ -840,7 +857,7 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
     </div>
     <dialog id="dlg-thanks"><h2>Thank you!</h2><p>Your request has been received.</p><p class="call">Please keep your phone nearby. The call center will call you shortly to confirm your order. Please answer calls from unknown numbers.</p><p>Payment is cash on delivery. You pay when your parcel arrives.</p><button type="button" data-close>Back to page</button></dialog>
 </main>
-</div><aside class="nx-side" aria-label="In this article"><div class="nx-sticky"><div class="nx-box"><p class="nx-h">In this article</p><ul class="nx-toc"><li><a href="#sec1">Everything I Tried</a></li><li><a href="#sec2">The Question That Changed Everything</a></li><li><a href="#sec3">What I Found Out</a></li><li><a href="#sec4">Why Your Cream Stopped Working</a></li><li><a href="#sec5">Why My Cousin Looked Younger</a></li><li><a href="#sec6">What to Look For</a></li><li><a href="#sec7">The Cream I Use Now</a></li><li><a href="#sec8">How I Use It</a></li><li><a href="#sec9">What to Expect</a></li><li><a href="#sec10">How to Get It</a></li></ul></div></div></aside></div>
+</div><aside class="nx-side" aria-label="Related reading"><div class="nx-box"><p class="nx-h">Related reading</p><ul class="nx-rel"><li><a href="https://www.health.harvard.edu/staying-healthy/skin-care-for-aging-skin-minimizing-age-spots-wrinkles-and-undereye-bags" target="_blank" rel="noopener noreferrer"><img src="https://images.pexels.com/photos/10222453/pexels-photo-10222453.jpeg?auto=compress&cs=tinysrgb&w=240" alt="" loading="lazy" width="92" height="70"><span><b>Skin care for aging skin: minimizing age spots, wrinkles and undereye bags</b><i>Harvard Health</i></span></a></li><li><a href="https://www.health.harvard.edu/staying-healthy/about-face" target="_blank" rel="noopener noreferrer"><img src="https://images.pexels.com/photos/6925542/pexels-photo-6925542.jpeg?auto=compress&cs=tinysrgb&w=240" alt="" loading="lazy" width="92" height="70"><span><b>About face: this daily routine can help your aging skin stay healthy</b><i>Harvard Health</i></span></a></li><li><a href="https://www.aad.org/public/skin-hair-nails/anti-aging-skin-care/selecting-anti-aging-products" target="_blank" rel="noopener noreferrer"><img src="https://images.pexels.com/photos/9774854/pexels-photo-9774854.jpeg?auto=compress&cs=tinysrgb&w=240" alt="" loading="lazy" width="92" height="70"><span><b>How to select anti-aging skin care products</b><i>American Academy of Dermatology</i></span></a></li><li><a href="https://www.health.harvard.edu/staying-healthy/8-tips-to-protect-and-preserve-aging-skin" target="_blank" rel="noopener noreferrer"><img src="https://images.pexels.com/photos/6635915/pexels-photo-6635915.jpeg?auto=compress&cs=tinysrgb&w=240" alt="" loading="lazy" width="92" height="70"><span><b>8 tips to protect and preserve aging skin</b><i>Harvard Health</i></span></a></li></ul></div></aside></div>
 
   <div class="band">
   <div class="w">
@@ -964,6 +981,9 @@ f.addEventListener('submit',function(e){
     links.forEach(function(a,i){ a.classList.toggle('on',i===cur); }); }
   window.addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(upd);} },{passive:true}); upd();
 })();
+
+/* related reading: hide a thumbnail if it fails to load */
+[].forEach.call(document.querySelectorAll('.nx-rel img'),function(im){ im.addEventListener('error',function(){ im.style.visibility='hidden'; }); if(im.complete && !im.naturalWidth && im.currentSrc) im.style.visibility='hidden'; });
 
 </script>
 <div class="ck" id="ck" role="dialog" aria-label="Cookies">
