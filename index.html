@@ -750,6 +750,17 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
   .nx-sec3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   .nx-sec3 span{display:flex;align-items:center;justify-content:center;height:62px;background:#fff;border:1px solid #e4e4e4;border-radius:6px;font:600 12.5px/1 'Open Sans',Arial,sans-serif;color:#666;cursor:default}
 }
+/* breadcrumb also on mobile: very small, takes almost no space */
+@media (max-width:767px){
+  #intro .topband .ax-strip{margin-bottom:8px!important}
+  #intro .fx-bc{display:block;font:400 11px/13px 'Open Sans',Arial,sans-serif;color:#a5a5a5;margin:0 0 6px;letter-spacing:.1px}
+}
+/* computer: calmer line spacing for headline and subheadline */
+@media (min-width:768px){
+  #intro h1{font-size:32px!important;line-height:1.25!important}
+  #intro .sub,#intro .sub mark{font-size:21px!important;line-height:1.6!important}
+  #intro .sub{margin-bottom:22px!important}
+}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
