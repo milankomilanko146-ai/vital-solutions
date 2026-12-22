@@ -1149,7 +1149,7 @@ function ev(n,p){ try{ if(window.gtag) gtag('event',n,p||{}); }catch(e){} }
 function vib(n){ try{ if(navigator.vibrate) navigator.vibrate(n||10); }catch(e){} }
 var $=function(q){ return document.querySelector(q); };
 /* date + year */
-var d=new Date(); d.setDate(d.getDate()-2); var p=document.getElementById('pubDate'); if(p) p.textContent=d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+var d=new Date(); d.setDate(d.getDate()-3); var p=document.getElementById('pubDate'); if(p) p.textContent=d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
 /* quick check: which one sounds like you */
 var TY={W:['Thirsty Skin','Your skin loses water faster than it can keep it. So it tightens, and every small line looks deeper.','Its #1 need: <b>water</b>.'],
