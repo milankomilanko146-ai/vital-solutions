@@ -533,6 +533,9 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 /* computer: narrower text column, easier to read (about 65 characters per line) */
 @media (min-width:601px){#intro .w{max-width:556px}}
 #intro h1 .h1r{color:#ff0000}
+/* "See product description": the box lights up for a moment (it does not open) */
+#intro .pinfo.flash{animation:pflash 1.7s ease}
+@keyframes pflash{0%,100%{box-shadow:0 0 0 0 rgba(255,228,0,0);border-color:#cfcfcf;background:#fff}20%,70%{box-shadow:0 0 0 4px #ffe400;border-color:#d6c200;background:#fffbe0}}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
@@ -813,7 +816,12 @@ var f=$('#order'), er=$('#err'), btn=$('#submitBtn'), DEF=er.textContent, BTN=bt
 function showErr(m){ er.textContent=m; er.hidden=false; }
 function done(nm){ var dl=$('#dlg-thanks'); try{ dl.showModal(); }catch(x){ dl.setAttribute('open',''); } try{ f.reset(); }catch(x){} btn.disabled=false; btn.textContent=BTN; ev('lead_done'); }
 var dl=$('#dlg-thanks'); dl.querySelector('[data-close]').onclick=function(){ dl.close(); }; dl.addEventListener('click',function(e){ if(e.target===dl) dl.close(); });
-var pl=$('.pi-link'); if(pl) pl.onclick=function(e){ e.preventDefault(); var d=$('#pinfo'); d.open=true; d.scrollIntoView({behavior:'smooth',block:'start'}); };
+var pl=$('.pi-link'); if(pl) pl.onclick=function(e){
+  e.preventDefault(); var d=$('#pinfo'), r=d.getBoundingClientRect(), vh=window.innerHeight, wait=0;
+  if(r.bottom>vh-16){ window.scrollBy({top:r.bottom-vh+40,behavior:'smooth'}); wait=450; }   /* move down just enough to show the box */
+  else if(r.top<0){ window.scrollBy({top:r.top-80,behavior:'smooth'}); wait=450; }
+  setTimeout(function(){ d.classList.remove('flash'); void d.offsetWidth; d.classList.add('flash'); },wait);
+};
 f.addEventListener('submit',function(e){
   e.preventDefault(); er.hidden=true;
   var hp=f.elements.website.value, nm=f.elements.name.value.trim(), phn=f.elements.phone.value.trim();
