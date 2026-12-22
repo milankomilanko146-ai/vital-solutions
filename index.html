@@ -582,6 +582,10 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
   #intro h1 .h1r{display:inline}
   #intro .sub{font-size:20px;line-height:1.65;text-align:left;max-width:none;margin:0 0 24px}
 }
+/* computer: article text lines as before (shorter lines, ~600px), headline and photos keep the wider column */
+@media (min-width:768px){
+  #intro main.art p,#intro main.art li,#intro main.art h2.ah,#intro main.art ul,#intro main.art ol{max-width:600px}
+}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
