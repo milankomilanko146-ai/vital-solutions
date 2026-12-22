@@ -598,6 +598,16 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
   #intro main.art ul.blist{margin-bottom:24px}
   #intro main.art h2.ah{font-size:30px;margin:44px 0 18px}
 }
+/* final: computer = middle option (18px, 21px gaps); mobile gaps a bit smaller */
+#intro main.art p{margin:0 0 20px}
+#intro main.art ul.blist{margin-bottom:20px}
+@media (min-width:768px){
+  #intro main.art p,#intro main.art li{font-size:18px;line-height:1.6}
+  #intro main.art p{margin:0 0 21px}
+  #intro main.art ul.blist{margin-bottom:21px}
+}
+/* computer: article text 18px, 21px between paragraphs (middle option) */
+@media (min-width:768px){#intro main.art p,#intro main.art li{font-size:18px;line-height:1.6}#intro main.art p{margin:0 0 21px}#intro main.art ul.blist{margin-bottom:21px}}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
