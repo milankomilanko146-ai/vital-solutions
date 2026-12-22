@@ -586,6 +586,18 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 @media (min-width:768px){ #intro main.art p{margin:0 0 27px} #intro main.art ul.blist{margin-bottom:27px} }
 /* computer: page a bit narrower */
 @media (min-width:768px){ #intro{max-width:800px} #intro .w{max-width:720px} }
+/* article text tuned for reading (mobile + computer); subheadings a bit bigger and a bit heavier */
+#intro main.art p,#intro main.art li{font-size:18px;line-height:1.6}
+#intro main.art p{margin:0 0 22px}
+#intro main.art ul.blist{margin-bottom:22px}
+#intro main.art h2.ah{font-size:26px;line-height:1.25;font-weight:700;-webkit-text-stroke:.45px currentColor;margin:40px 0 16px}
+@media (max-width:350px){#intro main.art h2.ah{font-size:24px}}
+@media (min-width:768px){
+  #intro main.art p,#intro main.art li{font-size:19px;line-height:1.6}
+  #intro main.art p{margin:0 0 24px}
+  #intro main.art ul.blist{margin-bottom:24px}
+  #intro main.art h2.ah{font-size:30px;margin:44px 0 18px}
+}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
