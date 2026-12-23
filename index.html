@@ -914,6 +914,22 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 /* old light yellow again; clearer bold/thin contrast in headline */
 #intro .sub mark.hl{background:#fff176!important}
 #intro h1 .h1t{font-weight:400!important;color:#555!important;font-size:.9em!important}
+
+/* header: one dark-grey bar, Trending left, VitaDaily + Advertorial right, slightly smaller */
+.nx-top{background:#333!important}
+#intro .nx-top .ax-strip{width:100%!important;justify-content:space-between!important}
+#intro .nx-top .ax-strip > span:last-child{display:flex!important}
+#intro .nx-top .ax-tr{flex:1!important;gap:9px!important}
+#intro .nx-top .ax-flag{width:24px!important;height:16px!important}
+#intro .nx-top .tr-n{font:700 17px/19px Arial,Helvetica,sans-serif!important;color:#fff!important}
+#intro .nx-top .tr-r{flex-direction:column;align-items:flex-end;justify-content:center;font-family:Arial,Helvetica,sans-serif;text-align:right}
+#intro .nx-top .tr-r b{font:700 13px/15px Arial,Helvetica,sans-serif;color:#fff;letter-spacing:.3px}
+#intro .nx-top .tr-r i{font:400 13px/15px Arial,Helvetica,sans-serif;color:#d8d8d8;font-style:normal;letter-spacing:.3px;margin-top:1px}
+#intro .nx-top .nx-in{height:46px!important}
+@media(min-width:768px){
+#intro .nx-top .tr-r{flex-direction:row;align-items:center;gap:10px}
+#intro .nx-top .tr-r i{margin:0;border:1px solid rgba(255,255,255,.6);border-radius:3px;padding:1px 7px;color:#fff}
+#intro .nx-top .nx-in{height:42px!important}}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
@@ -947,7 +963,7 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 <!-- ======================= INTRO ======================= -->
 
 <div id="intro">
-  <div class="nx-top"><div class="nx-adv">Advertorial</div><div class="nx-in"><p class="lbl ax-strip nx-strip"><span class="ax-tr"><svg class="ax-flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#002B7F"/><rect x="1" width="1" height="2" fill="#FCD116"/><rect x="2" width="1" height="2" fill="#CE1126"/></svg><span class="tr-st"><b class="tr-n">Trending in Romania</b><small class="tr-s">VitaDaily</small></span></span><span>Advertorial</span></p><nav class="fx-menu" aria-label="Sections"><span>Home</span><span class="on">Health</span><span>Beauty</span><span>Nutrition</span><span>Sleep</span><span>Fitness</span><span>Family</span></nav></div></div>
+  <div class="nx-top"><div class="nx-in"><p class="lbl ax-strip nx-strip"><span class="ax-tr"><svg class="ax-flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#002B7F"/><rect x="1" width="1" height="2" fill="#FCD116"/><rect x="2" width="1" height="2" fill="#CE1126"/></svg><b class="tr-n">Trending in Romania</b></span><span class="tr-r"><b>VitaDaily</b><i>Advertorial</i></span></p><nav class="fx-menu" aria-label="Sections"><span>Home</span><span class="on">Health</span><span>Beauty</span><span>Nutrition</span><span>Sleep</span><span>Fitness</span><span>Family</span></nav></div></div>
 <div class="nx-wrap"><div class="nx-col">
 <div class="topband"><div class="w">
     <p class="lbl ax-strip"><span class="ax-tr"><svg class="ax-flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#002B7F"/><rect x="1" width="1" height="2" fill="#FCD116"/><rect x="2" width="1" height="2" fill="#CE1126"/></svg><span class="tr-st"><b class="tr-n">Trending in Romania</b><small class="tr-s">VitaDaily</small></span></span><span>Advertorial</span></p>
