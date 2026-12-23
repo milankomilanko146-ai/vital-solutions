@@ -913,8 +913,11 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 #intro main.art > p:first-child mark.hl1{background:none!important;padding:0!important;margin:0!important;font-weight:inherit!important}
 /* old light yellow again; clearer bold/thin contrast in headline */
 #intro .sub mark.hl{background:#fff176!important}
-#intro h1 .h1t{font-weight:400!important;color:#555!important;font-size:.9em!important}
+#intro h1 .h1t{font-weight:400!important;color:inherit!important;font-size:1em!important;-webkit-text-stroke:0!important}
+#intro h1{-webkit-text-stroke:.7px #000}
 #intro .sub mark.hl{background:#ffce4e!important}
+@media(max-width:767px){#intro .fx-bc{margin-top:33px!important}}
+@media(max-width:767px){#intro .topband .fx-bc{margin-top:33px!important}}
 
 /* header: one dark-grey bar, Trending left, VitaDaily + Advertorial right, slightly smaller */
 .nx-top{background:#333!important}
@@ -929,7 +932,7 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 #intro .nx-top .nx-in{height:46px!important}
 @media(min-width:768px){
 #intro .nx-top .tr-r{flex-direction:row;align-items:center;gap:10px}
-#intro .nx-top .tr-r i{margin:0;border:1px solid rgba(255,255,255,.6);border-radius:3px;padding:1px 7px;color:#fff}
+#intro .nx-top .tr-r i{margin:0;border:0;padding:0;color:#fff}
 #intro .nx-top .nx-in{height:42px!important}}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
