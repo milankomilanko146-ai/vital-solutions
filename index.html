@@ -806,6 +806,18 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
   .fx-menu{gap:16px!important}
   .fx-menu span{font-size:13px!important}
 }
+/* Advertorial at the right end of the header (after the menu) */
+#intro .fx-bc:after{content:none!important}
+@media (min-width:768px){
+  .fx-menu:after{content:'Advertorial';font:600 11px/1 'Open Sans',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#999;border-left:1px solid #e0e0e0;padding-left:22px;margin-left:-2px;align-self:center}
+  /* original article width (550) */
+  .nx-wrap,#intro .band > .w,#intro .band > footer{max-width:600px!important}
+}
+/* header content a bit closer to the center on wide screens */
+@media (min-width:1100px){
+  #intro .nx-top .nx-in{max-width:1000px!important;margin:0 auto!important;padding:0 25px!important}
+}
+@media (min-width:768px) and (max-width:959px){.fx-menu span:last-child{display:none!important}.fx-menu{gap:14px!important}.fx-menu:after{padding-left:14px!important}}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
