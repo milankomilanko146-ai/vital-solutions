@@ -936,6 +936,15 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 #intro .sub mark.hl{background:#fff176!important;color:#000!important;font-weight:400!important}
 #intro .sub .rd{color:#e00000!important;font-weight:400!important}
 
+/* article subheadings: no faux-bold stroke (rough texture) */
+#intro main.art h2.ah,#intro main.art > h2.ah{-webkit-text-stroke:0!important;font-weight:700!important;text-shadow:none!important}
+/* desktop: calmer headline / subheadline proportions */
+@media(min-width:768px){
+#intro h1{font-size:33px!important;line-height:1.3!important;margin-bottom:18px!important}
+#intro .sub,#intro .sub mark{font-size:21px!important;line-height:1.7!important}
+#intro .sub{margin-bottom:22px!important}
+}
+
 /* header: one dark-grey bar, Trending left, VitaDaily + Advertorial right, slightly smaller */
 .nx-top{background:#333!important}
 #intro .nx-top .ax-strip{width:100%!important;justify-content:space-between!important}
