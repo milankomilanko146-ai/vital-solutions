@@ -909,6 +909,8 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 /* plain word wrapping everywhere: no nowrap, no balance, no pretty */
 #intro h1,#intro h1 .h1t,#intro .sub,#intro .sub mark,#intro .sub mark.hl{text-wrap:wrap!important;white-space:normal!important}
 @media(min-width:768px){#intro h1,#intro .sub mark.hl{text-wrap:wrap!important;white-space:normal!important}}
+/* first sentence: no highlight */
+#intro main.art > p:first-child mark.hl1{background:none!important;padding:0!important;margin:0!important;font-weight:inherit!important}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
