@@ -958,6 +958,15 @@ dialog#dlg-thanks::backdrop{background:rgba(10,20,40,.55)}
 #intro .fx-bc a,#intro .fx-bc span,#intro .fx-bc b{color:#2b3338!important;font-size:15px!important}
 #intro .fx-bc{justify-content:flex-start!important;text-align:left!important}
 
+/* breadcrumb like the reference: light-grey band under the header, teal square, navy text */
+#intro .nx-top::after{content:"";display:block;height:36px;background:#f3f4f6;border-top:1px solid #fff}
+#intro .fx-bc{gap:12px!important;font-size:16px!important;line-height:22px!important;color:#1a3053!important}
+#intro .fx-bc::before{width:18px!important;height:18px!important;background:#167797!important}
+#intro .topband .fx-bc{margin-top:22px!important;margin-bottom:6px!important}
+@media(min-width:768px){#intro .fx-bc{margin-top:24px!important}}
+#intro .topband .fx-bc{margin-bottom:14px!important}
+@media(min-width:768px){#intro .fx-bc{margin-top:22px!important}}
+
 /* header: one dark-grey bar, Trending left, VitaDaily + Advertorial right, slightly smaller */
 .nx-top{background:#00465a!important}
 #intro .nx-top .ax-strip{width:100%!important;justify-content:space-between!important}
