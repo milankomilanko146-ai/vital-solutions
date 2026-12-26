@@ -25,19 +25,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 
 /* ---------- header (wider than the article) ---------- */
 .top{background:#bce3ee;color:#121212}
-.top .in{max-width:1000px;margin:0 auto;padding:0 20px;height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;align-items:center;gap:9px;font-size:16px;line-height:1;white-space:nowrap}
-.flag{width:24px;height:16px;flex:none;outline:1px solid rgba(0,0,0,.15)}
-.adv{font-size:16px;line-height:1}
+.top .in{max-width:1000px;margin:0 auto;padding:0 20px;height:40px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1;white-space:nowrap}
+.flag{width:20px;height:14px;flex:none;outline:1px solid rgba(0,0,0,.15)}
+.adv{font-size:14px;line-height:1}
 
 /* ---------- article column ---------- */
 .wrap{max-width:550px;margin:0 auto;padding:0 20px}
-.bc{font-style:italic;font-size:13px;line-height:1.4;color:#303030;margin:22px 0 0}
-.bc i{font-style:normal;margin:0 5px}
+.bc{font-style:italic;font-size:12px;line-height:1.4;color:#303030;margin:26px 0 0}
+.bc i{font-style:normal;margin:0 4px}
 .bc u{color:#8a8a8a;text-underline-offset:2px}
-h1{font-size:27px;line-height:1.24;font-weight:700;color:var(--ink);margin:6px 0 14px}
-.rule{border:0;border-top:2px solid #6b6b6b;margin:0}
-.lead{font-size:18px;line-height:1.48;font-weight:700;color:#0c0c0c;margin:0;padding:8px 0 10px}
+h1{font-size:26px;line-height:1.28;font-weight:700;color:var(--ink);margin:6px 0 12px}
+.rule{border:0;border-top:1px solid #666;margin:0}
+.lead{font-size:17px;line-height:1.38;font-weight:700;color:#0c0c0c;margin:0;padding:8px 0 10px}
 mark{background:#f4f03c;color:#0c0c0c;padding:3px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);margin:16px 0 14px;background:#eef1f3}
 .by{display:flex;align-items:center;gap:12px;margin:0 0 26px;padding:0 0 16px;border-bottom:1px solid #e3e3e3}
@@ -48,7 +48,7 @@ mark{background:#f4f03c;color:#0c0c0c;padding:3px 0;-webkit-box-decoration-break
 .art p{margin:0 0 20px}
 .art strong{font-weight:700}
 .art em{font-style:italic}
-.art h2{font-size:24px;line-height:1.25;font-weight:700;color:var(--ink);margin:40px 0 16px}
+.art h2{font-size:24px;line-height:1.28;font-weight:700;color:var(--ink);margin:40px 0 16px}
 .ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);margin:0 0 22px;background:#eef1f3}
 .ph.prod{aspect-ratio:auto;width:auto;max-width:300px;margin:0 auto 22px;background:none}
 .art .hl{background:#f4f03c;padding:3px 0;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -126,17 +126,18 @@ html:has(.ck.show){overflow:hidden}
 /* ---------- small phones ---------- */
 @media(max-width:359px){
 .wrap,.top .in{padding:0 16px}
-.brand,.adv{font-size:14px}
-h1{font-size:24px}.lead{font-size:17px}.art h2{font-size:22px}
+.brand,.adv{font-size:13px}
+h1{font-size:24px}.lead{font-size:16px}.art h2{font-size:22px}
 }
 /* ---------- computer: article max 550px, header wider ---------- */
 @media(min-width:768px){
 .top .in{height:60px;padding:0 24px}
-.brand,.adv{font-size:19px}.brand{gap:12px}.flag{width:30px;height:20px}
+.brand,.adv{font-size:18px}.brand{gap:12px}.flag{width:27px;height:18px}
 .wrap{padding:0}
 .bc{margin-top:28px}
-h1{font-size:31px;line-height:1.22}
+h1{font-size:30px;line-height:1.25}
 .lead{font-size:18px}
+.bc{font-size:13px}
 .art h2{font-size:26px;margin:46px 0 18px}
 .orderbox{padding:28px 30px 24px}
 }
