@@ -51,6 +51,7 @@ mark{background:#f4f03c;color:#0c0c0c;padding:3px 0;-webkit-box-decoration-break
 .art h2{font-size:25px;line-height:1.28;font-weight:700;color:var(--ink);margin:40px 0 16px}
 .ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);margin:0 0 22px;background:#eef1f3}
 .ph.prod{aspect-ratio:auto;width:auto;max-width:300px;margin:0 auto 22px;background:none}
+.path{margin:0 0 6px!important}
 .art .hl{background:#f4f03c;padding:3px 0;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
 /* lists and boxes */
@@ -77,6 +78,30 @@ mark{background:#f4f03c;color:#0c0c0c;padding:3px 0;-webkit-box-decoration-break
 .offer .btn{margin:0 0 10px}
 .offer .sm{font-size:13px;line-height:1.4;color:#555;margin:0}
 .offer .sm b{color:var(--ink)}
+
+/* product box after the intro, like the sample */
+.cta{background:#e2f4f9;border-radius:var(--r);padding:20px 18px 6px;margin:4px 0 30px;text-align:center}
+.cta h3{font-size:19px;line-height:1.3;font-weight:700;margin:0 0 14px;color:var(--ink)}
+.cta img{width:200px;margin:0 auto 14px;border-radius:10px}
+.cta .btn{margin:0 0 14px}
+
+/* two things at once */
+.two-need{border:2px solid var(--g);border-radius:var(--r);padding:16px 18px 2px;margin:0 0 22px}
+.two-need p{margin:0 0 14px}
+.two-need b{color:var(--g)}
+
+/* timeline */
+.time{background:#e2f4f9;border-radius:var(--r);padding:18px 18px 4px;margin:0 0 22px}
+.time div{border-left:4px solid var(--g);padding-left:14px;margin:0 0 16px}
+.time b{display:block;font-size:16px;margin-bottom:2px}
+
+/* cost comparison */
+.cost{list-style:none;margin:0 0 12px;padding:0}
+.cost li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e3e3e3}
+.cost li span:last-child{font-weight:700;white-space:nowrap}
+.cost li.us{border:0;background:#fdf9f4;border-radius:8px;padding:12px;margin-top:8px}
+.cost li.us span:last-child{color:var(--g)}
+.note-s{font-size:13px;color:#777;margin:0 0 20px!important}
 
 /* green buttons */
 .btn,.btn-cta{display:block;width:100%;border:0;border-radius:8px;background:var(--g);color:#fff;font:700 19px/1.3 var(--m);padding:18px 14px;margin:8px 0 34px;cursor:pointer;text-align:center;-webkit-tap-highlight-color:transparent}
@@ -217,7 +242,11 @@ h1{font-size:30px;line-height:1.25}
 <p>Like it&rsquo;s just what happens <strong>when you get older.</strong></p>
 <p>But here&rsquo;s what I tell every single one of them&hellip;</p>
 <p>&hellip;this is not just age, <strong>and you don&rsquo;t have to look like this.</strong></p>
-<p><a class="go ax-go" href="#ordbox">&rarr; See the cream I recommend here</a></p>
+<div class="cta">
+  <h3>Finally Get Fresher, Smoother-Looking Skin on Your Face and Neck</h3>
+  <img src="media/eternal-youth-square.jpg" alt="Eternal Youth Multivitamin Face and Neck Cream" width="604" height="604" loading="lazy">
+  <button class="btn ax-go" type="button">Order Eternal Youth</button>
+</div>
 
 <h2>The Real Reason Your Face Looks Tired and Old</h2>
 <img class="ph" src="media/skin-models.webp" alt="Two models of skin. The left one is smooth. The right one has folds." width="1280" height="720" loading="lazy">
@@ -263,10 +292,11 @@ h1{font-size:30px;line-height:1.25}
 <img class="ph" src="media/mirror-jar.webp" alt="A hand mirror and a jar of cream" width="1100" height="619" loading="lazy">
 <p>Skin renews on its own schedule, so I won&rsquo;t promise overnight miracles.</p>
 <p>But with regular use, something shifts.</p>
-<p>That tired, dull look in the morning becomes <strong>less obvious.</strong></p>
-<p>Your skin feels <strong>smoother.</strong></p>
-<p>Then lines look softer.</p>
-<p>Then suddenly, people are asking what you&rsquo;ve changed.</p>
+<div class="time">
+  <div><b>Weeks 1&ndash;2</b>Your skin feels softer and more hydrated. The tight, dry feeling eases.</div>
+  <div><b>Weeks 3&ndash;6</b>The tired, dull look in the morning becomes less obvious. Skin feels smoother.</div>
+  <div><b>Months 2&ndash;3</b>The full course. Fine lines look softer and your face looks more rested.</div>
+</div>
 <p>Results vary from person to person. The recommended course is <strong>2 to 3 months.</strong></p>
 <p>Whether you&rsquo;re dealing with <strong>fine lines, loss of firmness, dull skin,</strong> or just a face that looks older than you feel&hellip;</p>
 <p>&hellip;it often starts in the same place: tired, undernourished skin.</p>
@@ -309,8 +339,17 @@ h1{font-size:30px;line-height:1.25}
 
 <h2>Why This Works When Other Methods Fall Short</h2>
 <img class="ph" src="https://images.pexels.com/photos/4239013/pexels-photo-4239013.jpeg?auto=compress&cs=tinysrgb&fit=crop&crop=faces&w=1200&h=675" alt="Bathroom sink with bottles and a towel" width="1200" height="675" loading="lazy" onerror="this.remove()">
-<p>Using plain creams alone <strong>takes years of dedication and consistent effort.</strong></p>
-<p>Eternal Youth makes it easier, because:</p>
+<p>To help tired skin look younger, it needs <strong>TWO things at the same time:</strong></p>
+<div class="two-need">
+  <p><b>HYDRATE</b> &ndash; bring water into the skin and help it stay there, so it looks plumper and smoother.</p>
+  <p><b>NOURISH</b> &ndash; vitamins, copper biopeptide and minerals that care for tired skin.</p>
+</div>
+<p>Miss one, and you&rsquo;re only doing half the job.</p>
+<p>That&rsquo;s why a plain moisturizer often isn&rsquo;t enough. <strong>(Water, but little nourishment.)</strong></p>
+<p>That&rsquo;s why one single serum often isn&rsquo;t enough. <strong>(One ingredient, one job.)</strong></p>
+<p>That&rsquo;s why make-up isn&rsquo;t enough. <strong>(It only covers.)</strong></p>
+<p>You need both. At the same time. <span class="hl">Eternal Youth gives you both in one cream.</span></p>
+<p>And it makes it easy, because:</p>
 <ul class="ck-l">
   <li><strong>Your skin gets the right ingredients every time.</strong> No more guessing, no more creams that only hydrate.</li>
   <li><strong>You stay consistent without frustration.</strong> Just cleanse, apply and massage.</li>
@@ -343,8 +382,14 @@ h1{font-size:30px;line-height:1.25}
 
 <h2>What Does It Cost?</h2>
 <img class="ph" src="https://images.pexels.com/photos/13456097/pexels-photo-13456097.jpeg?auto=compress&cs=tinysrgb&fit=crop&crop=faces&w=1200&h=675" alt="Courier handing a package to a woman at her door" width="1200" height="675" loading="lazy" onerror="this.remove()">
-<p>One tube costs <strong>119 lei.</strong></p>
-<p>Most of us have more than that standing on the shelf, half used.</p>
+<p>Let me show you what looking fresher usually costs in Bucharest:</p>
+<ul class="cost">
+  <li><span>Complete facial at a salon (one visit)</span><span>180&ndash;250 lei</span></li>
+  <li><span>Botox (one area, and it wears off)</span><span>490&ndash;750 lei</span></li>
+  <li class="us"><span>Eternal Youth (one tube, face and neck, at home)</span><span>119 lei</span></li>
+</ul>
+<p class="note-s">Salon and clinic prices: typical ranges for 2026 from brig.ro. Your salon may differ.</p>
+<p>Most of us have more than 119 lei standing on the shelf, half used.</p>
 <p>And here is the good part: <strong>you pay nothing now.</strong> Nobody asks for your card.</p>
 <p>You leave your name and phone number. The call center calls you. They tell you about delivery and returns, and you can ask anything.</p>
 <p>You don&rsquo;t want it? You just say no.</p>
@@ -369,8 +414,10 @@ h1{font-size:30px;line-height:1.25}
 <p>And you tell yourself that looking tired and choosing your photo angles is <strong>just part of getting older.</strong></p>
 <p>Skin doesn&rsquo;t pause while you decide. A course takes 2 to 3 months, so the sooner you start, the sooner you see what it does for you.</p>
 <div class="box">
-  <p><strong>Path 1: You close this page.</strong> Same shelf of creams. Same mirror in three months.</p>
-  <p><strong>Path 2: You give your skin 2 to 3 months of proper care.</strong> A one-minute routine. And in three months, you look in the mirror and see someone who looks rested.</p>
+  <p class="path"><strong>Path #1: Keep doing what you&rsquo;re doing</strong></p>
+  <p>Same shelf of creams. Same concealer. Same tired face in the mirror three months from now.</p>
+  <p class="path"><strong>Path #2: Try something that gives your skin both things it needs</strong></p>
+  <p>One cream for face and neck, a one-minute routine, and you pay only when the parcel arrives. In three months, you look in the mirror and see someone who looks rested.</p>
 </div>
 <p>This is not just about you. It&rsquo;s about the people who love you, and who notice when you step out of the photo.</p>
 <p>Many women have already started. <strong>You can too.</strong></p>
@@ -449,6 +496,7 @@ h1{font-size:30px;line-height:1.25}
     <li>Mukherjee S, Date A, Patravale V, Korting HC, Roeder A, Weindl G. &ldquo;<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2699641" target="_blank" rel="noopener noreferrer">Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety.</a>&rdquo; Clin Interv Aging. 2006. pmc.ncbi.nlm.nih.gov/articles/PMC2699641</li>
     <li>Becker LC, Bergfeld WF, Belsito DV, et al. &ldquo;<a href="https://journals.sagepub.com/doi/10.1177/1091581810362805" target="_blank" rel="noopener noreferrer">Final report of the safety assessment of allantoin and its related complexes.</a>&rdquo; Int J Toxicol. 2010. journals.sagepub.com/doi/10.1177/1091581810362805</li>
     <li>Flament F, Bazin R, Laquieze S, Rubert V, Simonpietri E, Piot B. &ldquo;<a href="https://pubmed.ncbi.nlm.nih.gov/24101874/" target="_blank" rel="noopener noreferrer">Effect of the sun on visible clinical signs of aging in Caucasian skin.</a>&rdquo; Clin Cosmet Investig Dermatol. 2013. pubmed.ncbi.nlm.nih.gov/24101874</li>
+    <li>Brig.ro. &ldquo;<a href="https://brig.ro/cat-costa/estetica" target="_blank" rel="noopener noreferrer">C&acirc;t costă estetică &icirc;n 2026.</a>&rdquo; brig.ro (salon and clinic price ranges)</li>
     <li>Ghadially R, Brown BE, Sequeira-Martin SM, Feingold KR, Elias PM. &ldquo;<a href="https://pubmed.ncbi.nlm.nih.gov/7738193/" target="_blank" rel="noopener noreferrer">The aged epidermal permeability barrier.</a>&rdquo; J Clin Invest. 1995. Compared people aged 20&ndash;30 with people over 80. pubmed.ncbi.nlm.nih.gov/7738193</li>
   </ol>
   <p class="n">General background on skin ageing and cosmetic ingredients. These sources are not about Eternal Youth and do not evaluate it.</p>
