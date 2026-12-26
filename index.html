@@ -17,7 +17,7 @@
 :root{--m:Montserrat,Arial,Helvetica,sans-serif;--ink:#242424;--g:#149312;--r:12px}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 var(--m);overflow-x:hidden}
+body{margin:0;background:#fff;color:#242424;font:400 17px/1.3 var(--m);overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
 a{color:#0b57a4}
 button,input{font-family:var(--m)}
@@ -26,29 +26,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 /* ---------- header (wider than the article) ---------- */
 .top{background:#bce3ee;color:#121212}
 .top .in{max-width:1000px;margin:0 auto;padding:0 20px;height:40px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:8px;font:400 14px/1 Arial,Helvetica,sans-serif;white-space:nowrap}
 .flag{width:20px;height:14px;flex:none;outline:1px solid rgba(0,0,0,.15)}
-.adv{font-size:14px;line-height:1}
+.adv{font:400 14px/1 Arial,Helvetica,sans-serif}
 
 /* ---------- article column ---------- */
 .wrap{max-width:550px;margin:0 auto;padding:0 20px}
 .bc{font-style:italic;font-size:12px;line-height:1.4;color:#303030;margin:26px 0 0}
 .bc i{font-style:normal;margin:0 4px}
-.bc u{color:#8a8a8a;text-underline-offset:2px}
-h1{font-size:26px;line-height:1.28;font-weight:700;color:var(--ink);margin:6px 0 12px}
+.bc u{color:#999;text-underline-offset:2px}
+h1{font-size:26px;line-height:1.3;font-weight:700;color:#242424;margin:6px 0 12px}
 .rule{border:0;border-top:1px solid #666;margin:0}
-.lead{font-size:17px;line-height:1.38;font-weight:700;color:#0c0c0c;margin:0;padding:8px 0 10px}
-mark{background:#f4f03c;color:#0c0c0c;padding:3px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lead{font-size:17px;line-height:1.3;font-weight:700;color:#0c0c0c;margin:0;padding:8px 0 10px}
+mark{background:rgba(242,238,9,.77);color:#0c0c0c;padding:1px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);margin:16px 0 14px;background:#eef1f3}
 .by{display:flex;align-items:center;gap:12px;margin:0 0 26px;padding:0 0 16px;border-bottom:1px solid #e3e3e3}
 .by img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
-.by b{display:block;font-size:15px;line-height:1.35;font-weight:700;color:var(--ink)}
-.by small{display:block;font-size:14px;line-height:1.4;font-weight:400;color:#8a8a8a}
+.by b{display:block;font-size:16px;line-height:1.3;font-weight:700;color:#242424}
+.by small{display:block;font-size:16px;line-height:1.3;font-weight:400;font-style:italic;color:#999}
 
-.art p{margin:0 0 20px}
+.art p{margin:0 0 1.3em}
 .art strong{font-weight:700}
 .art em{font-style:italic}
-.art h2{font-size:25px;line-height:1.28;font-weight:700;color:var(--ink);margin:40px 0 16px}
+.art h2{font-size:26px;line-height:1.3;font-weight:600;color:#242424;margin:40px 0 16px}
 .ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);margin:0 0 22px;background:#eef1f3}
 .ph.prod{aspect-ratio:auto;width:auto;max-width:300px;margin:0 auto 22px;background:none}
 .art .hl{background:#f4f03c;padding:3px 0;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -137,19 +137,17 @@ html:has(.ck.show){overflow:hidden}
 /* ---------- small phones ---------- */
 @media(max-width:359px){
 .wrap,.top .in{padding:0 16px}
-.brand,.adv{font-size:13px}
-h1{font-size:24px}.lead{font-size:16px}.art h2{font-size:22px}
+
 }
 /* ---------- computer: article max 550px, header wider ---------- */
 @media(min-width:768px){
-.top .in{height:60px;padding:0 24px}
-.brand,.adv{font-size:18px}.brand{gap:12px}.flag{width:27px;height:18px}
+body{font-size:16px}
+.top .in{height:46px;padding:0 24px}
+.adv{font-size:16px}
 .wrap{padding:0}
 .bc{margin-top:28px}
-h1{font-size:30px;line-height:1.25}
-.lead{font-size:18px}
-.bc{font-size:13px}
-.art h2{font-size:27px;margin:46px 0 18px}
+
+.art h2{margin:44px 0 16px}
 .orderbox{padding:28px 30px 24px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
