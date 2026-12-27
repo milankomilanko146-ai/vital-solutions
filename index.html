@@ -8,149 +8,117 @@
 <link rel="icon" type="image/png" href="media/favicon-48.png">
 <link rel="apple-touch-icon" href="media/apple-touch-icon.png">
 <title>Why Women's Faces Look Tired and Old Before Their Time (And How to Finally Fix It)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@6.0.0/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@6.0.0/latin-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@6.0.0/latin-700.css">
 <style>
-/* ---------- fonts (files in /media) ---------- */
-@font-face{font-family:Montserrat;font-weight:100 900;font-display:swap;src:url(media/Montserrat-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
-@font-face{font-family:Montserrat;font-weight:100 900;font-display:swap;src:url(media/Montserrat-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB}
-
 /* ---------- basics ---------- */
-:root{--m:Montserrat,Arial,Helvetica,sans-serif;--ink:#242424;--g:#149312;--r:12px}
+:root{--m:Poppins,"Segoe UI",Arial,sans-serif;--ink:#1b1f1d;--muted:#5d6661;--g:#1a7a52;--gd:#125c3d;--mint:#e6f4ec;--line:#dde3df;--r:6px}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:#fff;color:#242424;font:400 17px/1.3 var(--m);overflow-x:hidden}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.65 var(--m)}
 img{display:block;max-width:100%;height:auto}
-a{color:#0b57a4}
+a{color:var(--gd)}
 button,input{font-family:var(--m)}
-a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #0b57a4;outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #111;outline-offset:3px}
 
-/* ---------- header (wider than the article) ---------- */
-.top{background:#bce3ee;color:#121212}
-.top .in{max-width:1000px;margin:0 auto;padding:0 20px;height:40px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;align-items:center;gap:8px;font:400 14px/1 Arial,Helvetica,sans-serif;white-space:nowrap}
-.flag{width:20px;height:14px;flex:none;outline:1px solid rgba(0,0,0,.15)}
-.adv{font:400 14px/1 Arial,Helvetica,sans-serif}
+/* ---------- top bar ---------- */
+.top{background:#0a6680;color:#fff;font-weight:600;text-align:center;font-size:14px;line-height:1.5;padding:10px 16px}
 
-/* ---------- article column ---------- */
-.wrap{max-width:550px;margin:0 auto;padding:0 20px}
-.bc{font-style:italic;font-size:12px;line-height:1.4;color:#303030;margin:26px 0 0}
-.bc i{font-style:normal;margin:0 4px}
-.bc u{color:#999;text-underline-offset:2px}
-h1{font-size:26px;line-height:1.3;font-weight:700;color:#242424;margin:6px 0 12px}
-.rule{border:0;border-top:1px solid #666;margin:0}
-.lead{font-size:17px;line-height:1.3;font-weight:700;color:#0c0c0c;margin:0;padding:8px 0 10px}
-mark{background:rgba(242,238,9,.77);color:#0c0c0c;padding:1px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.hero{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);margin:16px 0 14px;background:#eef1f3}
-.by{display:flex;align-items:center;gap:12px;margin:0 0 26px;padding:0 0 16px;border-bottom:1px solid #e3e3e3}
-.by img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
-.by b{display:block;font-size:16px;line-height:1.3;font-weight:700;color:#242424}
-.by small{display:block;font-size:16px;line-height:1.3;font-weight:400;font-style:italic;color:#999}
+/* ---------- article column: max 550px on desktop ---------- */
+.wrap{width:100%;max-width:550px;margin:0 auto}
+main.wrap{display:flow-root}
+.bc{margin:32px 0 24px;font-size:15px;line-height:1.5}
+.bc a{color:var(--ink);text-underline-offset:3px}
+h1,h2,h3{font-weight:700;line-height:1.25;text-wrap:balance}
+h1{font-size:32px;letter-spacing:-.01em;margin:0 0 12px}
+.sub{font-size:20px;line-height:1.45;color:#3d4641;margin:0 0 20px;text-wrap:pretty}
+h1 u{text-decoration-thickness:2px;text-underline-offset:4px}
+.hero,.ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);background:#f3f5f4;margin:0 0 22px}
+.hero{object-position:50% 20%;margin-bottom:14px}
+.ph.prod{object-fit:contain;background:#fff}
+.ph.fill{object-fit:cover;object-position:50% 20%}
+.by{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:4px;padding:10px 12px;margin:0 0 28px;font-size:14px;line-height:1.45}
+.by img{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:none;background:#f3f5f4}
 
-.art p{margin:0 0 1.3em}
-.art strong{font-weight:700}
-.art em{font-style:italic}
-.art h2{font-size:26px;line-height:1.3;font-weight:600;color:#242424;margin:40px 0 16px}
-.ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);margin:0 0 22px;background:#eef1f3}
-.ph.prod{aspect-ratio:auto;width:auto;max-width:300px;margin:0 auto 22px;background:none}
-.art .hl{background:#f4f03c;padding:3px 0;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.art p{margin:0 0 18px}
+.art strong{font-weight:600}
+.art h2{font-size:25px;margin:44px 0 16px}
 
-/* lists and boxes */
-.ck-l,.steps{list-style:none;margin:0 0 22px;padding:0}
-.ck-l li{position:relative;padding-left:32px;margin:0 0 14px}
-.ck-l li::before{content:"";position:absolute;left:8px;top:5px;width:7px;height:14px;border:solid var(--g);border-width:0 3px 3px 0;transform:rotate(45deg)}
-.steps{counter-reset:s}
-.steps li{counter-increment:s;position:relative;padding:4px 0 0 44px;margin:0 0 16px;min-height:32px}
-.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--g);color:#fff;font:700 15px/32px var(--m);text-align:center}
-.box{background:#e6f4f9;border-radius:var(--r);padding:18px 18px 6px;margin:0 0 22px}
-.box p{margin:0 0 14px}
-
-/* product box at the end, like the sample */
-.offer{background:#fdf9f4;border:1px solid #efe6da;border-radius:var(--r);padding:22px 18px 18px;margin:6px 0 30px;text-align:center}
-.offer h3{font-size:19px;line-height:1.3;font-weight:700;margin:0 0 14px;color:var(--ink)}
-.offer ul{list-style:none;margin:0 auto 18px;padding:0;text-align:left;max-width:340px}
-.offer li{position:relative;padding-left:30px;margin:0 0 10px;font-size:16px;line-height:1.4}
-.offer li::before{content:"";position:absolute;left:4px;top:1px;width:18px;height:18px;border-radius:50%;background:#00c853}
-.offer li::after{content:"";position:absolute;left:10px;top:4px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
-.offer .btn{margin:0 0 10px}
-.offer .sm{font-size:13px;line-height:1.4;color:#555;margin:0}
-.offer .sm b{color:var(--ink)}
-
-/* green buttons */
-.btn,.btn-cta{display:block;width:100%;border:0;border-radius:8px;background:var(--g);color:#fff;font:700 19px/1.3 var(--m);padding:18px 14px;margin:8px 0 34px;cursor:pointer;text-align:center;-webkit-tap-highlight-color:transparent}
-.btn:hover,.btn-cta:hover{filter:brightness(.92)}
+/* ---------- buttons that lead to the order form ---------- */
+.btn,.btn-cta{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;min-height:60px;border:0;border-radius:40px;background:var(--g);color:#fff;font:600 19px/1.3 var(--m);padding:14px 20px;text-align:center;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn{margin:28px 0 34px}
+.btn:hover,.btn-cta:hover{background:var(--gd)}
 .btn-cta:disabled{opacity:.6;cursor:default}
 
 /* ---------- order form ---------- */
-.orderbox{border:1px solid #d6d6d6;border-radius:var(--r);background:#fff;padding:22px 16px 20px;margin:10px 0 40px;color:#000}
-.orderbox h2{font-size:23px;line-height:1.2;font-weight:700;text-align:center;color:#000;margin:0 0 14px}
+.orderbox{border:1px solid #c9d2cd;border-radius:12px;padding:26px 24px 22px;margin:10px 0 44px}
+.orderbox h2{font-size:25px;text-align:center;margin:0 0 14px}
 .ob-img{width:190px;margin:0 auto 10px}
-.ob-price{font-size:30px;line-height:1;font-weight:700;text-align:center;color:#000;margin:0 0 14px}
-.ob-ship{font-size:14px;line-height:1.45;text-align:center;color:#444;max-width:300px;margin:0 auto 22px}
-.oform label{display:block;font-weight:700;font-size:14px;line-height:1.4;color:#111;margin:0 0 14px}
-.oform label input{display:block;width:100%;height:54px;margin-top:6px;padding:0 14px;border:1px solid #9a9a9a;border-radius:8px;background:#fff;color:#111;font:400 18px var(--m);-webkit-appearance:none;appearance:none}
-.oform input::placeholder{color:#767676}
-.oform input:focus,.oform input:focus-visible{outline:none;border-color:#444}
+.ob-price{font-size:32px;line-height:1.1;font-weight:700;text-align:center;margin:0 0 12px}
+.ob-ship{font-size:15px;line-height:1.5;text-align:center;color:var(--muted);max-width:320px;margin:0 auto 22px}
+.oform label{display:block;font-weight:600;font-size:15px;line-height:1.4;margin:0 0 16px}
+.oform label input{display:block;width:100%;height:56px;margin-top:6px;padding:0 16px;border:1px solid #87938c;border-radius:8px;background:#fff;color:var(--ink);font:400 18px var(--m);-webkit-appearance:none;appearance:none}
+.oform input::placeholder{color:#6f7873}
+.oform label input:focus{outline:3px solid #b7dcc8;outline-offset:0;border-color:var(--g)}
 .ax-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-.hint{display:block;font-weight:400;font-size:13px;color:#555;margin-top:6px}
-.ax-err{border:1px solid #b00020;color:#b00020;padding:10px 12px;font-size:15px;line-height:1.45;margin:0 0 16px;border-radius:6px}
-.mini{list-style:none;padding:0;margin:4px 0 12px;counter-reset:m;font-size:14px;line-height:1.45;color:#111}
-.mini li{counter-increment:m;position:relative;padding-left:30px;margin:0 0 8px}
-.mini li::before{content:counter(m);position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:#0a1a78;color:#fff;font:700 12px/20px var(--m);text-align:center}
-.pi-link{display:inline-block;font-size:14px;color:#555;margin:0 0 4px}
-.oform .btn-cta{background:#47901a;border:1px solid #3a7615;margin:12px 0 14px}
-.oform .note{font-size:13px;line-height:1.45;text-align:center;color:#444;margin:0 0 18px}
-.oform .note a{color:#111}
-.pinfo{border:1px solid #d0d0d0;border-radius:8px;padding:0 16px;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
-.pinfo summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;font-weight:700;font-size:15px;color:#000;cursor:pointer}
+.hint{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:6px}
+.ax-err{border:1px solid #b00020;color:#b00020;padding:10px 12px;font-size:15px;line-height:1.5;margin:0 0 16px;border-radius:8px}
+.mini{list-style:none;padding:0;margin:4px 0 12px;counter-reset:m;font-size:15px;line-height:1.5}
+.mini li{counter-increment:m;position:relative;padding-left:24px;margin:0 0 10px}
+.mini li::before{content:counter(m) ".";position:absolute;left:0;top:0;font-weight:600}
+.pi-link{display:inline-block;font-size:15px;padding:6px 0;text-underline-offset:3px}
+.oform .btn-cta{margin:12px 0 18px}
+.oform .note{font-size:14px;line-height:1.5;text-align:center;color:var(--muted);margin:0 0 18px}
+.pinfo{border:1px solid var(--line);border-radius:8px;padding:0 16px;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.pinfo summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;font-weight:600;cursor:pointer}
 .pinfo summary::-webkit-details-marker{display:none}
-.pinfo summary::after{content:"+";font:400 24px/1 Arial,sans-serif;color:#444}
+.pinfo summary::after{content:"+";font:400 24px/1 Arial,sans-serif}
 .pinfo[open] summary::after{content:"\2212"}
-.pi-body{padding-bottom:4px}.pi-body p{margin:0 0 12px}
-.pinfo.flash{animation:fl 1s ease}
-@keyframes fl{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 4px rgba(20,147,18,.35)}}
-dialog{border:1px solid #888;border-radius:10px;padding:24px;max-width:min(440px,calc(100vw - 32px));color:#1a1a1a;font:400 16px/1.5 var(--m)}
+.pi-body p{margin:0 0 12px}
+.pinfo.flash{animation:fl 1.8s ease}
+@keyframes fl{0%,100%{box-shadow:none;background:#fff}20%,70%{box-shadow:0 0 0 4px var(--g);background:#fff2a8}}
+dialog{border:0;border-radius:12px;padding:24px;max-width:min(440px,calc(100vw - 32px));color:var(--ink);font:400 16px/1.6 var(--m)}
 dialog::backdrop{background:rgba(0,0,0,.5)}
-dialog h2{margin:0 0 12px;font-size:22px}
-dialog button{border:1px solid #888;background:#fff;color:#111;border-radius:8px;padding:12px 18px;font:700 16px var(--m);cursor:pointer}
+dialog h2{margin:0 0 12px;font-size:23px}
+dialog button{border:0;background:var(--g);color:#fff;border-radius:30px;padding:13px 22px;font:600 16px var(--m);cursor:pointer}
 
 /* ---------- sources + footer ---------- */
-.end{background:#fff;font-size:13px;line-height:1.55;color:#444;overflow-wrap:anywhere}
-.end .src{border-top:2px solid #000;padding-top:24px}
-.end .src h2{font-size:14px;line-height:20px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;color:#000;margin:0 0 14px}
-.end .src ol{padding-left:22px;margin:0 0 14px}
-.end .src li{margin:0 0 8px}
-.end .src a,.end footer a{color:#444}
-.end .n{color:#666;margin:0 0 14px}
-.end footer{border-top:1px solid #d0d0d0;margin-top:22px;padding:20px 0 40px;color:#555}
-.end .dsc{margin:0 0 14px}
-.end nav{line-height:2}
+.end{font-size:14px;line-height:1.6;color:#46504a;overflow-wrap:anywhere}
+.end .src{border-top:2px solid var(--ink);padding:24px 0 12px}
+.end .src h2{font-size:18px;color:var(--ink);margin:0 0 14px}
+.end .src ol{padding-left:26px;margin:0 0 14px}
+.end .src li{margin:0 0 10px}
+.end .n{margin:0 0 14px}
+.end footer{background:#fff;padding:0 0 40px}
+.end footer .wrap{padding-top:24px}
+.end footer .wrap::before{content:"";display:block;border-top:1px solid var(--line);margin-bottom:24px}
+.end footer a{color:var(--ink);text-underline-offset:3px}
+.end .dsc{margin:0 0 16px}
+.end nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}
+.end nav a{padding:6px 0}
 
 /* ---------- cookie box ---------- */
-.ck{display:none;position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.72);padding:20px;align-items:center;justify-content:center}
+.ck{display:none;position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.6);padding:20px;align-items:center;justify-content:center}
 .ck.show{display:flex}
-.ck .in{width:100%;max-width:480px;background:#fff;border-radius:10px;border-top:7px solid var(--g);padding:24px 22px 22px}
-.ck p{font-size:16px;line-height:1.5;margin:0 0 18px;color:#1a1a1a}
+.ck .in{width:100%;max-width:480px;background:#fff;border-radius:12px;padding:24px 22px 22px}
+.ck p{font-size:16px;line-height:1.55;margin:0 0 18px}
 .ck .b{display:flex;flex-direction:column-reverse;gap:10px}
-.ck button{width:100%;font:700 17px var(--m);padding:15px 10px;border:2px solid var(--g);border-radius:8px;background:#fff;color:var(--g);cursor:pointer}
+.ck button{width:100%;font:600 17px var(--m);padding:14px 10px;border:2px solid var(--g);border-radius:30px;background:#fff;color:var(--gd);cursor:pointer}
 .ck .ck-y{background:var(--g);color:#fff}
 html:has(.ck.show){overflow:hidden}
 
-/* ---------- small phones ---------- */
-@media(max-width:359px){
-.wrap,.top .in{padding:0 16px}
-
+/* ---------- phones ---------- */
+@media(max-width:590px){
+.wrap{padding:0 18px}
+h1{font-size:28px}
+.sub{font-size:18px}
+.bc{margin:26px 0 20px}
+.art h2{font-size:23px;margin-top:38px}
+.btn,.btn-cta{font-size:18px}
+.orderbox{padding:24px 16px 18px}
 }
-/* ---------- computer: article max 550px, header wider ---------- */
-@media(min-width:768px){
-body{font-size:16px}
-.top .in{height:46px;padding:0 24px}
-.adv{font-size:16px}
-.wrap{padding:0}
-.bc{margin-top:28px}
-
-.art h2{margin:44px 0 16px}
-.orderbox{padding:28px 30px 24px}
-}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 <!-- ================= GOOGLE TAG (Google Ads) =================
      Put your IDs here (Google Ads > Goals > Conversions > your conversion > Tag setup > "Use Google tag"):
@@ -178,29 +146,26 @@ body{font-size:16px}
   })();
 </script>
 </head>
-<body>
+<body id="top">
 
-<header class="top"><div class="in">
-  <div class="brand"><svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><path fill="#002B7F" d="M0 0h1v2H0z"/><path fill="#FCD116" d="M1 0h1v2H1z"/><path fill="#CE1126" d="M2 0h1v2H2z"/></svg>Beauty in Romania</div>
-  <span class="adv">Advertorial</span>
-</div></header>
+<header class="top">Advertorial</header>
 
 <main class="wrap">
 
-<p class="bc">Home<i>&gt;</i>Health<i>&gt;</i>Woman<i>&gt;</i><u>Skin</u></p>
-<h1>Why Women&rsquo;s Faces Look Tired and Old Before Their Time (And How to Finally Fix It)</h1>
-<hr class="rule">
-<p class="lead"><mark>After years of looking tired in every mirror and every photo, I finally found the solution that actually works for my skin&hellip;</mark></p>
-<hr class="rule">
+<p class="bc"><a href="/">Home</a> &gt; <a href="#top">Health</a> &gt; <a href="#top">Women&rsquo;s Health</a> &gt; <a href="#top">Skin</a></p>
+<h1><u>Why Women&rsquo;s Faces</u> Look Tired and Old Before Their Time (And How to Finally Fix It)</h1>
+<p class="sub">What happens to your collagen over the years, and the simple one-minute routine that helps your skin look fresher.</p>
 
 <img class="hero" src="media/hero.jpg" alt="A woman looking closely at her face in a bathroom mirror" width="1120" height="746">
 <div class="by">
-  <img src="media/adriana-b.jpg" alt="Adriana B." width="46" height="46">
-  <span><b>By Adriana B.</b><small><span id="mo">December 2026</span> &middot; Bucharest</small></span>
+  <img src="media/adriana-b.jpg" alt="Adriana Balbu" width="38" height="38">
+  <span>By Adriana Balbu | Bucharest | December 2026</span>
 </div>
+
 
 <article class="art">
 
+<p><strong>After years of looking tired in every mirror and every photo, I finally found the solution that actually works for my skin&hellip;</strong></p>
 <p>Every week, I meet women who look <strong>absolutely drained.</strong></p>
 <p>Dark circles under their eyes.</p>
 <p>Coffee in hand.</p>
@@ -235,7 +200,7 @@ body{font-size:16px}
 <p>Your spark is gone.</p>
 <p>Your mood tanks.</p>
 <p>Your relationships suffer.</p>
-<p><span class="hl">All because your collagen is too weak to keep your skin looking young.</span></p>
+<p><strong>All because your collagen is too weak to keep your skin looking young.</strong></p>
 
 <h2>What Actually Works for Tired, Old-Looking Skin</h2>
 <img class="ph" src="media/product.jpg" alt="Eternal Youth Multivitamin Face and Neck Cream" width="1280" height="720" loading="lazy">
@@ -249,7 +214,7 @@ body{font-size:16px}
 <p>Suddenly, your skin finally gets everything it needs.</p>
 <p>You can see yourself looking fresher.</p>
 <p>You have proof in the mirror that it&rsquo;s paying off.</p>
-<button class="btn ax-go" type="button">See Eternal Youth and the price</button>
+<a class="btn ax-go" href="#ordbox">See Eternal Youth and the price</a>
 
 <h2>What to Expect</h2>
 <img class="ph" src="media/mirror-jar.webp" alt="A hand mirror and a jar of cream" width="1100" height="619" loading="lazy">
@@ -265,11 +230,11 @@ body{font-size:16px}
 <p>Eternal Youth nourishes your skin right where it needs it.</p>
 
 <h2>How It Works</h2>
-<img class="ph prod" src="media/eternal-youth.webp" alt="Eternal Youth box and tube" width="720" height="720" loading="lazy">
+<img class="ph fill" src="media/eternal-youth.webp" alt="Eternal Youth box and tube" width="720" height="720" loading="lazy">
 <p>Eternal Youth is a face and neck cream that combines <strong>multivitamins</strong> with <strong>copper biopeptide</strong> in one formula.</p>
 <p><strong>Multivitamin formula:</strong> it delivers vitamins A and E, panthenol and minerals as you apply and massage. This helps your skin look <strong>nourished and fresh.</strong></p>
 <p><strong>Face AND neck care:</strong> one cream for the areas that show age first. It keeps your routine simple and helps you build <strong>smoother, firmer-looking, more even skin.</strong></p>
-<p><span class="hl">Think of it like a daily multivitamin for your face.</span></p>
+<p><strong>Think of it like a daily multivitamin for your face.</strong></p>
 <p>It makes sure your skin gets <strong>the right nutrients,</strong> so you can look younger without guesswork.</p>
 
 <h2>What&rsquo;s Inside</h2>
@@ -277,23 +242,19 @@ body{font-size:16px}
 <p>One of the biggest challenges with skincare is <strong>not knowing whether your cream gives your skin what it needs.</strong></p>
 <p>Most creams only <strong>hydrate the surface,</strong> instead of nourishing the skin.</p>
 <p>Eternal Youth combines several groups of ingredients in one formula:</p>
-<ul class="ck-l">
-  <li><strong>Copper biopeptide:</strong> a well-known ingredient in anti-aging creams.</li>
-  <li><strong>Vitamin A (retinyl palmitate) and vitamin E:</strong> for smoother, fresher-looking skin and daily protection.</li>
-  <li><strong>Panthenol, allantoin and aloe leaf juice:</strong> to soothe, soften and help skin hold moisture.</li>
-  <li><strong>Iris root and witch hazel extracts:</strong> plant ingredients for a fresh feeling.</li>
-  <li><strong>Zinc, magnesium, calcium and copper:</strong> skin-conditioning minerals.</li>
-</ul>
+<p><strong>Copper biopeptide:</strong> a well-known ingredient in anti-aging creams.</p>
+<p><strong>Vitamin A (retinyl palmitate) and vitamin E:</strong> for smoother, fresher-looking skin and daily protection.</p>
+<p><strong>Panthenol, allantoin and aloe leaf juice:</strong> to soothe, soften and help skin hold moisture.</p>
+<p><strong>Iris root and witch hazel extracts:</strong> plant ingredients for a fresh feeling.</p>
+<p><strong>Zinc, magnesium, calcium and copper:</strong> skin-conditioning minerals.</p>
 <p>The full ingredient list is in the order box below.</p>
 
 <h2>A Simple Daily Routine</h2>
 <img class="ph" src="media/soap.webp" alt="A bar of soap and towels by the sink" width="1100" height="619" loading="lazy">
 <p>The best cream is the one you actually use. So the routine is <strong>very simple:</strong></p>
-<ol class="steps">
-  <li>Cleanse your face and neck.</li>
-  <li>Apply a small amount of cream.</li>
-  <li>Massage it in with upward strokes.</li>
-</ol>
+<p>1. Cleanse your face and neck.</p>
+<p>2. Apply a small amount of cream.</p>
+<p>3. Massage it in with upward strokes.</p>
 <p>Do it <strong>2 to 3 times a day.</strong></p>
 <p>The recommended course is 2 to 3 months, and it can be repeated twice a year. It is suitable for long-term use.</p>
 <p>It&rsquo;s simple, <strong>private, and fits around your day.</strong> No appointments, no clinics.</p>
@@ -302,22 +263,18 @@ body{font-size:16px}
 <img class="ph" src="https://images.pexels.com/photos/4239013/pexels-photo-4239013.jpeg?auto=compress&cs=tinysrgb&fit=crop&crop=faces&w=1200&h=675" alt="Bathroom sink with bottles and a towel" width="1200" height="675" loading="lazy" onerror="this.remove()">
 <p>Using plain creams alone <strong>takes years of dedication and consistent effort.</strong></p>
 <p>Eternal Youth makes it easier, because:</p>
-<ul class="ck-l">
-  <li><strong>Your skin gets the right ingredients every time.</strong> No more guessing, no more creams that only hydrate.</li>
-  <li><strong>You stay consistent without frustration.</strong> Just cleanse, apply and massage.</li>
-  <li><strong>Fresher, smoother-looking skin over a 2 to 3 month course.</strong> Vitamins, copper biopeptide and minerals work together.</li>
-</ul>
+<p><strong>Your skin gets the right ingredients every time.</strong> No more guessing, no more creams that only hydrate.</p>
+<p><strong>You stay consistent without frustration.</strong> Just cleanse, apply and massage.</p>
+<p><strong>Fresher, smoother-looking skin over a 2 to 3 month course.</strong> Vitamins, copper biopeptide and minerals work together.</p>
 
 <h2>The Life-Changing Benefits</h2>
 <img class="ph" src="media/sun.webp" alt="Two tubes of cream and sunglasses in the sun" width="1100" height="619" loading="lazy">
-<ul class="ck-l">
-  <li><strong>Softens the look of wrinkles.</strong> No more hiding in photos.</li>
-  <li><strong>Reduces the tired look.</strong> Look rested without extra make-up.</li>
-  <li><strong>Replaces your pile of creams.</strong> Save money and feel fresh all day.</li>
-  <li><strong>Boosts hydration.</strong> Skin that feels soft and smooth.</li>
-  <li><strong>Restores confidence.</strong> Feel attractive and like yourself again.</li>
-  <li><strong>100% non-invasive.</strong> No needles, no downtime, just a cream.</li>
-</ul>
+<p><strong>Softens the look of wrinkles.</strong> No more hiding in photos.</p>
+<p><strong>Reduces the tired look.</strong> Look rested without extra make-up.</p>
+<p><strong>Replaces your pile of creams.</strong> Save money and feel fresh all day.</p>
+<p><strong>Boosts hydration.</strong> Skin that feels soft and smooth.</p>
+<p><strong>Restores confidence.</strong> Feel attractive and like yourself again.</p>
+<p><strong>100% non-invasive.</strong> No needles, no downtime, just a cream.</p>
 <p>And the best part? <strong>It&rsquo;s so easy to use.</strong> No learning curve. Apply it while getting ready, watching TV or before bed.</p>
 
 <h2>Will This Work for Me?</h2>
@@ -338,16 +295,14 @@ body{font-size:16px}
 <p>You leave your name and phone number. The call center calls you. They tell you about delivery and returns, and you can ask anything.</p>
 <p>You don&rsquo;t want it? You just say no.</p>
 <p><strong>You pay when the parcel is at your door.</strong></p>
-<button class="btn ax-go" type="button">Get Eternal Youth for 119 lei</button>
+<a class="btn ax-go" href="#ordbox">Get Eternal Youth for 119 lei</a>
 
 <h2>Here&rsquo;s What to Do Next</h2>
 <img class="ph prod" src="media/eternal-youth-square.jpg" alt="Eternal Youth Multivitamin Face and Neck Cream" width="604" height="604" loading="lazy">
-<ol class="steps">
-  <li><strong>Click the green button</strong> and leave your name and phone number.</li>
-  <li><strong>Keep your phone nearby.</strong> The call center will call you to confirm your order.</li>
-  <li><strong>Ask anything</strong> about delivery and returns. You can still say no.</li>
-  <li><strong>Pay when the parcel arrives.</strong></li>
-</ol>
+<p>1. <strong>Click the green button</strong> and leave your name and phone number.</p>
+<p>2. <strong>Keep your phone nearby.</strong> The call center will call you to confirm your order.</p>
+<p>3. <strong>Ask anything</strong> about delivery and returns. You can still say no.</p>
+<p>4. <strong>Pay when the parcel arrives.</strong></p>
 
 <h2>Here&rsquo;s What Happens If You Wait</h2>
 <img class="ph" src="media/shelf.webp" alt="A shelf with jars and bottles of cream" width="1280" height="720" loading="lazy">
@@ -356,25 +311,13 @@ body{font-size:16px}
 <p>You try <strong>another expensive serum,</strong> hoping for a miracle, and give up again.</p>
 <p>And you tell yourself that looking tired and choosing your photo angles is <strong>just part of getting older.</strong></p>
 <p>Skin doesn&rsquo;t pause while you decide. A course takes 2 to 3 months, so the sooner you start, the sooner you see what it does for you.</p>
-<div class="box">
-  <p><strong>Path 1: You close this page.</strong> Same shelf of creams. Same mirror in three months.</p>
-  <p><strong>Path 2: You give your skin 2 to 3 months of proper care.</strong> A one-minute routine. And in three months, you look in the mirror and see someone who looks rested.</p>
-</div>
+<p><strong>Path 1: You close this page.</strong> Same shelf of creams. Same mirror in three months.</p>
+<p><strong>Path 2: You give your skin 2 to 3 months of proper care.</strong> A one-minute routine. And in three months, you look in the mirror and see someone who looks rested.</p>
 <p>This is not just about you. It&rsquo;s about the people who love you, and who notice when you step out of the photo.</p>
 <p>Many women have already started. <strong>You can too.</strong></p>
 <p>And remember: <strong>you pay only when the parcel is at your door.</strong></p>
 
-<div class="offer">
-  <h3>Eternal Youth Multivitamin Face &amp; Neck Cream</h3>
-  <ul>
-    <li>Vitamins A and E with copper biopeptide</li>
-    <li>For face and neck, 2 to 3 times a day</li>
-    <li>No card needed, you pay on delivery</li>
-    <li>The call center confirms before sending</li>
-  </ul>
-  <button class="btn ax-go" type="button">ORDER NOW &#128073;</button>
-  <p class="sm">Price: <b>119 lei</b> &nbsp;|&nbsp; Pay when the parcel arrives</p>
-</div>
+<a class="btn ax-go" href="#ordbox">ORDER NOW</a>
 
 </article>
 
@@ -441,19 +384,20 @@ body{font-size:16px}
   </ol>
   <p class="n">General background on skin ageing and cosmetic ingredients. These sources are not about Eternal Youth and do not evaluate it.</p>
 </section>
-<footer>
+</div>
+<footer><div class="wrap">
   <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product Eternal Youth Multivitamin Face and Neck Cream. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. This page is an advertisement and is not a health authority or a medical publisher. The pictures on this page, except the product photo, are stock images or illustrations; they do not show customers of this product. Please read the product information and the ingredient list carefully before ordering (the seller&rsquo;s call center gives you all details on the phone). Eternal Youth is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. The personal story in this article is illustrative: the author&rsquo;s name, photo and experience are illustrative and do not describe a real customer. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains a vitamin A derivative (retinyl palmitate); do not use if allergic to any ingredient.</p>
   <p class="dsc"><b>This page only collects order requests (name and phone number).</b> We are not the seller: we do not sell or ship the product and do not take payment. Price, shipping cost, delivery and return conditions are explained by the seller&rsquo;s call center before you confirm. Shipping, returns and complaints are handled fully by the seller. Contact: <a href="mailto:privacy@vital-solutions.center">privacy@vital-solutions.center</a></p>
   <nav>
-    <a href="/terms.html">Terms &amp; Conditions</a> |
-    <a href="/privacy.html">Privacy Policy</a> |
-    <a href="/shipping.html">Shipping</a> |
-    <a href="/returns.html">Returns</a> |
+    <a href="/terms.html">Terms &amp; Conditions</a>
+    <a href="/privacy.html">Privacy Policy</a>
+    <a href="/shipping.html">Shipping</a>
+    <a href="/returns.html">Returns</a>
     <a href="/contact.html">Contact</a>
   </nav>
   <p class="dsc" style="margin-top:10px">&copy; <span id="yr"></span> Vital Solutions &middot; Advertorial &middot; <a href="mailto:privacy@vital-solutions.center">privacy@vital-solutions.center</a></p>
-</footer>
-</div></div>
+</div></footer>
+</div>
 
 <!-- ORDER FORM + BUTTONS SCRIPT (same as the live page) -->
 <script>
@@ -476,7 +420,7 @@ function showErr(m){ er.textContent=m; er.hidden=false; }
 function done(nm){ var dl=$('#dlg-thanks'); try{ dl.showModal(); }catch(x){ dl.setAttribute('open',''); } try{ f.reset(); }catch(x){} btn.disabled=false; btn.textContent=BTN; ev('lead_done'); }
 var dl=$('#dlg-thanks'); dl.querySelector('[data-close]').onclick=function(){ dl.close(); }; dl.addEventListener('click',function(e){ if(e.target===dl) dl.close(); });
 var pl=$('.pi-link'); if(pl) pl.onclick=function(e){
-  e.preventDefault(); var d=$('#pinfo'); d.open=true; var r=d.getBoundingClientRect(), vh=window.innerHeight, wait=0;
+  e.preventDefault(); var d=$('#pinfo'); var r=d.getBoundingClientRect(), vh=window.innerHeight, wait=0;
   if(r.bottom>vh-16){ window.scrollBy({top:r.bottom-vh+40,behavior:'smooth'}); wait=450; }
   else if(r.top<0){ window.scrollBy({top:r.top-80,behavior:'smooth'}); wait=450; }
   setTimeout(function(){ d.classList.remove('flash'); void d.offsetWidth; d.classList.add('flash'); },wait);
