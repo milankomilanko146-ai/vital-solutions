@@ -8,84 +8,86 @@
 <link rel="icon" type="image/png" href="media/favicon-48.png">
 <link rel="apple-touch-icon" href="media/apple-touch-icon.png">
 <title>Why Women's Faces Look Tired and Old Before Their Time (And How to Finally Fix It)</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@6.0.0/latin-400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@6.0.0/latin-600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@6.0.0/latin-700.css">
 <style>
 /* ---------- basics ---------- */
-:root{--m:Poppins,"Segoe UI",Arial,sans-serif;--ink:#1b1f1d;--muted:#5d6661;--g:#1a7a52;--gd:#125c3d;--mint:#e6f4ec;--line:#dde3df;--r:6px}
+:root{--m:Arial,Helvetica,sans-serif;--ink:#222;--muted:#555;--g:#2a7d2a;--gd:#1f611f;--link:#0645ad;--line:#ccc;--r:0}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.65 var(--m)}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.6 var(--m)}
 img{display:block;max-width:100%;height:auto}
-a{color:var(--gd)}
+a{color:var(--link)}
 button,input{font-family:var(--m)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #111;outline-offset:3px}
 
 /* ---------- top bar ---------- */
-.top{background:#0a6680;color:#fff;font-weight:600;text-align:center;font-size:14px;line-height:1.5;padding:10px 16px}
+/* header colour: change #22304a */
+.top{background:#22304a;color:#fff;line-height:1.2;padding:20px 0}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.top .logo{font:700 30px/1.2 Georgia,"Times New Roman",serif}
+.top .adv{font-size:12px;color:#c3cbd8}
 
 /* ---------- article column: max 550px on desktop ---------- */
 .wrap{width:100%;max-width:550px;margin:0 auto}
 main.wrap{display:flow-root}
-.bc{margin:32px 0 24px;font-size:15px;line-height:1.5}
-.bc a{color:var(--ink);text-underline-offset:3px}
-h1,h2,h3{font-weight:700;line-height:1.25;text-wrap:balance}
-h1{font-size:32px;letter-spacing:-.01em;margin:0 0 12px}
-.sub{font-size:20px;line-height:1.45;color:#3d4641;margin:0 0 20px;text-wrap:pretty}
-h1 u{text-decoration-thickness:2px;text-underline-offset:4px}
-.hero,.ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);background:#f3f5f4;margin:0 0 22px}
+.bc{margin:16px 0 14px;font-size:13px;line-height:1.5}
+.bc a{color:var(--link)}
+.bc .tr{white-space:nowrap}
+.bc .flag{display:inline-block;width:20px;height:13px;margin:0 0 0 2px;vertical-align:-1px;background:linear-gradient(90deg,#002b7f 33.33%,#fcd116 33.33% 66.66%,#ce1126 66.66%)}
+h1,h2,h3{font-weight:700;line-height:1.25}
+h1{font-size:36px;margin:0 0 10px}
+.sub{font-size:21px;line-height:1.5;color:#222;margin:0 0 20px}
+.hero,.ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);background:#eee;margin:0 0 18px}
 .hero{object-position:50% 20%;margin-bottom:14px}
 .ph.prod{object-fit:contain;background:#fff}
 .ph.fill{object-fit:cover;object-position:50% 20%}
-.by{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:4px;padding:10px 12px;margin:0 0 28px;font-size:14px;line-height:1.45}
-.by img{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:none;background:#f3f5f4}
+.by{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:0 0 12px;margin:0 0 20px;font-size:14px;line-height:1.45;color:var(--muted)}
+.by img{width:38px;height:38px;object-fit:cover;flex:none;background:#eee}
 
 .art p{margin:0 0 18px}
-.art strong{font-weight:600}
-.art h2{font-size:25px;margin:44px 0 16px}
+.art strong{font-weight:700}
+.art h2{font-size:24px;margin:34px 0 14px}
 
 /* ---------- buttons that lead to the order form ---------- */
-.btn,.btn-cta{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;min-height:60px;border:0;border-radius:40px;background:var(--g);color:#fff;font:600 19px/1.3 var(--m);padding:14px 20px;text-align:center;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.btn{margin:28px 0 34px}
+.btn,.btn-cta{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;min-height:56px;border:1px solid var(--gd);border-radius:3px;background:var(--g);color:#fff;font:700 19px/1.3 var(--m);padding:14px 20px;text-align:center;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn{margin:24px 0 30px}
 .btn:hover,.btn-cta:hover{background:var(--gd)}
 .btn-cta:disabled{opacity:.6;cursor:default}
 
 /* ---------- order form ---------- */
-.orderbox{border:1px solid #c9d2cd;border-radius:12px;padding:26px 24px 22px;margin:10px 0 44px}
-.orderbox h2{font-size:25px;text-align:center;margin:0 0 14px}
+.orderbox{border:2px solid #999;padding:22px 22px 18px;margin:10px 0 44px}
+.orderbox h2{font-size:24px;text-align:center;margin:0 0 14px}
 .ob-img{width:190px;margin:0 auto 10px}
-.ob-price{font-size:32px;line-height:1.1;font-weight:700;text-align:center;margin:0 0 12px}
+.ob-price{font-size:28px;line-height:1.1;font-weight:700;text-align:center;margin:0 0 12px}
 .ob-ship{font-size:15px;line-height:1.5;text-align:center;color:var(--muted);max-width:320px;margin:0 auto 22px}
-.oform label{display:block;font-weight:600;font-size:15px;line-height:1.4;margin:0 0 16px}
-.oform label input{display:block;width:100%;height:56px;margin-top:6px;padding:0 16px;border:1px solid #87938c;border-radius:8px;background:#fff;color:var(--ink);font:400 18px var(--m);-webkit-appearance:none;appearance:none}
-.oform input::placeholder{color:#6f7873}
-.oform label input:focus{outline:3px solid #b7dcc8;outline-offset:0;border-color:var(--g)}
+.oform label{display:block;font-weight:700;font-size:15px;line-height:1.4;margin:0 0 16px}
+.oform label input{display:block;width:100%;height:56px;margin-top:6px;padding:0 16px;border:1px solid #888;border-radius:0;background:#fff;color:var(--ink);font:400 18px var(--m);-webkit-appearance:none;appearance:none}
+.oform input::placeholder{color:#707070}
+.oform label input:focus{outline:2px solid var(--link);outline-offset:0;border-color:var(--link)}
 .ax-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .hint{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:6px}
-.ax-err{border:1px solid #b00020;color:#b00020;padding:10px 12px;font-size:15px;line-height:1.5;margin:0 0 16px;border-radius:8px}
+.ax-err{border:1px solid #b00020;color:#b00020;padding:10px 12px;font-size:15px;line-height:1.5;margin:0 0 16px}
 .mini{list-style:none;padding:0;margin:4px 0 12px;counter-reset:m;font-size:15px;line-height:1.5}
 .mini li{counter-increment:m;position:relative;padding-left:24px;margin:0 0 10px}
-.mini li::before{content:counter(m) ".";position:absolute;left:0;top:0;font-weight:600}
-.pi-link{display:inline-block;font-size:15px;padding:6px 0;text-underline-offset:3px}
+.mini li::before{content:counter(m) ".";position:absolute;left:0;top:0;font-weight:700}
+.pi-link{display:inline-block;font-size:15px;padding:6px 0}
 .oform .btn-cta{margin:12px 0 18px}
 .oform .note{font-size:14px;line-height:1.5;text-align:center;color:var(--muted);margin:0 0 18px}
-.pinfo{border:1px solid var(--line);border-radius:8px;padding:0 16px;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
-.pinfo summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;font-weight:600;cursor:pointer}
+.pinfo{border:1px solid var(--line);padding:0 16px;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.pinfo summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;font-weight:700;cursor:pointer}
 .pinfo summary::-webkit-details-marker{display:none}
 .pinfo summary::after{content:"+";font:400 24px/1 Arial,sans-serif}
 .pinfo[open] summary::after{content:"\2212"}
 .pi-body p{margin:0 0 12px}
 .pinfo.flash{animation:fl 1.8s ease}
 @keyframes fl{0%,100%{box-shadow:none;background:#fff}20%,70%{box-shadow:0 0 0 4px var(--g);background:#fff2a8}}
-dialog{border:0;border-radius:12px;padding:24px;max-width:min(440px,calc(100vw - 32px));color:var(--ink);font:400 16px/1.6 var(--m)}
+dialog{border:1px solid #888;padding:24px;max-width:min(440px,calc(100vw - 32px));color:var(--ink);font:400 16px/1.6 var(--m)}
 dialog::backdrop{background:rgba(0,0,0,.5)}
 dialog h2{margin:0 0 12px;font-size:23px}
-dialog button{border:0;background:var(--g);color:#fff;border-radius:30px;padding:13px 22px;font:600 16px var(--m);cursor:pointer}
+dialog button{border:0;background:var(--g);color:#fff;border-radius:3px;padding:13px 22px;font:700 16px var(--m);cursor:pointer}
 
 /* ---------- sources + footer ---------- */
-.end{font-size:14px;line-height:1.6;color:#46504a;overflow-wrap:anywhere}
-.end .src{border-top:2px solid var(--ink);padding:24px 0 12px}
+.end{font-size:14px;line-height:1.6;color:#555;overflow-wrap:anywhere}
+.end .src{border-top:1px solid var(--line);padding:24px 0 12px}
 .end .src h2{font-size:18px;color:var(--ink);margin:0 0 14px}
 .end .src ol{padding-left:26px;margin:0 0 14px}
 .end .src li{margin:0 0 10px}
@@ -93,7 +95,7 @@ dialog button{border:0;background:var(--g);color:#fff;border-radius:30px;padding
 .end footer{background:#fff;padding:0 0 40px}
 .end footer .wrap{padding-top:24px}
 .end footer .wrap::before{content:"";display:block;border-top:1px solid var(--line);margin-bottom:24px}
-.end footer a{color:var(--ink);text-underline-offset:3px}
+.end footer a{color:var(--link)}
 .end .dsc{margin:0 0 16px}
 .end nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}
 .end nav a{padding:6px 0}
@@ -101,20 +103,23 @@ dialog button{border:0;background:var(--g);color:#fff;border-radius:30px;padding
 /* ---------- cookie box ---------- */
 .ck{display:none;position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.6);padding:20px;align-items:center;justify-content:center}
 .ck.show{display:flex}
-.ck .in{width:100%;max-width:480px;background:#fff;border-radius:12px;padding:24px 22px 22px}
+.ck .in{width:100%;max-width:480px;background:#fff;padding:24px 22px 22px}
 .ck p{font-size:16px;line-height:1.55;margin:0 0 18px}
 .ck .b{display:flex;flex-direction:column-reverse;gap:10px}
-.ck button{width:100%;font:600 17px var(--m);padding:14px 10px;border:2px solid var(--g);border-radius:30px;background:#fff;color:var(--gd);cursor:pointer}
+.ck button{width:100%;font:700 17px var(--m);padding:14px 10px;border:1px solid var(--gd);border-radius:3px;background:#fff;color:var(--gd);cursor:pointer}
 .ck .ck-y{background:var(--g);color:#fff}
 html:has(.ck.show){overflow:hidden}
 
 /* ---------- phones ---------- */
 @media(max-width:590px){
 .wrap{padding:0 18px}
-h1{font-size:28px}
-.sub{font-size:18px}
-.bc{margin:26px 0 20px}
-.art h2{font-size:23px;margin-top:38px}
+.top{padding:15px 0}
+.top .logo{font-size:24px}
+.top .adv{font-size:11px}
+h1{font-size:29px}
+.sub{font-size:19px}
+.bc{margin:14px 0 12px}
+.art h2{font-size:22px;margin-top:30px}
 .btn,.btn-cta{font-size:18px}
 .orderbox{padding:24px 16px 18px}
 }
@@ -148,11 +153,11 @@ h1{font-size:28px}
 </head>
 <body id="top">
 
-<header class="top">Advertorial</header>
+<header class="top"><div class="wrap"><span class="logo">SKINCARE TIPS</span><span class="adv">ADVERTORIAL</span></div></header>
 
 <main class="wrap">
 
-<p class="bc"><a href="/">Home</a> &gt; <a href="#top">Health</a> &gt; <a href="#top">Women&rsquo;s Health</a> &gt; <a href="#top">Skin</a></p>
+<p class="bc"><a href="/">Home</a> &gt; <a href="#top">Health</a> &gt; <a href="#top">Skin</a> &gt; <span class="tr"><a href="#top">Trending in Romania</a> <span class="flag" role="img" aria-label="Romanian flag"></span></span></p>
 <h1><u>Why Women&rsquo;s Faces</u> Look Tired and Old Before Their Time (And How to Finally Fix It)</h1>
 <p class="sub">What happens to your collagen over the years, and the simple one-minute routine that helps your skin look fresher.</p>
 
