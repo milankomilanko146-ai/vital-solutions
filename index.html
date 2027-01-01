@@ -7,12 +7,12 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/png" href="media/favicon-48.png">
 <link rel="apple-touch-icon" href="media/apple-touch-icon.png">
-<title>Why Women's Faces Look Tired and Old Before Their Time (And How to Finally Fix It)</title>
+<title>Why Do Women Get Wrinkles? (It’s Mostly Not Age)</title>
 <style>
-@font-face{font-family:Montserrat;src:url(media/Montserrat-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
-@font-face{font-family:Montserrat;src:url(media/Montserrat-ext.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:"Open Sans";src:url(media/OpenSans-var.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Open Sans";src:url(media/OpenSans-ext.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20CF}
 /* light = header bar + bottom band colour */
-:root{--m:Montserrat,Arial,Helvetica,sans-serif;--ink:#121212;--muted:#575757;--light:#cfe5f2;--g:#2a7d2a;--gd:#1f611f;--link:#2a3fd0;--line:#ddd}
+:root{--m:"Open Sans",Arial,Helvetica,sans-serif;--ink:#121212;--muted:#575757;--light:#cfe5f2;--g:#2a7d2a;--gd:#1f611f;--link:#2a3fd0;--line:#ddd}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.7 var(--m);-webkit-font-smoothing:antialiased}
@@ -35,12 +35,12 @@ main.wrap{padding-top:20px;padding-bottom:30px}
 h1,h2{font-weight:700;line-height:1.3}
 h1{font-size:34px;line-height:1.25;margin:0 0 16px;text-wrap:balance}
 .sub{margin:0 0 18px;text-wrap:balance}
-.sub span{background:#fff176;font-weight:500;font-size:20px;line-height:1.6;padding:2px 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sub span{background:#fff3a3;font-weight:600;font-size:20px;line-height:1.6;padding:2px 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .by{font-style:italic;color:var(--muted);font-size:14px;margin:0 0 20px}
 .hero,.ph{width:100%;aspect-ratio:16/9;object-fit:cover;margin:20px 0}
 .hero,.ph.fill{object-position:50% 20%}
 .ph.prod{object-fit:contain}
-.art{font-size:18px;line-height:1.65;color:#222}
+.art{font-size:18px;line-height:1.7;color:#222}
 .art p{margin:0 0 20px}
 .art strong{font-weight:700}
 .art h2{font-size:26px;color:var(--ink);margin:48px 0 18px}
@@ -49,6 +49,21 @@ h1{font-size:34px;line-height:1.25;margin:0 0 16px;text-wrap:balance}
 .art p.ck1,.art p.no{position:relative;padding-left:34px;margin-bottom:16px}
 .art p.ck1::before,.art p.no::before{content:"\2705";position:absolute;left:0;top:0}
 .art p.no::before{content:"\274C"}
+
+.cap{font-size:14px;line-height:1.5;color:var(--muted);margin:-10px 0 20px!important}
+.small{font-size:15px;line-height:1.6;color:var(--muted)}
+.art ul.list,.art ol.steps{margin:0 0 20px;padding:0;list-style:none}
+.art ul.list li,.art ol.steps li{position:relative;padding-left:36px;margin:0 0 12px}
+.art ul.list li{padding-left:24px}
+.art ul.list li::before{content:"";position:absolute;left:4px;top:.72em;width:8px;height:8px;border-radius:50%;background:#5b9dc4}
+.art ol.steps{counter-reset:s}
+.art ol.steps li::before{counter-increment:s;content:counter(s) ".";position:absolute;left:4px;top:0;font-weight:700;font-size:1.1em;color:#2b6f98}
+.art ol.causes{list-style:none;margin:0 0 24px;padding:0;border-top:1px solid var(--line)}
+.causes li{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.causes svg{flex:none;width:56px;height:56px;padding:8px;border-radius:50%;background:#e8f2f8;fill:none;stroke:#2b6f98;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.causes h3{font-size:19px;line-height:1.35;margin:0 0 4px;color:var(--ink)}
+.art .causes p{margin:0}
+.art blockquote{margin:0 0 24px;padding:4px 0 4px 18px;border-left:4px solid #9cc7e0;font-size:21px;line-height:1.5;font-weight:600;color:var(--ink)}
 
 /* ---------- green buttons ---------- */
 .btn,.btn-cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;border:0;border-radius:4px;background:var(--g);color:#fff;font:700 18px/1.3 var(--m);padding:14px 20px;text-align:center;text-decoration:none;cursor:pointer}
@@ -127,7 +142,10 @@ html:has(.ck.show){overflow:hidden}
 main.wrap{padding-top:16px}
 h1{font-size:28px}
 .sub span{font-size:18px}
-.art{font-size:17px}
+.art{font-size:18px;line-height:1.65}
+.causes li{gap:14px}
+.causes svg{width:48px;height:48px}
+.art blockquote{font-size:19px}
 .art h2{font-size:23px;margin-top:40px}
 .cta{padding:28px 14px}
 .ctabox{flex-direction:column}
@@ -169,167 +187,110 @@ h1{font-size:28px}
 <main class="wrap">
 
 <p class="bc"><a href="/">Home</a> &gt; <a href="#top">Health</a> &gt; <a href="#top">Skin</a> &gt; <span class="tr"><a href="#top">Trending in Romania</a> <span class="flag" role="img" aria-label="Romanian flag"></span></span></p>
-<h1><u>Why Women&rsquo;s Faces</u> Look Tired and Old Before Their Time (And How to Finally Fix It)</h1>
-<p class="sub"><span>What happens to your collagen over the years, and the simple one-minute routine that helps your skin look fresher.</span></p>
+<h1>Why Do Women Get Wrinkles? <span style="display:inline-block">(It&rsquo;s Mostly Not Age)</span></h1>
+<p class="sub"><span>Most of us blame the years. But researchers estimate that about 80% of the visible signs of aging on the face come from something else. Here is what really causes wrinkles, and what helps.</span></p>
 
-<p class="by">By Adriana B. | Bucharest, December 2026<br>Reading Time: 6 min read</p>
+<p class="by">By Adriana B. | Bucharest, January 2027<br>Reading Time: 4 min read</p>
 <img class="hero" src="media/hero.jpg" alt="A woman looking closely at her face in a bathroom mirror" width="1120" height="746">
 
 
 <article class="art">
 
-<p><strong>After years of looking tired in every mirror and every photo, I finally found the solution that actually works for my skin&hellip;</strong></p>
-<p>Every week, I meet women who look <strong>absolutely drained.</strong></p>
-<p>Dark circles under their eyes.</p>
-<p>Coffee in hand.</p>
-<p>Looking like they <strong>haven&rsquo;t slept in years.</strong></p>
-<p><em>&ldquo;How do you feel when you look in the mirror?&rdquo;</em> I ask.</p>
-<p><em>&ldquo;Tired. Old. Like I don&rsquo;t recognize myself anymore. This morning was worse.&rdquo;</em></p>
-<p>They say it like it&rsquo;s normal.</p>
-<p>Like it&rsquo;s just what happens <strong>when you get older.</strong></p>
-<p>But here&rsquo;s what I tell every single one of them&hellip;</p>
-<p>&hellip;this is not just age, <strong>and you don&rsquo;t have to look like this.</strong></p>
+<p>First come the lines around the eyes.</p>
+<p>Then the ones around the mouth and on the forehead.</p>
+<p>Skin gets drier. Looser. Make-up starts to settle into the lines.</p>
+<p>And maybe you have told yourself: <strong>&ldquo;It&rsquo;s my age. There&rsquo;s nothing I can do.&rdquo;</strong></p>
+<p>That is only partly true.</p>
+<p>Age plays a role. But two women of the same age can have very different skin. Even identical twins can age differently.</p>
+<p><strong>So what really causes wrinkles?</strong></p>
 
-<h2>The Real Reason Your Face Looks Tired and Old</h2>
-<img class="ph" src="media/skin-models.webp" alt="Two models of skin. The left one is smooth. The right one has folds." width="1280" height="720" loading="lazy">
-<p>Your skin might be <strong>perfectly healthy.</strong></p>
-<p>Your skincare might be perfectly fine.</p>
-<p>But there&rsquo;s a structure underneath <strong>(your collagen).</strong></p>
-<p>It&rsquo;s been breaking down for years without you noticing.</p>
-<p>This collagen is like <strong>scaffolding supporting your skin.</strong></p>
-<p>When it&rsquo;s strong, it keeps your skin firm and smooth all day.</p>
-<p>When it&rsquo;s weak, your skin can&rsquo;t hold its shape.</p>
-<p>The smallest damage <strong>shows up as a line.</strong></p>
-<p>That&rsquo;s why you notice it around the eyes. Then the mouth. Then the neck.</p>
-<p>Then you might as well <strong>just cover it up,</strong> because the photo shows it anyway.</p>
-<p>But here&rsquo;s what most women don&rsquo;t consider:</p>
+<h2>The 5 Real Causes of Wrinkles</h2>
+<ol class="causes">
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="8"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M10.5 10.5l4.3 4.3M33.2 33.2l4.3 4.3M10.5 37.5l4.3-4.3M33.2 14.8l4.3-4.3"/></svg><div><h3>1. The sun</h3><p>This is the big one. French researchers examined 298 women and estimated that sun exposure is behind about 80% of the visible signs of aging on the face. Not only on holiday. Every day, even through a window.</p></div></li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 15c6-6 12 6 18 0s12 6 18 0M6 24c6-6 12 6 18 0"/><path d="M30 25l3-2M38 25l4-2M6 33l5-2M16 34l4 1M27 33l4-2M38 34l4 1"/></svg><div><h3>2. Less collagen</h3><p>Collagen keeps skin firm. After age 20, we make about 1% less of it every year, and the sun breaks down what we already have.</p></div></li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c7 9 12 15 12 22a12 12 0 0 1-24 0c0-7 5-13 12-22z"/><path d="M18 29a6 6 0 0 0 5 6"/></svg><div><h3>3. Dry skin</h3><p>With the years, skin makes less oil and holds less water. Dry skin can cause fine lines, and it makes the others show more.</p></div></li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M15 28c3 6 15 6 18 0M17 18v2M31 18v2M9.5 17l4 1M9 21h4M38.5 17l-4 1M39 21h-4"/></svg><div><h3>4. The same movements</h3><p>We smile, frown and squint thousands of times. Firm skin springs back. Weaker skin keeps the line.</p></div></li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 33h27v6H5zM36 33v6M41 33v6M25 33v6"/><path d="M36 27c0-5-6-4-6-9s5-4 5-9M42 27c0-5-4-5-4-9"/></svg><div><h3>5. Smoking and polluted air</h3><p>Both make skin age faster.</p></div></li>
+</ol>
+<p>Only part of this is age. <strong>The rest is what happens to your skin every day.</strong></p>
 
-<h2>The Domino Effect of Tired-Looking Skin</h2>
-<img class="ph" src="https://images.pexels.com/photos/6874383/pexels-photo-6874383.jpeg?auto=compress&cs=tinysrgb&fit=crop&crop=faces&w=1200&h=675" alt="A thoughtful woman looking out of a window" width="1200" height="675" loading="lazy" onerror="this.remove()">
-<p>You look exhausted.</p>
-<p>You feel self-conscious all day.</p>
-<p>Your confidence is shot.</p>
-<p>You need make-up <strong>just to leave the house.</strong></p>
-<p>Your spark is gone.</p>
-<p>Your mood tanks.</p>
-<p>Your relationships suffer.</p>
-<p><strong>All because your collagen is too weak to keep your skin looking young.</strong></p>
+<h2>Why Women Notice It More</h2>
+<p>Women&rsquo;s skin has less in reserve from the start:</p>
+<ul class="list">
+<li>it is thinner than men&rsquo;s</li>
+<li>it has less collagen, at every age</li>
+<li>it makes less and less oil over the years</li>
+<li>around the mouth, women get more and deeper lines than men</li>
+</ul>
+<p>So it isn&rsquo;t your fault, and you didn&rsquo;t let yourself go.</p>
 
-<h2>What Actually Works for Tired, Old-Looking Skin</h2>
+<h2>What Happens If You Do Nothing</h2>
+<img class="ph" src="media/skin-models.webp" alt="Two models of skin. The left one is smooth with long collagen fibers. The right one has folds and short, broken fibers." width="1280" height="720" loading="lazy">
+<p class="cap">Left: firm skin. Right: less collagen, deeper folds. (Illustration)</p>
+<p>Wrinkles don&rsquo;t stop by themselves.</p>
+<p>When collagen breaks down, the cells that make it work less well. They make less new collagen, and more of it breaks down. <strong>Skin gets weaker, and the lines get deeper.</strong></p>
+<p>Meanwhile, the sun is there every day. And dry skin stays dry.</p>
+
+<h2>Why the Usual Fixes Disappoint</h2>
+<img class="ph" src="media/shelf.webp" alt="A shelf with many jars, tubes and bottles" width="1280" height="720" loading="lazy">
+<p>You may have tried a home-made mask. A jar a friend recommended. Something expensive from an advert. Face massage for two weeks.</p>
+<p>Maybe your skin looked better for a few days. Then the lines were back.</p>
+<p>There are two simple reasons:</p>
+<ul class="list">
+<li><strong>We do it only now and then.</strong> In a 2013 Avon survey of more than 7,000 women in Romanian cities, about 60% of those who used anti-wrinkle products did so only when they felt their skin needed it.</li>
+<li><strong>We stop too early.</strong> With many products, it can take up to six weeks before you notice a difference.</li>
+</ul>
+<p>The causes work every day. <strong>Care that comes once in a while can&rsquo;t keep up.</strong></p>
+
+<h2>What Really Helps</h2>
+<img class="ph" src="media/sun.webp" alt="Two tubes and a pair of sunglasses in the sun" width="1100" height="619" loading="lazy">
+<p>No product erases wrinkles. But you can work against two of the biggest causes, the sun and dryness:</p>
+<ol class="steps">
+<li><strong>Protect your skin from the sun.</strong> Use sunscreen with SPF 30 or higher, every day. In an Australian study of 903 adults, those who used it daily showed <strong>24% less skin aging</strong> after about four years than those who used it only when they chose to.</li>
+<li><strong>Moisturize every day.</strong> Skin holds water better, and fine lines are less visible.</li>
+</ol>
+<p>The American Academy of Dermatology calls these the two most effective products for aging skin.</p>
+<p>And it isn&rsquo;t too late. Adele Green, who led the Australian study, says:</p>
+<blockquote>&ldquo;It&rsquo;s never too late to take care of your skin.&rdquo;</blockquote>
+
+<h2>Daily Moisture for Face and Neck</h2>
 <img class="ph" src="media/product.jpg" alt="Eternal Youth Multivitamin Face and Neck Cream" width="1280" height="720" loading="lazy">
-<p>That&rsquo;s why I started using <strong>Eternal Youth.</strong></p>
-<p>It&rsquo;s the first cream I found that <strong>gives your skin everything it&rsquo;s missing.</strong></p>
-<p>You apply it for about one minute.</p>
-<p>The cream combines vitamins A and E, copper biopeptide, panthenol and minerals to nourish exactly what your skin needs.</p>
-<p>Vitamins care for the surface.</p>
-<p>Panthenol hydrates.</p>
-<p><strong>Copper biopeptide is a well-known ingredient in anti-aging creams.</strong></p>
-<p>Suddenly, your skin finally gets everything it needs.</p>
-<p>You can see yourself looking fresher.</p>
-<p>You have proof in the mirror that it&rsquo;s paying off.</p>
+<p>Your sunscreen takes care of step 1. <strong>Eternal Youth is made for step 2:</strong> daily moisture for aging skin on the face and neck, with vitamins in the same tube.</p>
+<ul class="list">
+<li><strong>Panthenol:</strong> a moisturizing ingredient that helps skin lose less water</li>
+<li><strong>Aloe leaf juice and allantoin:</strong> for skin that feels softer</li>
+<li><strong>Vitamins A and E:</strong> as retinyl palmitate and tocopheryl acetate</li>
+<li><strong>Yeast ferments with five minerals:</strong> silica, magnesium, copper, iron and zinc</li>
+</ul>
+<p>The full ingredient list is in the order box below. Read it before you order.</p>
+<p><strong>What it won&rsquo;t do:</strong> it won&rsquo;t bring back lost collagen or erase wrinkles. It doesn&rsquo;t protect from the sun, so you still need sunscreen.</p>
+<p><strong>What it is for:</strong> skin that feels softer, and looks smoother and fresher, with a routine short enough to keep.</p>
 <a class="lnk ax-go" href="#ordbox">&rarr; See Eternal Youth and the price</a>
 
-<h2>What to Expect</h2>
-<img class="ph" src="media/mirror-jar.webp" alt="A hand mirror and a jar of cream" width="1100" height="619" loading="lazy">
-<p>Skin renews on its own schedule, so I won&rsquo;t promise overnight miracles.</p>
-<p>But with regular use, something shifts.</p>
-<p>That tired, dull look in the morning becomes <strong>less obvious.</strong></p>
-<p>Your skin feels <strong>smoother.</strong></p>
-<p>Then lines look softer.</p>
-<p>Then suddenly, people are asking what you&rsquo;ve changed.</p>
-<p>Results vary from person to person. The recommended course is <strong>2 to 3 months.</strong></p>
-<p>Whether you&rsquo;re dealing with <strong>fine lines, loss of firmness, dull skin,</strong> or just a face that looks older than you feel&hellip;</p>
-<p>&hellip;it often starts in the same place: tired, undernourished skin.</p>
-<p>Eternal Youth nourishes your skin right where it needs it.</p>
+<h2>One Minute, 2 to 3 Times a Day</h2>
+<ol class="steps">
+<li>Cleanse your face and neck.</li>
+<li>Take a small amount of cream.</li>
+<li>Massage it in with upward strokes.</li>
+</ol>
+<p>The recommended course is 2 to 3 months, and you can repeat it twice a year.</p>
+<p>Want to know if it works for you? Take a photo by the window before you start, and another in the same light at the end. <strong>Then you judge, not an advert.</strong> Results vary from person to person.</p>
+<p class="small">Test it on a small area first. It contains a form of vitamin A, alcohol and fragrance, so don&rsquo;t use it on sore skin. If you are pregnant or breastfeeding, ask your doctor before using it.</p>
 
-<h2>How It Works</h2>
-<img class="ph fill" src="media/eternal-youth.webp" alt="Eternal Youth box and tube" width="720" height="720" loading="lazy">
-<p>Eternal Youth is a face and neck cream that combines <strong>multivitamins</strong> with <strong>copper biopeptide</strong> in one formula.</p>
-<p><strong>Multivitamin formula:</strong> it delivers vitamins A and E, panthenol and minerals as you apply and massage. This helps your skin look <strong>nourished and fresh.</strong></p>
-<p><strong>Face AND neck care:</strong> one cream for the areas that show age first. It keeps your routine simple and helps you build <strong>smoother, firmer-looking, more even skin.</strong></p>
-<p><strong>Think of it like a daily multivitamin for your face.</strong></p>
-<p>It makes sure your skin gets <strong>the right nutrients,</strong> so you can look younger without guesswork.</p>
+<h2>How Ordering Works</h2>
+<ol class="steps">
+<li>Leave your name and phone number.</li>
+<li>The call center calls you. Ask about delivery, returns or ingredients.</li>
+<li>Not for you? Say no.</li>
+<li>If you say yes, <strong>you pay when the parcel arrives.</strong> One tube costs 119&nbsp;lei.</li>
+</ol>
+<p>You pay nothing now, and nobody asks for your card.</p>
+<a class="lnk ax-go" href="#ordbox">&rarr; Get Eternal Youth for 119&nbsp;lei</a>
 
-<h2>What&rsquo;s Inside</h2>
-<img class="ph" src="media/cream-jar.webp" alt="White cream in an open jar" width="1100" height="619" loading="lazy">
-<p>One of the biggest challenges with skincare is <strong>not knowing whether your cream gives your skin what it needs.</strong></p>
-<p>Most creams only <strong>hydrate the surface,</strong> instead of nourishing the skin.</p>
-<p>Eternal Youth combines several groups of ingredients in one formula:</p>
-<p class="ck1"><strong>Copper biopeptide:</strong> a well-known ingredient in anti-aging creams.</p>
-<p class="ck1"><strong>Vitamin A (retinyl palmitate) and vitamin E:</strong> for smoother, fresher-looking skin and daily protection.</p>
-<p class="ck1"><strong>Panthenol, allantoin and aloe leaf juice:</strong> to soothe, soften and help skin hold moisture.</p>
-<p class="ck1"><strong>Iris root and witch hazel extracts:</strong> plant ingredients for a fresh feeling.</p>
-<p class="ck1"><strong>Zinc, magnesium, calcium and copper:</strong> skin-conditioning minerals.</p>
-<p>The full ingredient list is in the order box below.</p>
-
-<h2>A Simple Daily Routine</h2>
-<img class="ph" src="media/soap.webp" alt="A bar of soap and towels by the sink" width="1100" height="619" loading="lazy">
-<p>The best cream is the one you actually use. So the routine is <strong>very simple:</strong></p>
-<p>1. Cleanse your face and neck.</p>
-<p>2. Apply a small amount of cream.</p>
-<p>3. Massage it in with upward strokes.</p>
-<p>Do it <strong>2 to 3 times a day.</strong></p>
-<p>The recommended course is 2 to 3 months, and it can be repeated twice a year. It is suitable for long-term use.</p>
-<p>It&rsquo;s simple, <strong>private, and fits around your day.</strong> No appointments, no clinics.</p>
-
-<h2>Why This Works When Other Methods Fall Short</h2>
-<img class="ph" src="https://images.pexels.com/photos/4239013/pexels-photo-4239013.jpeg?auto=compress&cs=tinysrgb&fit=crop&crop=faces&w=1200&h=675" alt="Bathroom sink with bottles and a towel" width="1200" height="675" loading="lazy" onerror="this.remove()">
-<p>Using plain creams alone <strong>takes years of dedication and consistent effort.</strong></p>
-<p>Eternal Youth makes it easier, because:</p>
-<p class="ck1"><strong>Your skin gets the right ingredients every time.</strong> No more guessing, no more creams that only hydrate.</p>
-<p class="ck1"><strong>You stay consistent without frustration.</strong> Just cleanse, apply and massage.</p>
-<p class="ck1"><strong>Fresher, smoother-looking skin over a 2 to 3 month course.</strong> Vitamins, copper biopeptide and minerals work together.</p>
-
-<h2>The Life-Changing Benefits</h2>
-<img class="ph" src="media/sun.webp" alt="Two tubes of cream and sunglasses in the sun" width="1100" height="619" loading="lazy">
-<p class="ck1"><strong>Softens the look of wrinkles.</strong> No more hiding in photos.</p>
-<p class="ck1"><strong>Reduces the tired look.</strong> Look rested without extra make-up.</p>
-<p class="ck1"><strong>Replaces your pile of creams.</strong> Save money and feel fresh all day.</p>
-<p class="ck1"><strong>Boosts hydration.</strong> Skin that feels soft and smooth.</p>
-<p class="ck1"><strong>Restores confidence.</strong> Feel attractive and like yourself again.</p>
-<p class="ck1"><strong>100% non-invasive.</strong> No needles, no downtime, just a cream.</p>
-<p>And the best part? <strong>It&rsquo;s so easy to use.</strong> No learning curve. Apply it while getting ready, watching TV or before bed.</p>
-
-<h2>Will This Work for Me?</h2>
-<img class="ph" src="https://images.pexels.com/photos/8871955/pexels-photo-8871955.jpeg?auto=compress&cs=tinysrgb&fit=crop&crop=faces&w=1200&h=675" alt="A woman with a laptop at home" width="1200" height="675" loading="lazy" onerror="this.remove()">
-<p>If you&rsquo;re wondering <em>&ldquo;Is it too late for me?&rdquo;</em> or <em>&ldquo;Will this help my skin?&rdquo;</em>, here is my honest answer.</p>
-<p><strong>Eternal Youth is made for mature skin.</strong> Just like the rest of your body, your skin responds to nourishment, no matter how long you&rsquo;ve had lines.</p>
-<p>Women in their <strong>30s, 40s, 50s, 60s and beyond</strong> can give their skin the nourishment it needs.</p>
-<p><strong>Try it the careful way.</strong> Test it on a small area first. It contains a form of vitamin A, alcohol and perfume, so don&rsquo;t use it on sore skin. If you are pregnant or nursing, ask your doctor first.</p>
-<p>Now just imagine going about your day without worrying about <strong>close-ups</strong> or reaching for the concealer.</p>
-<p>Picture yourself <strong>laughing freely</strong> and posing for photos without fear&hellip;</p>
-<p>&hellip;knowing your skin is <strong>nourished</strong> and your confidence is back.</p>
-
-<h2>What Does It Cost?</h2>
-<img class="ph" src="https://images.pexels.com/photos/13456097/pexels-photo-13456097.jpeg?auto=compress&cs=tinysrgb&fit=crop&crop=faces&w=1200&h=675" alt="Courier handing a package to a woman at her door" width="1200" height="675" loading="lazy" onerror="this.remove()">
-<p>One tube costs <strong>119 lei.</strong></p>
-<p>Most of us have more than that standing on the shelf, half used.</p>
-<p>And here is the good part: <strong>you pay nothing now.</strong> Nobody asks for your card.</p>
-<p>You leave your name and phone number. The call center calls you. They tell you about delivery and returns, and you can ask anything.</p>
-<p>You don&rsquo;t want it? You just say no.</p>
-<p><strong>You pay when the parcel is at your door.</strong></p>
-<a class="lnk ax-go" href="#ordbox">&rarr; Get Eternal Youth for 119 lei</a>
-
-<h2>Here&rsquo;s What to Do Next</h2>
-<img class="ph prod" src="media/eternal-youth-square.jpg" alt="Eternal Youth Multivitamin Face and Neck Cream" width="604" height="604" loading="lazy">
-<p>1. <strong>Click the green button</strong> and leave your name and phone number.</p>
-<p>2. <strong>Keep your phone nearby.</strong> The call center will call you to confirm your order.</p>
-<p>3. <strong>Ask anything</strong> about delivery and returns. You can still say no.</p>
-<p>4. <strong>Pay when the parcel arrives.</strong></p>
-
-<h2>Here&rsquo;s What Happens If You Wait</h2>
-<img class="ph" src="media/shelf.webp" alt="A shelf with jars and bottles of cream" width="1280" height="720" loading="lazy">
-<p>If you let this pass, I know what usually happens.</p>
-<p class="no">You keep relying on <strong>concealer and creams that only cover the problem.</strong></p>
-<p class="no">You try <strong>another expensive serum,</strong> hoping for a miracle, and give up again.</p>
-<p class="no">And you tell yourself that looking tired and choosing your photo angles is <strong>just part of getting older.</strong></p>
-<p>Skin doesn&rsquo;t pause while you decide. A course takes 2 to 3 months, so the sooner you start, the sooner you see what it does for you.</p>
-<p><strong>Path 1: You close this page.</strong> Same shelf of creams. Same mirror in three months.</p>
-<p><strong>Path 2: You give your skin 2 to 3 months of proper care.</strong> A one-minute routine. And in three months, you look in the mirror and see someone who looks rested.</p>
-<p>This is not just about you. It&rsquo;s about the people who love you, and who notice when you step out of the photo.</p>
-<p>Many women have already started. <strong>You can too.</strong></p>
-<p>And remember: <strong>you pay only when the parcel is at your door.</strong></p>
-
+<h2>You Can&rsquo;t Change Your Age</h2>
+<p>But age is only one part of it.</p>
+<p>You can change what your skin gets every day: less sun, more moisture, a little time.</p>
+<p><strong>Start today.</strong></p>
 <a class="btn ax-go" href="#ordbox">ORDER NOW</a>
 
 </article>
@@ -383,32 +344,24 @@ h1{font-size:28px}
 <section class="src" id="sources">
   <h2>Sources</h2>
   <ol>
-    <li>Harvard Health Publishing. &ldquo;<a href="https://www.health.harvard.edu/staying-healthy/skin-care-for-aging-skin-minimizing-age-spots-wrinkles-and-undereye-bags" target="_blank" rel="noopener noreferrer">Skin care for aging skin: Minimizing age spots, wrinkles, and undereye bags.</a>&rdquo; health.harvard.edu</li>
-    <li>Harvard Health Publishing. &ldquo;<a href="https://www.health.harvard.edu/staying-healthy/8-tips-to-protect-and-preserve-aging-skin" target="_blank" rel="noopener noreferrer">8 tips to protect and preserve aging skin.</a>&rdquo; health.harvard.edu</li>
-    <li>Harvard Health Publishing. &ldquo;<a href="https://www.health.harvard.edu/staying-healthy/about-face" target="_blank" rel="noopener noreferrer">About face: This daily routine can help your aging skin stay healthy.</a>&rdquo; health.harvard.edu</li>
-    <li>American Academy of Dermatology. &ldquo;<a href="https://www.aad.org/public/skin-hair-nails/anti-aging-skin-care/selecting-anti-aging-products" target="_blank" rel="noopener noreferrer">How to select anti-aging skin care products.</a>&rdquo; aad.org</li>
-    <li>American Academy of Dermatology. &ldquo;<a href="https://www.aad.org/sun-protection/how-to-select-sunscreen" target="_blank" rel="noopener noreferrer">How to select a sunscreen.</a>&rdquo; aad.org</li>
-    <li>MedlinePlus (U.S. National Library of Medicine). &ldquo;<a href="https://medlineplus.gov/skinaging.html" target="_blank" rel="noopener noreferrer">Skin Aging.</a>&rdquo; medlineplus.gov</li>
-    <li>Mayo Clinic. &ldquo;<a href="https://www.mayoclinic.org/diseases-conditions/wrinkles/in-depth/wrinkle-creams/art-20047463" target="_blank" rel="noopener noreferrer">Wrinkle creams: Your guide to younger looking skin.</a>&rdquo; mayoclinic.org</li>
-    <li>Mayo Clinic. &ldquo;<a href="https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/skin-care/art-20048237" target="_blank" rel="noopener noreferrer">Skin care: 5 tips for healthy skin.</a>&rdquo; mayoclinic.org</li>
-    <li>U.S. Food and Drug Administration. &ldquo;<a href="https://www.fda.gov/cosmetics/products/wrinkle-treatments-and-other-anti-aging-products" target="_blank" rel="noopener noreferrer">Wrinkle Treatments and Other Anti-aging Products.</a>&rdquo; fda.gov</li>
-    <li>National Health Service (NHS), UK. &ldquo;<a href="https://www.nhs.uk/live-well/healthy-body/sunscreen-and-sun-safety/" target="_blank" rel="noopener noreferrer">Sunscreen and sun safety.</a>&rdquo; nhs.uk</li>
-    <li>Cleveland Clinic. &ldquo;<a href="https://health.clevelandclinic.org/vitamin-b5-for-skin-hair" target="_blank" rel="noopener noreferrer">Pantothenol (vitamin B5) for skin and hair.</a>&rdquo; health.clevelandclinic.org</li>
-    <li>Linus Pauling Institute, Oregon State University. &ldquo;<a href="https://lpi.oregonstate.edu/mic/health-disease/skin-health/vitamin-E" target="_blank" rel="noopener noreferrer">Vitamin E and Skin Health.</a>&rdquo; lpi.oregonstate.edu</li>
-    <li>National Center for Complementary and Integrative Health (NIH). &ldquo;<a href="https://www.nccih.nih.gov/health/aloe-vera" target="_blank" rel="noopener noreferrer">Aloe Vera.</a>&rdquo; nccih.nih.gov</li>
-    <li>Thiele JJ, Hsieh SN, Ekanayake-Mudiyanselage S. &ldquo;<a href="https://pubmed.ncbi.nlm.nih.gov/16029671/" target="_blank" rel="noopener noreferrer">Vitamin E: critical review of its current use in cosmetic and clinical dermatology.</a>&rdquo; Dermatol Surg. 2005. pubmed.ncbi.nlm.nih.gov/16029671</li>
-    <li>Ebner F, Heller A, Rippke F, Tausch I. &ldquo;<a href="https://pubmed.ncbi.nlm.nih.gov/12113650/" target="_blank" rel="noopener noreferrer">Topical use of dexpanthenol in skin disorders.</a>&rdquo; Am J Clin Dermatol. 2002. pubmed.ncbi.nlm.nih.gov/12113650</li>
-    <li>Proksch E, de Bony R, Trapp S, Boudon S. &ldquo;<a href="https://pubmed.ncbi.nlm.nih.gov/28503966/" target="_blank" rel="noopener noreferrer">Topical use of dexpanthenol: a 70th anniversary article.</a>&rdquo; J Dermatolog Treat. 2017. pubmed.ncbi.nlm.nih.gov/28503966</li>
-    <li>Mukherjee S, Date A, Patravale V, Korting HC, Roeder A, Weindl G. &ldquo;<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2699641" target="_blank" rel="noopener noreferrer">Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety.</a>&rdquo; Clin Interv Aging. 2006. pmc.ncbi.nlm.nih.gov/articles/PMC2699641</li>
-    <li>Becker LC, Bergfeld WF, Belsito DV, et al. &ldquo;<a href="https://journals.sagepub.com/doi/10.1177/1091581810362805" target="_blank" rel="noopener noreferrer">Final report of the safety assessment of allantoin and its related complexes.</a>&rdquo; Int J Toxicol. 2010. journals.sagepub.com/doi/10.1177/1091581810362805</li>
-    <li>Flament F, Bazin R, Laquieze S, Rubert V, Simonpietri E, Piot B. &ldquo;<a href="https://pubmed.ncbi.nlm.nih.gov/24101874/" target="_blank" rel="noopener noreferrer">Effect of the sun on visible clinical signs of aging in Caucasian skin.</a>&rdquo; Clin Cosmet Investig Dermatol. 2013. pubmed.ncbi.nlm.nih.gov/24101874</li>
-    <li>Ghadially R, Brown BE, Sequeira-Martin SM, Feingold KR, Elias PM. &ldquo;<a href="https://pubmed.ncbi.nlm.nih.gov/7738193/" target="_blank" rel="noopener noreferrer">The aged epidermal permeability barrier.</a>&rdquo; J Clin Invest. 1995. Compared people aged 20&ndash;30 with people over 80. pubmed.ncbi.nlm.nih.gov/7738193</li>
+    <li><b>Sun and 80% of visible signs:</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3790843" target="_blank" rel="noopener noreferrer">Flament et al., 2013</a>. Several authors worked for L&rsquo;Or&eacute;al.</li>
+    <li><b>Causes of wrinkles, dryness, moisturizing:</b> <a href="https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927" target="_blank" rel="noopener noreferrer">Mayo Clinic</a></li>
+    <li><b>1% less collagen a year:</b> <a href="https://scientificamerican.com/article/why-does-skin-wrinkle-wit" target="_blank" rel="noopener noreferrer">Dr. Suzan Obagi, Scientific American</a></li>
+    <li><b>How collagen loss feeds itself:</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4292080" target="_blank" rel="noopener noreferrer">Ritti&eacute; and Fisher, 2015</a></li>
+    <li><b>Identical twins:</b> <a href="https://www.cbsnews.com/news/genes-vs-behavior-what-makes-us-age" target="_blank" rel="noopener noreferrer">CBS News, on a study of 186 pairs</a></li>
+    <li><b>Women&rsquo;s and men&rsquo;s skin:</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6116811" target="_blank" rel="noopener noreferrer">review of sex differences in skin, 2018</a></li>
+    <li><b>Lines around the mouth:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/19944990/" target="_blank" rel="noopener noreferrer">Paes et al., 2009</a></li>
+    <li><b>Sun through windows, six weeks:</b> <a href="https://www.mayoclinic.org/diseases-conditions/wrinkles/in-depth/wrinkle-creams/art-20047463" target="_blank" rel="noopener noreferrer">Mayo Clinic</a></li>
+    <li><b>How women in Romania use products:</b> <a href="https://www.denisuca.com/despre-ingrijirea-tenului-semeni-ignoranta-culegi-riduri/" target="_blank" rel="noopener noreferrer">Avon survey, 2013, reported by denisuca.com</a></li>
+    <li><b>24% less skin aging, and the quote from Adele Green:</b> <a href="https://www.acponline.org/acp-newsroom/daily-sunscreen-use-slows-skin-aging-even-in-middle-age" target="_blank" rel="noopener noreferrer">American College of Physicians, 2013</a></li>
+    <li><b>Sunscreen and moisturizer:</b> <a href="https://www.aad.org/public/skin-hair-nails/anti-aging-skin-care/selecting-anti-aging-products" target="_blank" rel="noopener noreferrer">American Academy of Dermatology</a></li>
+    <li><b>Panthenol:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/12113650/" target="_blank" rel="noopener noreferrer">Ebner et al., 2002</a></li>
   </ol>
-  <p class="n">General background on skin ageing and cosmetic ingredients. These sources are not about Eternal Youth and do not evaluate it.</p>
+  <p class="n">These sources are about skin and ingredients. None of them tested Eternal Youth.</p>
 </section>
 </div>
 <footer><div class="wrap">
-  <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product Eternal Youth Multivitamin Face and Neck Cream. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. This page is an advertisement and is not a health authority or a medical publisher. The pictures on this page, except the product photo, are stock images or illustrations; they do not show customers of this product. Please read the product information and the ingredient list carefully before ordering (the seller&rsquo;s call center gives you all details on the phone). Eternal Youth is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. The personal story in this article is illustrative: the author&rsquo;s name, photo and experience are illustrative and do not describe a real customer. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains a vitamin A derivative (retinyl palmitate); do not use if allergic to any ingredient.</p>
+  <p class="dsc"><b>DISCLAIMER:</b> This page is an advertisement (advertorial) and paid promotional content. It is not an independent editorial article, a news report or a medical publication. It was created to present the product Eternal Youth Multivitamin Face and Neck Cream. The page is operated by an independent affiliate partner of the seller, who may receive a commission when an order is placed through this page. This page is an advertisement and is not a health authority or a medical publisher. The pictures on this page, except the product photo, are stock images or illustrations; they do not show customers of this product. Please read the product information and the ingredient list carefully before ordering (the seller&rsquo;s call center gives you all details on the phone). Eternal Youth is a cosmetic product for external use only. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. Individual experience varies. The author&rsquo;s name is illustrative. This page is not medical advice. If you are pregnant, nursing, under treatment or have a medical condition, ask your doctor before use. Contains a vitamin A derivative (retinyl palmitate); do not use if allergic to any ingredient.</p>
   <p class="dsc"><b>This page only collects order requests (name and phone number).</b> We are not the seller: we do not sell or ship the product and do not take payment. Price, shipping cost, delivery and return conditions are explained by the seller&rsquo;s call center before you confirm. Shipping, returns and complaints are handled fully by the seller. Contact: <a href="mailto:privacy@vital-solutions.center">privacy@vital-solutions.center</a></p>
   <nav>
     <a href="/terms.html">Terms &amp; Conditions</a>
